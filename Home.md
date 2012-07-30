@@ -2,7 +2,7 @@ RedDeer project provides framework for integration testing of Eclipse-based base
 
 ## Layers details
 * Direct layer
-* [SWT layer](https://github.com/jboss-reddeer/reddeer/wiki/SWT-Layer)
+* [SWT layer](/SWT-Layer)
 * JFace layer
 * Eclipse layer
 * JUnit layer
