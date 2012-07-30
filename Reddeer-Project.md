@@ -2,7 +2,7 @@
 
 ## Layers details
 * Direct layer
-* [SWT layer](SWTLayer)
+* [SWT layer](SWT-Layer)
 * JFace layer
 * Eclipse layer
 * JUnit layer
