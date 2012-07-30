@@ -1,4 +1,5 @@
 # Reddeer Project
+Framework for integration testing of Eclipse-based based applications and plugins
 
 ## Layers details
 * Direct layer
