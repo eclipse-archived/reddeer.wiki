@@ -1,4 +1,6 @@
-RedDeer project provides framework for integration testing of Eclipse-based based applications and plugins
+DRAFT, Incubation! 
+
+RedDeer project aims to provide framework for integration testing of Eclipse-based based applications and plugins
 
 ## Layers details
 * Direct layer
