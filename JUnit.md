@@ -137,21 +137,19 @@ You probably do not want to hard-code some database information into your java c
 
 #### Configuration file
 <pre>
-<code>
-<?xml version="1.0" encoding="UTF-8"?>
-<testrun
+    &lt;?xml version="1.0" encoding="UTF-8"?>
+    &lt;testrun
         xmlns="http://www.jboss.org/NS/Req"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xsi:schemaLocation="http://www.jboss.org/NS/Req RedDeerSchema.xsd">
 
-        <requirements>
-                <requirement class="org.jboss.reddeer.wiki.user.db.simple.UserRequirement" name="userRequirement">
-                        <property key="name" value="USERS_ADMINISTRATION" />
-                        <property key="ip" value="127.0.0.1" />
-                </requirement>
-        </requirements>
-</testrun>
-</code>
+        &lt;requirements>
+                &lt;requirement class="org.jboss.reddeer.wiki.user.db.simple.UserRequirement" name="userRequirement">
+                        &lt;property key="name" value="USERS_ADMINISTRATION" />
+                        &lt;property key="ip" value="127.0.0.1" />
+                &lt;/requirement>
+        &lt;/requirements>
+    &lt;/testrun>
 </pre>
 #### Requirement usage
 This is how you declare the requirement that user with name ''admin'' has to be present in the database:
@@ -219,57 +217,57 @@ You've got many configuration options or you are gonna to use the user requireme
 #### Configuration file
 <pre>
 <code>
-<?xml version="1.0" encoding="UTF-8"?>
-<testrun
+&lt;?xml version="1.0" encoding="UTF-8"?>
+&lt;testrun
         xmlns="http://www.jboss.org/NS/Req"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xmlns:user="http://www.jboss.org/NS/user-schema"
         xsi:schemaLocation="http://www.jboss.org/NS/Req RedDeerSchema.xsd http://www.jboss.org/NS/user-schema user-schema.xsd">
 
-        <requirements>
-                <user:user-requirement name="user-requirement">
-                        <user:db-name>USERS_ADMINISTRATION</user:db-name>
-                        <user:ip>127.0.0.1</user:ip>
-                        <user:port>1111</user:port>
-                </user:user-requirement>
-        </requirements>
-</testrun>
+        &lt;requirements>
+                &lt;user:user-requirement name="user-requirement">
+                        &lt;user:db-name>USERS_ADMINISTRATION</user:db-name>
+                        &lt;user:ip>127.0.0.1</user:ip>
+                        &lt;user:port>1111</user:port>
+                &lt;/user:user-requirement>
+        &lt;/requirements>
+&lt;/testrun>
 </code>
 </pre>
 #### XSD schema (user-schema.xsd)
 <pre>
 <code>
-<?xml version="1.0" encoding="UTF-8"?>
-<xs:schema
+&lt;?xml version="1.0" encoding="UTF-8"?>
+&lt;xs:schema
         xmlns:xs="http://www.w3.org/2001/XMLSchema"
         elementFormDefault="qualified"
         targetNamespace="http://www.jboss.org/NS/user-schema"
         xmlns:user="http://www.jboss.org/NS/user-schema"
         xmlns:rd="http://www.jboss.org/NS/Req">
 
-        <!-- Import basic RedDeer requirements -->
-        <xs:import namespace="http://www.jboss.org/NS/Req" schemaLocation="RedDeerSchema.xsd" />
+        &lt;!-- Import basic RedDeer requirements -->
+        &lt;xs:import namespace="http://www.jboss.org/NS/Req" schemaLocation="RedDeerSchema.xsd" />
 
-        <!-- Specify user-requirement -->
-        <xs:element name="user-requirement" type="user:userRequirementType" substitutionGroup="rd:abstractRequirement">
-                <xs:annotation>
-                        <xs:documentation>Specifies all data needed to create a user in the database</xs:documentation>
+        &lt;!-- Specify user-requirement -->
+        &lt;xs:element name="user-requirement" type="user:userRequirementType" substitutionGroup="rd:abstractRequirement">
+                &lt;xs:annotation>
+                        &lt;xs:documentation>Specifies all data needed to create a user in the database</xs:documentation>
                 </xs:annotation>
         </xs:element>
 
-        <!-- type for user-requirement -->
-        <xs:complexType name="userRequirementType">
-                <xs:complexContent>
-                        <xs:extension base="rd:abstractRequirementType">
-                                <xs:sequence>
-                                        <xs:element name="db-name" type="xs:string" minOccurs="1" maxOccurs="1"/>
-                                        <xs:element name="ip" type="xs:string" minOccurs="1" maxOccurs="1"/>
-                                        <xs:element name="port" type="xs:string" minOccurs="1" maxOccurs="1"/>
-                                </xs:sequence>
-                        </xs:extension>
-                </xs:complexContent>
-        </xs:complexType>
-</xs:schema>
+        &lt;!-- type for user-requirement -->
+        &lt;xs:complexType name="userRequirementType">
+                &lt;xs:complexContent>
+                        &lt;xs:extension base="rd:abstractRequirementType">
+                                &lt;xs:sequence>
+                                        &lt;xs:element name="db-name" type="xs:string" minOccurs="1" maxOccurs="1"/>
+                                        &lt;xs:element name="ip" type="xs:string" minOccurs="1" maxOccurs="1"/>
+                                        &lt;xs:element name="port" type="xs:string" minOccurs="1" maxOccurs="1"/>
+                                &lt;/xs:sequence>
+                        &lt;/xs:extension>
+                &lt;/xs:complexContent>
+        &lt;/xs:complexType>
+&lt;/xs:schema>
 </code>
 </pre>
 #### Requirement usage
