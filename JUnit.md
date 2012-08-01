@@ -130,7 +130,7 @@ You can make use of this configuration file to configure your own requirements i
  * Create your own XML schema that can be hooked into the XML configuratio file. You need to create a special configuration object that will be injected into your requirement.
 
 ### Requirement with property based configuration
-Makes use of simple, property based, configuration in Red Deer configuration file. Mandatory XSD schema will be available on public site (you can wath the progress here: [[https://issues.jboss.org/browse/JBQA-6686|JBQA-6686]]). Until that you need to have it locally available in the configuration validation phase: [[attachment:RedDeerSchema.xsd]]
+Makes use of simple, property based, configuration in Red Deer configuration file. Mandatory XSD schema will is available on public site. Until than you need to have it locally available in the configuration validation phase (you can download it here: https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.junit/resources/RedDeerRequirements.xsd).
 
 #### Example
 You probably do not want to hard-code some database information into your java code. You can put that configuration into Red Deer's configuration file.
