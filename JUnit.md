@@ -24,6 +24,7 @@ You have a test that requires admin user to be present in the database. You do n
 ### Requirement usage
 This is how you declare the requirement that admin user has to be present in the database:
 
+<pre><code>
 @RunWith(RedDeerSuite.class)
 @AdminUser
 public class AdminUserTest {
@@ -32,11 +33,12 @@ public class AdminUserTest {
 
         }
 }
+</code></pre>
 
-### Requirement
+### Requirement 
 This is how you create a class for fulfilling the declared requirement (the annotation needs to be an inner member of the class implementing Requirement interface)
 
-
+<pre><code>
 public class AdminUserRequirement implements Requirement<AdminUser> {
 
         @Retention(RetentionPolicy.RUNTIME)
@@ -58,6 +60,7 @@ public class AdminUserRequirement implements Requirement<AdminUser> {
                 // no need to access the annotation
         }
 }
+</code></pre>
 
 ### Requirement with parameters
 consists from an annotation with several parameters and from the fulfilling class that can access those parameters.
@@ -67,8 +70,7 @@ If you do not want a special requirement for each user you can create an annotat
 
 ### Requirement usage
 This is how you declare the requirement that user with name ''admin'' has to be present in the database:
-
-
+<pre><code>
 @RunWith(RedDeerSuite.class)
 @User(name="admin")
 public class UserTest {
@@ -77,11 +79,10 @@ public class UserTest {
 
         }
 }
-
+</code></pre>
 ### Requirement
 This is how you access the parameters of the declared annotation.
-
-
+<pre><code>
 public class UserRequirement implements Requirement<User> {
 
         @Retention(RetentionPolicy.RUNTIME)
@@ -107,13 +108,12 @@ public class UserRequirement implements Requirement<User> {
                 this.user = user;
         }
 }
-
+</code></pre>
 ### Requirements Configuration
 Red Deer JUnit component provides support for easy test run configuration by providing its own XML schema. To create a test run configuration you need to create the XML file and point Red Deer either to that file or to the folder containing several XML configuration files by specifying the following property on the command line:
-
-
+<pre><code>
 -Dreddeer.config=/home/path/to/file/or/directory
-
+</code></pre>
 You can make use of this configuration file to configure your own requirements in two ways:
 
  * Use simple property based (key-value) configuration. You need to provide setter methods in you requirement class for each configuration property.
@@ -126,7 +126,7 @@ Makes use of simple, property based, configuration in Red Deer configuration fil
 You probably do not want to hard-code some database information into your java code. You can put that configuration into Red Deer's configuration file.
 
 ### Configuration file
-
+<pre>
 <?xml version="1.0" encoding="UTF-8"?>
 <testrun
         xmlns="http://www.jboss.org/NS/Req"
@@ -140,11 +140,10 @@ You probably do not want to hard-code some database information into your java c
                 </requirement>
         </requirements>
 </testrun>
-
+</pre>
 ### Requirement usage
 This is how you declare the requirement that user with name ''admin'' has to be present in the database:
-
-
+<pre><code>
 @RunWith(RedDeerSuite.class)
 @User(name="admin")
 public class UserTest {
@@ -153,11 +152,10 @@ public class UserTest {
 
         }
 }
-
+</code></pre>
 ### Requirement
 Since it is possible to use requirements without any configuration, you need to let Red Deer know that you'd like to use property based config by implementing marking PropertyConfiguration interface.
-
-
+<pre><code>
 public class UserRequirement implements Requirement<User>, PropertyConfiguration {
 
         @Retention(RetentionPolicy.RUNTIME)
@@ -195,7 +193,7 @@ public class UserRequirement implements Requirement<User>, PropertyConfiguration
                 this.ip = ip;
         }
 }
-
+</code></pre>
 ### Requirement with custom schema ===
 Makes use of Red Deer configuration file but provides its own XML schema. This is more complex than property based configuration but prevents you from typoes, allows you to refactor your code without a need for changes in configuration files and you can mark some properties as required so that XML schema validation will prevents you from forgetting some parameters. It is intended mainly if you provide your requirements for other teams or components.
 
@@ -203,7 +201,7 @@ Makes use of Red Deer configuration file but provides its own XML schema. This i
 You've got many configuration options or you are gonna to use the user requirements in several configuration files. You can create a simple XSD schema and read it using JAXB annotations and all withing Red Deer configuration file.
 
 ### Configuration file
-
+<pre><code>
 <?xml version="1.0" encoding="UTF-8"?>
 <testrun
         xmlns="http://www.jboss.org/NS/Req"
@@ -219,9 +217,9 @@ You've got many configuration options or you are gonna to use the user requireme
                 </user:user-requirement>
         </requirements>
 </testrun>
-
+</code></pre>
 ### XSD schema (user-schema.xsd)
-
+<pre><code>
 <?xml version="1.0" encoding="UTF-8"?>
 <xs:schema
         xmlns:xs="http://www.w3.org/2001/XMLSchema"
@@ -253,10 +251,10 @@ You've got many configuration options or you are gonna to use the user requireme
                 </xs:complexContent>
         </xs:complexType>
 </xs:schema>
-
+</code></pre>
 ### Requirement usage
 This is how you declare the requirement that user with name ''admin'' has to be present in the database:
-
+<pre><code>
 @RunWith(RedDeerSuite.class)
 @User(name="admin")
 public class UserTest {
@@ -265,11 +263,10 @@ public class UserTest {
 
         }
 }
-
+</code></pre>
 ### Requirement configuration
 To read the configuration from Red Deer's configuration file using your own schema you need to create a configuration object with JAXB annotaions.
-
-
+<pre><code>
 @XmlRootElement(name="user-requirement", namespace="http://www.jboss.org/NS/user-schema")
 public class UserConfiguration {
 
@@ -305,11 +302,10 @@ public class UserConfiguration {
         public void setDbName(String dbName) {
                 this.dbName = dbName;
         }
-
+</code></pre>
 ### Requirement
 Since it is possible to use requirements without any configuration or with property based configuration, you need to let Red Deer know that you'd like to use custom configuration by implementing CustomConfiguration. You'll also need to say the class of JAXB annotated object (called configuration).
-
-
+<pre><code>
 public class UserRequirement implements Requirement<User>, CustomConfiguration<UserConfiguration> {
 
         @Retention(RetentionPolicy.RUNTIME)
@@ -350,4 +346,4 @@ public class UserRequirement implements Requirement<User>, CustomConfiguration<U
                 this.userConfiguration = config;
         }
 }
-
+</doe></pre>
