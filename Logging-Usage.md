@@ -22,6 +22,8 @@ For logging purposes Red Deer uses [Apache Log4J library](http://logging.apache.
 
 add `-D-Dxxxlog4j.configuration=file:/home/reddeertest/custom.xml` to Run Configuration > Arguments > VM arguments when running directly from Eclipse IDE.
 
-3. To check if proper configuration file is used system property `log4j.debug` can be used. When used Log4J will log his own settings to console. To set this property when running tests from Eclipse IDE do this:
+**To check if proper configuration file is used do this:**
+
+1. specify system property `log4j.debug`. When used Log4J will log his own settings to console. To set this property when running tests from Eclipse IDE do this:
 
 add `-Dlog4j.debug` to Run Configuration > Arguments > VM arguments when running directly from Eclipse IDE.
