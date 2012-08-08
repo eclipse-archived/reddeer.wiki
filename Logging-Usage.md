@@ -1,6 +1,6 @@
 For logging purposes Red Deer uses [Apache Log4J library](http://logging.apache.org/log4j).
 
-Here are instruction for common usage of logging within Red Deer project:
+**Here are instructions for common usage of logging within Red Deer project:**
 
 1. Add org.apache.log4j plugin to Red Deer plugin dependencies within MANIFEST.MF file of Red Deer plugin where logging is needed.
 
@@ -13,3 +13,15 @@ Here are instruction for common usage of logging within Red Deer project:
     `protected final Logger log = Logger.getLogger(this.getClass());`
 
 5. Use methods of Log instance as appropriate.
+
+**To override default configuration stored within plugin do this:**
+
+1. Create custom log4 configuration file with required setting
+
+2. Use system property `log4j.configuration` with proper format to specify location of custom log4 configuration file when running tests e.g.
+
+add `-D-Dxxxlog4j.configuration=file:/home/reddeertest/custom.xml` to Run Configuration > Arguments > VM arguments when running directly from Eclipse IDE.
+
+3. To check if proper configuration file is used system property `log4j.debug` can be used. When used Log4J will log his own settings to console. To set this property when running tests from Eclipse IDE do this:
+
+add `-Dlog4j.debug` to Run Configuration > Arguments > VM arguments when running directly from Eclipse IDE.
