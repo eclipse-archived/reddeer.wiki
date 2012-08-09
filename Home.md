@@ -2,12 +2,12 @@ DRAFT, Incubation!
 
 RedDeer project aims to provide framework for integration testing of Eclipse-based based applications and plugins
 
-## For Red Deer User section (testers & developers)
+## User section (testers & developers)
 * Getting started (TBD)
 * Reference guide (TBD)
 * FAQ (TBD)
 
-## For Red Deer Developer section (commiters + contributors)
+## Developer section (commiters + contributors)
 * Howto contribute (TBD)
 * ...
 
