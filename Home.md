@@ -8,7 +8,7 @@ RedDeer project aims to provide framework for integration testing of Eclipse-bas
   * [org.jboss.reddeer.swt](https://github.com/jboss-reddeer/reddeer/wiki/SWT-Layer-usage)
   * org.jboss.reddeer.jface
   * org.jboss.reddeer.workbench
-* FAQ (TBD)
+* [FAQ for Users] (https://github.com/jboss-reddeer/reddeer/wiki/FAQ-for-users)
 
 ## Contributors section
 * General guideline
@@ -19,7 +19,7 @@ RedDeer project aims to provide framework for integration testing of Eclipse-bas
   * org.jboss.reddeer.workbench
   * org.jboss.reddeer.eclipse
 * [Logging in Reddeer] (https://github.com/jboss-reddeer/reddeer/wiki/Logging-Usage)
-* [Commiters FAQ] (https://github.com/jboss-reddeer/reddeer/wiki/Howto)
+* FAQ for contributors (TBD)
 
 
  
