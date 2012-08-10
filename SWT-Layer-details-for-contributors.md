@@ -2,7 +2,7 @@
 
 ### General instructions
 * always try to make it user-friendly and readable for a client and other commiters
-* don't overengineer - make it simple and simply maintainable, use generic reasonably
+* don't overengineer - make it simple and simply maintainable, use generics reasonably
 * make tests (see plugin org.jboss.reddeer.swt.tests)
 * try to make your methods safe and reliable for any situation (widgets created statically, dynamically, latency, etc.)
 
