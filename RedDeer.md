@@ -2,7 +2,7 @@ DRAFT, Incubation!
 
 RedDeer project aims to provide framework for integration testing of Eclipse-based based applications and plugins
 
-## User section
+## Red Deer user section
 * Getting started (TBD)
   * [org.jboss.reddeer.junit](https://github.com/jboss-reddeer/reddeer/wiki/JUnit)
   * [org.jboss.reddeer.swt](https://github.com/jboss-reddeer/reddeer/wiki/SWT-Layer-usage)
