@@ -2,21 +2,21 @@ DRAFT, Incubation!
 
 RedDeer project aims to provide framework for integration testing of Eclipse-based based applications and plugins
 
-## User section (testers & developers)
+## User section
 * Getting started (TBD)
   * [org.jboss.reddeer.junit](https://github.com/jboss-reddeer/reddeer/wiki/JUnit)
   * [org.jboss.reddeer.swt](https://github.com/jboss-reddeer/reddeer/wiki/SWT-Layer-usage)
   * org.jboss.reddeer.jface
   * org.jboss.reddeer.workbench
-for-contributors)
 * FAQ (TBD)
 
-## Developer section (commiters + contributors)
+## Contributors section
 * Howto contribute to (TBD)
   * [org.jboss.reddeer.junit](https://github.com/jboss-reddeer/reddeer/wiki/JUnit)
   * [org.jboss.reddeer.swt](https://github.com/jboss-reddeer/reddeer/wiki/SWT-Layer-details-for-contributors)
+  * org.jboss.reddeer.jface
   * org.jboss.reddeer.workbench
-  * [SWT](https://github.com/jboss-reddeer/reddeer/wiki/SWT-Layer-details-for-contributors)
+  * org.jboss.reddeer.eclipse
 
 ## Other topics
 * [Logging in Reddeer] (https://github.com/jboss-reddeer/reddeer/wiki/Logging-Usage)
