@@ -1,6 +1,6 @@
 # SWT Layer(draft, incubation)
 
-SWT Layer provides API for SWT direct Widgets and Control manipulation partially based on [SWTBot](http://www.eclipse.org/swtbot/) and other API. 
+SWT Layer provides API for SWT direct Widgets and Control manipulation partially based on [SWTBot](http://www.eclipse.org/swtbot/). SWT Layer is used by higher level RedDeer plugins and it can be used as well outside RedDeer mainly when direct SWT Widgets manipulation is needed (mainly it's suitable for pure SWT application testing). If you're tetsing Eclipse or RCP application, it's better to use higher level RedDeer API usage (like org.jboss.tools.eclipse, etc).
 
 ### Usage
 just add `org.jboss.reddeer.swt` into your MANIFEST.MF
