@@ -1,6 +1,3 @@
-## RedDeer
-DRAFT, Incubation!
-
 RedDeer project aims to provide framework for integration testing of SWT and Eclipse-based based applications and plugins.
 
 ## User section
