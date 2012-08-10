@@ -9,7 +9,7 @@ RedDeer project aims to provide framework for integration testing of Eclipse-bas
 
 ## Developer section (commiters + contributors)
 * Howto contribute (TBD)
-* ...
+  * (SWT Layer)[https://github.com/jboss-reddeer/reddeer/wiki/SWT-Layer-details-for-contributors]
 
 ## General
 ### Layer details
