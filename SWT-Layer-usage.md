@@ -1,12 +1,11 @@
 # SWT Layer(draft, incubation)
 
-SWT Layer provides API for SWT direct Widgets and Control manipulation currently based on [SWTBot](http://www.eclipse.org/swtbot/) and other API. 
+SWT Layer provides API for SWT direct Widgets and Control manipulation partially based on [SWTBot](http://www.eclipse.org/swtbot/) and other API. 
 
 ### Usage
 just add `org.jboss.reddeer.swt` into your MANIFEST.MF
 
 ## Basic client usage examples
-### Control instances API
 <pre>
 <code>
 // Object lookup
