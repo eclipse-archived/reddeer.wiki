@@ -4,21 +4,19 @@ RedDeer project aims to provide framework for integration testing of Eclipse-bas
 
 ## User section (testers & developers)
 * Getting started (TBD)
-* Reference guide (TBD)
+  * [org.jboss.reddeer.junit](https://github.com/jboss-reddeer/reddeer/wiki/JUnit)
+  * [org.jboss.reddeer.swt](https://github.com/jboss-reddeer/reddeer/wiki/SWT-Layer-usage)
+  * org.jboss.reddeer.jface
+  * org.jboss.reddeer.workbench
+for-contributors)
 * FAQ (TBD)
 
 ## Developer section (commiters + contributors)
-* Howto contribute (TBD)
-  * [SWT Layer](https://github.com/jboss-reddeer/reddeer/wiki/SWT-Layer-details-for-contributors)
-
-## General
-### Layer details
-* Direct layer
-* [SWT layer](https://github.com/jboss-reddeer/reddeer/wiki/SWT%20Layer)
-* JFace layer
-* Eclipse layer
-* [JUnit layer](https://github.com/jboss-reddeer/reddeer/wiki/JUnit)
-* Zest layer
+* Howto contribute to (TBD)
+  * [org.jboss.reddeer.junit](https://github.com/jboss-reddeer/reddeer/wiki/JUnit)
+  * [org.jboss.reddeer.swt](https://github.com/jboss-reddeer/reddeer/wiki/SWT-Layer-details-for-contributors)
+  * org.jboss.reddeer.workbench
+  * [SWT](https://github.com/jboss-reddeer/reddeer/wiki/SWT-Layer-details-for-contributors)
 
 ## Other topics
 * [Logging in Reddeer] (https://github.com/jboss-reddeer/reddeer/wiki/Logging-Usage)
