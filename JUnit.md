@@ -371,3 +371,96 @@ public class UserRequirement implements Requirement<User>, CustomConfiguration<U
 }
 </code>
 </pre>
+### Accessing XML configuration from within test class
+It is possible to inject the whole Requirement instance into the test class so that you are able to access the configuration defined in the XML file. 
+
+#### Example
+You need to access user's password (defined in the XML configuration file) in your test.  You can inject the whole UserRequirement instance into the test's property and access all data that the requirement exposes.  
+
+#### Configuration file
+<pre>
+    &lt;?xml version="1.0" encoding="UTF-8"?>
+    &lt;testrun
+        xmlns="http://www.jboss.org/NS/Req"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.jboss.org/NS/Req RedDeerSchema.xsd">
+
+        &lt;requirements>
+                &lt;requirement class="org.jboss.reddeer.wiki.user.db.password.UserRequirement" name="userRequirement">
+			&lt;property key="name" value="USERS_ADMINISTRATION" />
+			&lt;property key="ip" value="127.0.0.1" />
+			&lt;property key="password" value="abc123" />
+		&lt;/requirement>
+        &lt;/requirements>
+    &lt;/testrun>
+</pre>
+#### Requirement usage
+This is how you inject the UserRequirement instance into the test and access the password.
+<pre>
+<code>
+@RunWith(RedDeerSuite.class)
+@User(name="admin")
+public class UserTest {
+	
+	@InjectRequirement
+	private UserRequirement userRequirement;
+	
+	@Test
+	public void test(){
+		System.out.println(userRequirement.getPassword());
+	}
+}
+</code>
+</pre>
+#### Requirement
+The UserRequirement need to provide methods for accessing data (in this case getPassword()). 
+<pre>
+<code>
+public class UserRequirement implements Requirement<User>, PropertyConfiguration{
+
+	@Retention(RetentionPolicy.RUNTIME)
+	@Target(ElementType.TYPE)
+	public @interface User {
+		String name();
+	}
+	
+	private User user;
+	
+	private String name;
+	
+	private String ip;
+	
+	private String password;
+	
+	public boolean canFulfill() {
+		// return true if you can connect to the database
+		return true;
+	}
+
+	public void fulfill() {
+		user.name();
+		// create an admin user in the database if it does not exist yet
+	}
+	
+	@Override
+	public void setDeclaration(User user) {
+		this.user = user;
+	}
+	
+	public void setName(String name) {
+		this.name = name;
+	}
+	
+	public void setIp(String ip) {
+		this.ip = ip;
+	}
+	
+	public void setPassword(String password) {
+		this.password = password;
+	}
+	
+	public String getPassword() {
+		return password;
+	}
+</code>
+</pre>
