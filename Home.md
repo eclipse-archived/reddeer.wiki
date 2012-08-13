@@ -2,8 +2,8 @@ RedDeer project aims to provide framework for integration testing of SWT and Ecl
 
 ## User section
 * Getting started (TBD)
-  * [org.jboss.reddeer.junit](https://github.com/jboss-reddeer/reddeer/wiki/JUnit)
-  * [org.jboss.reddeer.swt](https://github.com/jboss-reddeer/reddeer/wiki/SWT-Layer-usage)
+  * [JUnit support](https://github.com/jboss-reddeer/reddeer/wiki/JUnit)
+  * [SWT layer](https://github.com/jboss-reddeer/reddeer/wiki/SWT-Layer-usage)
   * org.jboss.reddeer.jface
   * org.jboss.reddeer.workbench
 * [FAQ for Users] (https://github.com/jboss-reddeer/reddeer/wiki/FAQ-for-users)
