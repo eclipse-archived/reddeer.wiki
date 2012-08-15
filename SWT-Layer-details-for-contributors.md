@@ -24,9 +24,9 @@ object properties
     * INCORRECT impl.: RegexShell, ShellByTitle
   * For widgets using various matchers create specific constructors
     * Constructors that should be implemented: 
-    * DefaultWidget(), DefaultWidget(String title), DefaultWidget(Regex regex), DefaultWidget(Matchers... matchers), etc.
+    * DefaultWidget(), DefaultWidget(String title), DefaultWidget(Matchers... matchers), etc.
 
-### Matchers (TBD)
+### Matchers 
 
 ### Conditions (TBD)
 
