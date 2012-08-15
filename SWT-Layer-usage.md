@@ -35,10 +35,25 @@ Menu menu = new ShellMenu(m.getMatchers());
 </pre>
 
 ## Exception handling
+These are thrown by Reddeer SWT layer
 <pre>
 <code>
 WidgetNotAvailableException - widget was not found or it's unavailable, usually thrown by widget constructor
 WidgetLostException() - widget was available but it's lost, usually thrown by widget method
 DuplicateWidgetException() - multiple objects fulfils matching criteria 
+</code>
+</pre>
+
+If you want to react to these exception you need to catch them in your code:
+
+
+<pre>
+<code>
+try {
+  Button b = new PushButton("OK");
+}
+catch (WidgetNotAvailableException e) {
+ doSomething();
+}
 </code>
 </pre>
