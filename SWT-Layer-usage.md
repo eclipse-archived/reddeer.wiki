@@ -17,6 +17,20 @@ assertEquals("Eclipse",shell.getTitle());
 Button button = new PushButton("Ok");
 // Object manipulation
 button.click();
+
+// Select menuitem of the shell
+Menu menu = new ShellMenu("Window","Properties");
+menu.select();
+
+</code>
+</pre>
+
+## Matchers
+Menu instances provides constructors to allow use predefined or users custom matchers and multi-matchers builders (for regex lookup, etc.)
+<pre>
+<code>
+RegexMatchers m = new RegexMatchers("Win.*", "Prefz.*");
+Menu menu = new ShellMenu(m.getMatchers());
 </code>
 </pre>
 
