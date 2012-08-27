@@ -1,5 +1,8 @@
 RedDeer project aims to provide framework for integration testing of SWT and Eclipse-based based applications and plugins.
 
+Red Deer's goal is to provide support for operating Eclipse user interface so that you can focus on writing 
+your business logic instead of tweaking around low-level eclipse specific tasks like "_how to open my view_" or "_how to find out if the server has already started_".
+
 ## User section
 * Getting started (TBD)
   * [JUnit layer](https://github.com/jboss-reddeer/reddeer/wiki/JUnit)
