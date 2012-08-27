@@ -9,6 +9,14 @@ Red Deer is divided into several layers:
 
 Red Deer is designed to be easily extensible so that you can not only make use of default behaviour, you can extend any class and modify it. 
 
+This is a short example of how the Red Deer's API looks like:
+
+<pre><code>
+ServersView serversView = new ServersView();
+Server server = serversView.getServer("My Server");
+server.start();
+</code></pre>
+Note that you do not have to worry to wait for the server to start - the framework will take care of it for you. 
 ## User section
 * Getting started (TBD)
   * [JUnit layer](https://github.com/jboss-reddeer/reddeer/wiki/JUnit)
