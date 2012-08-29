@@ -19,7 +19,7 @@ server.start();
 Note that you do not have to worry to wait for the server to start - the framework will take care of it for you. 
 ## User section
 * Getting started (TBD)
-* [Preparing test requirements](https://github.com/jboss-reddeer/reddeer/wiki/JUnit)
+* [Preparing test requirements](https://github.com/jboss-reddeer/reddeer/wiki/Requirements)
 * Usage
   * [SWT layer](https://github.com/jboss-reddeer/reddeer/wiki/SWT-Layer-usage)
   * JFace layer
@@ -31,7 +31,7 @@ Note that you do not have to worry to wait for the server to start - the framewo
 ## Contributors section
 * General guideline
 * Howto contribute to (TBD)
-  * JUnit layer
+  * [JUnit component](https://github.com/jboss-reddeer/reddeer/wiki/JUnit)
   * [SWT Layer](https://github.com/jboss-reddeer/reddeer/wiki/SWT-Layer-details-for-contributors)
   * JFace Layer
   * Workbench Layer
