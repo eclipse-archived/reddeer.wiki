@@ -1,4 +1,3 @@
-## Requirements
 Requirement represents one prerequisite of a test (e.g. created user or running server). It consists of two parts:
 
  * requirement declaration (in a form of annotation)
