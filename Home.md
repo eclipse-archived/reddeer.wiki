@@ -20,6 +20,7 @@ Note that you do not have to worry to wait for the server to start - the framewo
 ## User section
 * Getting started (TBD)
 * [Preparing test requirements](https://github.com/jboss-reddeer/reddeer/wiki/JUnit)
+* Usage
   * [SWT layer](https://github.com/jboss-reddeer/reddeer/wiki/SWT-Layer-usage)
   * JFace layer
   * Workbench layer
