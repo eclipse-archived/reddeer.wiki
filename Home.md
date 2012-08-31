@@ -26,7 +26,7 @@ Note that you do not have to worry to wait for the server to start - the framewo
 * [FAQ for Users] (https://github.com/jboss-reddeer/reddeer/wiki/FAQ-for-users)
 
 ## Contributors section
-* General guideline
+* [General guidelines](https://github.com/jboss-reddeer/reddeer/wiki/General-guidelines)
 * Howto contribute to (TBD)
   * [JUnit component](https://github.com/jboss-reddeer/reddeer/wiki/JUnit)
   * [SWT Layer](https://github.com/jboss-reddeer/reddeer/wiki/SWT-Layer-details-for-contributors)
