@@ -21,11 +21,8 @@ Note that you do not have to worry to wait for the server to start - the framewo
 * Getting started (TBD)
 * [Preparing test requirements](https://github.com/jboss-reddeer/reddeer/wiki/Requirements)
 * Usage
-  * [SWT layer](https://github.com/jboss-reddeer/reddeer/wiki/SWT-Layer-usage)
-  * JFace layer
-  * Workbench layer
-  * Eclipse layer
-
+  * [Wizards](https://github.com/jboss-reddeer/reddeer/wiki/Wizards)
+  * [SWT components](https://github.com/jboss-reddeer/reddeer/wiki/SWT-Layer-usage)
 * [FAQ for Users] (https://github.com/jboss-reddeer/reddeer/wiki/FAQ-for-users)
 
 ## Contributors section
