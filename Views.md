@@ -4,9 +4,9 @@ You could use these steps when creating a new view:
 * identify all important objects on the view, e. g. projects and items in projects (these might not be just files but also classpath containers)
 * identify operations on the view
 * assign operations to view and objects
-** view typically contains operations available if no object is selected
-** object typically contains operations available when selected. 
-** usually it is not necessary to have a public select method on an object or view, it should be private and called during every operation
+  * view typically contains operations available if no object is selected
+  * object typically contains operations available when selected. 
+  * usually it is not necessary to have a public select method on an object or view, it should be private and called during every operation
 
 Example:
 The servers view contains only methods for creating a new server (the operation invokes NewServerWizardDialog that is returned by newServer() method) and for retrieving server instances. Other operations are on Server class. 
