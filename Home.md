@@ -33,6 +33,7 @@ Note that you do not have to worry to wait for the server to start - the framewo
   * JFace Layer
   * Workbench Layer
   * Eclipse Layer
+    * [Views] (https://github.com/jboss-reddeer/reddeer/wiki/Views)
 
 * [Logging in Reddeer] (https://github.com/jboss-reddeer/reddeer/wiki/Logging-Usage)
 
