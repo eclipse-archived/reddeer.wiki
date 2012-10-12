@@ -1,38 +1,30 @@
-Requirement represents one prerequisite of a test (e.g. created user or running server). It consists of two parts:
-
+A requirement represents one prerequisite required by a test (e.g. created user or running server). Each requirement consists of two parts:
  * requirement declaration (in a form of annotation)
  * code for fulfilling the requirement (java class)
 
-If the requirement cannot be fulfilled the test is not executed.That is the biggest difference from the @BeforeClass annotation from JUnit framework.
+The biggest difference between a Red Deer requirement and the the @BeforeClass annotation from the JUnit framework is that if a requirement cannot be fulfilled the test is not executed.
+
+***
 
 ### Simple Requirement
-consists just from an annotation without any parameters and from the fulfilling class.
+A simple requirement consists of just an annotation without any parameters and the fulfilling class.
 
 #### Example
-You have a test that requires admin user to be present in the database. You do not care if it is already there or not. If not, you want it to be created before the test methods are executed.
+Let's say you have a test that requires a database admin user account to be defined. You do not care if the user account already exists when the test is run. If the account does not exist, you want it to be created before the test methods are executed.
 
 #### Requirement usage
 This is how you declare the requirement that admin user has to be present in the database:
-
-<pre>
-<code>
-@RunWith(RedDeerSuite.class)
+<pre><code>@RunWith(RedDeerSuite.class)
 @AdminUser
 public class AdminUserTest {
         @Test
         public void test(){
-
         }
-}
-</code>
-</pre>
+}</code></pre>
 
-#### Requirement 
+#### Requirement Fulfilling Class
 This is how you create a class for fulfilling the declared requirement (the annotation needs to be an inner member of the class implementing Requirement interface)
-
-<pre>
-<code>
-public class AdminUserRequirement implements Requirement<AdminUser> {
+<pre><code>public class AdminUserRequirement implements Requirement<AdminUser> {
 
         @Retention(RetentionPolicy.RUNTIME)
         @Target(ElementType.TYPE)
@@ -52,20 +44,18 @@ public class AdminUserRequirement implements Requirement<AdminUser> {
         public void setDeclaration(AdminUser declaration) {
                 // no need to access the annotation
         }
-}
-</code>
-</pre>
+}</code></pre>
+
+***
 
 ### Requirement with parameters
-consists of an annotation with several parameters and from the fulfilling class that can access those parameters.
+A requirement with parameters consists of an annotation with several parameters and from the fulfilling class that can access those parameters.
 
 #### Example
-If you do not want a special requirement for each user you can create an annotation with user name parameter. The requirement fulfilling code will have access to that parameter and will create an appropriate user in the database if needed.
+If you do not want a special requirement for each database user you can create an annotation with a user name parameter. The requirement fulfilling code will have access to that parameter and will create an appropriate user in the database if needed.
 
 #### Requirement usage
-This is how you declare the requirement that user with name ''admin'' has to be present in the database:
-<pre>
-<code>
+This is how you declare the requirement that user with name ''admin'' has to be present in the database:<pre><code>
 @RunWith(RedDeerSuite.class)
 @User(name="admin")
 public class UserTest {
@@ -73,14 +63,11 @@ public class UserTest {
         public void test(){
 
         }
-}
-</code>
-</pre>
-#### Requirement
+}</code></pre>
+
+#### Requirement Fulfilling Class
 This is how you access the parameters of the declared annotation.
-<pre>
-<code>
-public class UserRequirement implements Requirement<User> {
+<pre><code>public class UserRequirement implements Requirement<User> {
 
         @Retention(RetentionPolicy.RUNTIME)
         @Target(ElementType.TYPE)
@@ -104,19 +91,17 @@ public class UserRequirement implements Requirement<User> {
         public void setDeclaration(User user) {
                 this.user = user;
         }
-}
-</code>
-</pre>
+}</code></pre>
+
+***
+
 ### Requirements Configuration
-Red Deer JUnit component provides support for easy test run configuration by providing its own XML schema. To create a test run configuration you need to create the XML file and point Red Deer either to that file or to the folder containing several XML configuration files by specifying the following property on the command line:
-<pre>
-<code>
--Dreddeer.config=/home/path/to/file/or/directory
-</code>
-</pre>
+The Red Deer JUnit component provides support for easy test run configuration by providing its own XML schema. To create a test run configuration you need to create the XML file and point Red Deer either to that file or to the folder containing several XML configuration files by specifying the following property on the command line when you run your test:
+<pre><code>-Dreddeer.config=/home/path/to/file/or/directory</code></pre>
+
 You can make use of this configuration file to configure your own requirements in two ways:
 
- * Use simple property based (key-value) configuration. You need to provide setter methods in you requirement class for each configuration property.
+ * Use simple property based (key-value) configuration. You need to provide setter methods in your requirement fulfilling class for each configuration property.
  * Create your own XML schema that can be hooked into the XML configuratio file. You need to create a special configuration object that will be injected into your requirement.
 
 ### Requirement with property based configuration
