@@ -18,28 +18,4 @@ server.start();
 </code></pre>
 Note that you do not have to worry to wait for the server to start - the framework will take care of it for you so you can focus on your test logic!
 
-
-## User section
-* [Getting started] (https://github.com/jboss-reddeer/reddeer/wiki/Getting-Started)
-* [Preparing test requirements](https://github.com/jboss-reddeer/reddeer/wiki/Requirements)
-* Usage
-  * [Wizards](https://github.com/jboss-reddeer/reddeer/wiki/Wizards)
-  * [SWT components](https://github.com/jboss-reddeer/reddeer/wiki/SWT-Layer-usage)
-* [FAQ for Users] (https://github.com/jboss-reddeer/reddeer/wiki/FAQ-for-users)
-
-## Contributors section
-* [General guidelines](https://github.com/jboss-reddeer/reddeer/wiki/General-guidelines)
-* Howto contribute to (TBD)
-  * [JUnit component](https://github.com/jboss-reddeer/reddeer/wiki/JUnit)
-  * [SWT Layer](https://github.com/jboss-reddeer/reddeer/wiki/SWT-Layer-details-for-contributors)
-  * JFace Layer
-  * Workbench Layer
-  * Eclipse Layer
-    * [Views] (https://github.com/jboss-reddeer/reddeer/wiki/Views)
-
-* [Logging in Reddeer] (https://github.com/jboss-reddeer/reddeer/wiki/Logging-Usage)
-
-* FAQ for contributors (TBD)
-
-
  
