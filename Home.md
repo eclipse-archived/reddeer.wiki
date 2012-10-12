@@ -10,7 +10,7 @@ Red Deer also includes a JUnit component to enable you to organize your tests an
 
 In addition, Red Deer is designed to be easily extensible so that you can not only make use of default behaviour, you can extend any class and modify it. 
 
-Here's a short example Red Deer's API:
+Here's a short example of Red Deer's API:
 
 <pre><code>ServersView serversView = new ServersView();
 Server server = serversView.getServer("My Server");
