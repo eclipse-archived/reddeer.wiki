@@ -1,5 +1,3 @@
-TBD
-
 [Prerequisites to Using Red Deer][prereq] 
 
 * Prerequisites to Using Red Deer
@@ -8,6 +6,4 @@ TBD
 * Building Your First Red Deer Test
 * What's Next?
 
-
-[prereq]: tbd
 
