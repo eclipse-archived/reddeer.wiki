@@ -1,4 +1,4 @@
-The Red Deer project aims to provide a framework to support building automated Eclipse tests. Red Deer operates the Eclipse user interface so that you can focus on writing tests for your business logic instead of tweaking around low-level eclipse specific tasks like "_how to open my view_" or "_how to find out if the server has already started_".
+The goal of the Red Deer project is to provide an extendable framework to support building automated Eclipse tests. Red Deer operates the Eclipse user interface so that you can focus on writing tests for your business logic instead of tweaking around low-level eclipse specific tasks like "_how to open my view_" or "_how to find out if the server has already started_".
 
 Red Deer is divided into several layers. This design allows you to use the framework to test pure SWT applications as well as Eclipse plugins. The layers are: 
 * SWT layer - capable of finding and operating SWT widgets. At present, this layer is based on SWTBot library, however, this might change in the future
