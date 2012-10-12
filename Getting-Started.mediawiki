@@ -6,17 +6,8 @@
 * Building Your First Red Deer Test
 * What's Next?
 
-== part 1 ==
+<div id="what_to_link_to">text</div>
 
-== part 2 ==
-
-== part 3 ==
-
-
-
-<div id="NameOfAnchorHere">optional text</div>
-
-[[#top|current page]]
 
 
 
