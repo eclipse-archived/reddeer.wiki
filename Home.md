@@ -6,15 +6,17 @@ Red Deer is divided into several layers. This design allows you to use the frame
 * Workbench layer - contains classes for operating components specific to Eclipse e.g. View
 * Eclipse layer - contains classes capable for operating concrete Eclipse parts - PackageExplorer, ServersView etc. 
 
-Red Deer is designed to be easily extensible so that you can not only make use of default behaviour, you can extend any class and modify it. 
+Red Deer also includes a JUnit component to enable you to organize your tests and to define configuration prerequisites required by the tests. 
 
-Here's a short example of what Red Deer's API looks like:
+In addition, Red Deer is designed to be easily extensible so that you can not only make use of default behaviour, you can extend any class and modify it. 
+
+Here's a short example Red Deer's API:
 
 <pre><code>ServersView serversView = new ServersView();
 Server server = serversView.getServer("My Server");
 server.start();
 </code></pre>
-Note that you do not have to worry to wait for the server to start - the framework will take care of it for you. 
+Note that you do not have to worry to wait for the server to start - the framework will take care of it for you so you can focus on your test logic!
 ## User section
 * Getting started (TBD)
 * [Preparing test requirements](https://github.com/jboss-reddeer/reddeer/wiki/Requirements)
