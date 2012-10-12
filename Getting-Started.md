@@ -4,8 +4,5 @@
 * Building Your First Red Deer Test
 * What's Next?
 
-<div id="what_to_link_to">text</div>
-
-[[#what_to_link_to]]
 
 
