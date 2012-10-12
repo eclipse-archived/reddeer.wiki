@@ -1,3 +1,1 @@
-A sidebar for the Red Deer wiki
-
-Content TBD
+* **[Home](/jboss-reddeer/reddeer/wiki)**
