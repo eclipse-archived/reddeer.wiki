@@ -1,6 +1,10 @@
 # SWT Layer(draft, incubation)
 
-SWT Layer provides API for SWT direct Widgets and Control manipulation partially based on [SWTBot](http://www.eclipse.org/swtbot/). SWT Layer is used by higher level RedDeer plugins and it can be used as well outside RedDeer mainly when direct SWT Widgets manipulation is needed (mainly it's suitable for pure SWT application testing). If you're tetsing Eclipse or RCP application, it's better to use higher level RedDeer API usage (like org.jboss.tools.eclipse, etc).
+The Red Deer SWT layer provides an API for directly accessing and manipulating SWT Widgets and Controls based on [SWTBot](http://www.eclipse.org/swtbot/). 
+
+The SWT Layer is used by higher level RedDeer plugins. If you're testing Eclipse or RCP applications (for example,org.jboss.tools.eclipse), it's easier to use the higher level Red Deer API.
+
+The SWT Layer can be used outside of Red Deer when direct SWT Widget manipulation is needed, making it it suitable for pure SWT application testing.
 
 ### Usage
 just add `org.jboss.reddeer.swt` into your MANIFEST.MF
@@ -57,3 +61,38 @@ catch (WidgetNotAvailableException e) {
 }
 </code>
 </pre>
+
+### Current Scope of Implementation
+
+As of October 2012, these classes have been implemented in the SWT Layer [https://github.com/jboss-reddeer/reddeer/tree/master/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/api] (https://github.com/jboss-reddeer/reddeer/tree/master/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/api)
+
+* Browser.java
+* Button.java
+* Canvas.java
+* CLabel.java
+* Combo.java
+* Composite.java
+* CoolBar.java
+* CTabFolder.java
+* DateTime.java
+* ExpandBar.java
+* Group.java
+* Label.java
+* Link.java
+* List.java
+* Menu.java
+* ProgressBar.java
+* Sash.java
+* Scale.java
+* ScrolledComposite.java
+* Shell.java
+* Slider.java
+* Spinner.java
+* StyledText.java
+* TabFolder.java
+* Table.java
+* Text.java
+* ToolBar.java
+* Tray.java
+* TreeItem.java
+* Tree.java
