@@ -16,7 +16,7 @@
 
 <div id="NameOfAnchorHere">optional text</div>
 
-[[#NameOfAnchorHere|current page]]
+[[#top|current page]]
 
 
 
