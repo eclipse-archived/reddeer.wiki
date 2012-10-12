@@ -1,6 +1,6 @@
 TBD
 
-[[Prerequisites to Using Red Deer](prereq)] 
+[Prerequisites to Using Red Deer][prereq] 
 
 * Prerequisites to Using Red Deer
 * Downloading Red Deer
