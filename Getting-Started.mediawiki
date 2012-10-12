@@ -12,4 +12,7 @@
 
 == part 3 ==
 
+[[#NameOfAnchorHere]]
+
+<div id="NameOfAnchorHere">optional text</div>
 
