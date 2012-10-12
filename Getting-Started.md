@@ -7,7 +7,7 @@
 
 # Contents
 * **[Home](/jboss-reddeer/reddeer/wiki)**
-* **[Text](/jboss-reddeer/reddeer/wiki/Getting-Started#prereq)**
+* **[Prerequisites to Using Red Deer](/jboss-reddeer/reddeer/wiki/Getting-Started#prereq)**
 * **[Text](/jboss-reddeer/reddeer/wiki/Getting-Started#wiki-text-module)**
 * **[Text](/jboss-reddeer/reddeer/wiki/Getting-Started#wiki-text-module)**
 * **[Text](/jboss-reddeer/reddeer/wiki/Getting-Started#wiki-text-module)**
