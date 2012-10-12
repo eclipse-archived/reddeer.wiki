@@ -4,7 +4,7 @@
 * Building Your First Red Deer Test
 * What's Next?
 
-[my internal link][internal-ref]
+[[my internal link][internal-ref]]
 
 
 
