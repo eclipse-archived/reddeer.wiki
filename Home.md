@@ -17,6 +17,9 @@ Server server = serversView.getServer("My Server");
 server.start();
 </code></pre>
 Note that you do not have to worry to wait for the server to start - the framework will take care of it for you so you can focus on your test logic!
+
+
+## User section<a name="users">&nbsp;</a>
 ## User section
 * [Getting started] (https://github.com/jboss-reddeer/reddeer/wiki/Getting-Started)
 * [Preparing test requirements](https://github.com/jboss-reddeer/reddeer/wiki/Requirements)
