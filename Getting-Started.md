@@ -4,9 +4,10 @@
 * Building Your First Red Deer Test
 * What's Next?
 
-[my internal link](#internal-ref)
+== part 1 ==
+
+== part 2 ==
+
+== part 3 ==
 
 
-
-[internal-ref]
-hi!
