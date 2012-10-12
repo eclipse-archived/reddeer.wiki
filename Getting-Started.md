@@ -7,7 +7,10 @@
 
 # Contents
 * **[Home](/jboss-reddeer/reddeer/wiki)**
+
 * **[Prerequisites to Using Red Deer](/jboss-reddeer/reddeer/wiki/Getting-Started#wiki-prereq)**
+* **[Downloading Red Deer](/jboss-reddeer/reddeer/wiki/Getting-Started#wiki-download)**
+
 * **[Text](/jboss-reddeer/reddeer/wiki/Getting-Started#wiki-text-module)**
 
 ## Text module<a name="text-module">&nbsp;</a>
@@ -15,5 +18,5 @@ aaaaa
 
 ## Prerequisites to Using Red Deer<a name="prereq">&nbsp;</a>
 
-
+## Downloading Red Deer<a name="download">&nbsp;</a>
 
