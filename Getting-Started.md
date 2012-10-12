@@ -1,13 +1,5 @@
-* Prerequisites to Using Red Deer
-* Downloading Red Deer
-* Running the Examples
-* Building Your First Red Deer Test
-* What's Next?
-
-
 # Contents
 * **[Home](/jboss-reddeer/reddeer/wiki)**
-
 * **[Prerequisites to Using Red Deer](/jboss-reddeer/reddeer/wiki/Getting-Started#wiki-prereq)**
 * **[Downloading Red Deer](/jboss-reddeer/reddeer/wiki/Getting-Started#wiki-download)**
 * **[Running the Examples](/jboss-reddeer/reddeer/wiki/Getting-Started#wiki-examples)**
