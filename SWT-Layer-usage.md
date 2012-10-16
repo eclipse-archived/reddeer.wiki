@@ -42,9 +42,7 @@ Menu menu = new ShellMenu(m.getMatchers());
 These are thrown by Reddeer SWT layer
 <pre>
 <code>
-WidgetNotAvailableException - widget was not found or it's unavailable, usually thrown by widget constructor
-WidgetLostException() - widget was available but it's lost, usually thrown by widget method
-DuplicateWidgetException() - multiple objects fulfils matching criteria 
+SWTLayerException - exception indicates unexpected state on SWTLayer (widget not found, widget lost, multiple widgets, etc.)
 </code>
 </pre>
 
@@ -64,7 +62,7 @@ catch (WidgetNotAvailableException e) {
 
 ### Current Scope of Implementation
 
-As of October 2012, these classes have been implemented in the SWT Layer [https://github.com/jboss-reddeer/reddeer/tree/master/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/api] (https://github.com/jboss-reddeer/reddeer/tree/master/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/api)
+SWT Layer aims to implement these [https://github.com/jboss-reddeer/reddeer/tree/master/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/api] (https://github.com/jboss-reddeer/reddeer/tree/master/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/api)
 
 * Browser.java
 * Button.java
