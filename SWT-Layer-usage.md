@@ -54,7 +54,7 @@ If you want to react to these exception you need to catch them in your code:
 try {
   Button b = new PushButton("OK");
 }
-catch (WidgetNotAvailableException e) {
+catch (SWTLayerException e) {
  doSomething();
 }
 </code>
