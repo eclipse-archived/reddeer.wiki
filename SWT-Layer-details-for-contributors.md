@@ -38,8 +38,6 @@ There are also classes for constructing array of matchers, which are usable for 
 
 ### Conditions (TBD)
 
-
 ### Exceptions and Error Handling
-Widget should throw WidgetNotAvailableException, consider WidgetLostException and MultipleMatchException when it's resonable.
-
+SWT Layer should throw unchecked SWTLayerException with short but precise message what happened for unexpected state. If you need more indication, feel free to add some indicator properties that can be set into that Exception.
 
