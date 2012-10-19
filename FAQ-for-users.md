@@ -1,5 +1,11 @@
 # FAQ for users
 
+### Which version of Eclipse RedDeer supports?
+Currently only Eclipse 4.2.x (Juno) is supported
+
+### Is RedDeer suitable for a production environment?
+Not fully until version 1.0. Currently RedDeer can be used partially based on current state of implementation. API changes must be expected.
+
 ### How do I provide any actions after workbench is created or before it is closed?
 Red Deer does not provide any special support except for what already provides JUnit itself - extend the RedDeerSuite and override its run method. There you can close usage dialogs, welcome screen or do any cleanup before shutdown.
 
