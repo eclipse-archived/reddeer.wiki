@@ -2,7 +2,7 @@
 
 The Red Deer SWT layer provides an API for directly accessing and manipulating SWT Widgets and Controls based on [SWTBot](http://www.eclipse.org/swtbot/). 
 
-The SWT Layer is used by higher level RedDeer plugins. If you're testing Eclipse or RCP applications (for example,org.jboss.tools.eclipse), it's easier to use the higher level Red Deer API.
+The SWT Layer is used by higher level RedDeer plugins. If you're testing Eclipse or RCP applications (for example,org.jboss.tools.eclipse) you should use higher layers API (like Eclipse layer) for you tests. SWTLayer is intended to be used mainly for building higher abstraction levels and to be used in pure SWT applications.
 
 The SWT Layer can be used outside of Red Deer when direct SWT Widget manipulation is needed, making it it suitable for pure SWT application testing.
 
