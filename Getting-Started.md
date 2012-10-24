@@ -7,8 +7,8 @@
 * **[What's Next?](/jboss-reddeer/reddeer/wiki/Getting-Started#wiki-next)**
 
 ## Prerequisites to Using Red Deer<a name="prereq">&nbsp;</a>
-* Eclipse Juno
-* SWTBot
+* Eclipse Juno (JEE Package is recommended)
+* SWTBot (http://download.eclipse.org/technology/swtbot/helios/dev-build/update-site)
 
 ## Installing Red Deer<a name="download">&nbsp;</a>
 
