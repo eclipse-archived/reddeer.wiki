@@ -13,6 +13,9 @@ You don't have to bother with low level things and workarounds and can fully foc
 
 ![Comparsion](rd-vs-swtbot.png)
 
+### Is RedDeer using SWTBot?
+In current versions, yes.
+
 ### Which version of Eclipse RedDeer supports?
 Currently only Eclipse 4.2.x (Juno) is supported
 
