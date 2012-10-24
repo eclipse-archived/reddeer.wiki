@@ -1,6 +1,6 @@
 JBoss Red Deer - Quick Links
 * **[Home](/jboss-reddeer/reddeer/wiki)**
 * **[Getting Started](/jboss-reddeer/reddeer/wiki/Getting-Started)**
-* **[Differences Between SWTBot and Red Deer](/jboss-reddeer/reddeer/wiki/Differences-Between-SWTBot-and-Red-Deer)**
-* **[For Users](/jboss-reddeer/reddeer/wiki/For-Users)**
-* **[For Contributors](/jboss-reddeer/reddeer/wiki/For-Contributors)**
+* **[User section](/jboss-reddeer/reddeer/wiki/For-Users)**
+* **[Contributor section](/jboss-reddeer/reddeer/wiki/For-Contributors)**
+* **[FAQ](/jboss-reddeer/reddeer/wiki/FAQ-for-users)**
