@@ -1,5 +1,5 @@
 * [General guidelines](https://github.com/jboss-reddeer/reddeer/wiki/General-guidelines)
-* Howto contribute to (TBD)
+* Contribution specifics
   * [JUnit component](https://github.com/jboss-reddeer/reddeer/wiki/JUnit)
   * [SWT Layer](https://github.com/jboss-reddeer/reddeer/wiki/SWT-Layer-details-for-contributors)
   * JFace Layer
