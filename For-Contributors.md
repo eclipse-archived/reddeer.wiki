@@ -1,4 +1,4 @@
-* [General guidelines](https://github.com/jboss-reddeer/reddeer/wiki/General-guideline-for-constributors)
+* [General guidelines](https://github.com/jboss-reddeer/reddeer/wiki/General-guideline-for-contributors)
 * Contribution specifics
     * [JUnit component](https://github.com/jboss-reddeer/reddeer/wiki/JUnit)
     * [SWT Layer](https://github.com/jboss-reddeer/reddeer/wiki/SWT-Layer-details-for-contributors)
