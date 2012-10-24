@@ -7,8 +7,17 @@
 * **[What's Next?](/jboss-reddeer/reddeer/wiki/Getting-Started#wiki-next)**
 
 ## Prerequisites to Using Red Deer<a name="prereq">&nbsp;</a>
+* Eclipse Juno
+* SWTBot
 
-## Downloading Red Deer<a name="download">&nbsp;</a>
+## Installing Red Deer<a name="download">&nbsp;</a>
+
+* In Eclipse: Help -> Install New Software
+* Add one of the these update sites:
+    * Last stable: http://p2-reddeer.rhcloud.com/stable/
+    * Specific version:  http://p2-reddeer.rhcloud.com/release/[v0.0.1|v0.0.2]
+    * Devel site http://p2-reddeer.rhcloud.com/master/
+* Select All, Next, Next, Accept, Finish, Restart
 
 ## Running the Examples<a name="examples">&nbsp;</a>
 
