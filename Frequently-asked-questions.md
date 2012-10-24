@@ -1,13 +1,13 @@
 # FAQ for users
 
-### Why RedDeer was created
+### Why RedDeer was created?
 RedDeer was created to mainly solve several problems coming from SWTBot usage:
 * test instability
 * missing/problematic/not-working API for specific operations (ContextMenus, Trees, etc.)
 * no support for Eclipse Juno
 * no common API for high-level operations (specific view, etc.)
 
-### Why should I use RedDeer and not use SWTBot? 
+### Why should I use RedDeer instead of SWTBot? 
 SWTBot provides element operations for SWT and Eclipse parts. 
 * you don't have to bother with low level things
 * you can focus on testing things and not work around it
