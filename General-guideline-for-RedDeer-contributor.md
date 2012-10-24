@@ -16,6 +16,7 @@ You might consider these points while writing comments:
 ## SWTBot usage
 * if you know there are issues while using SWTBot it's highly recommended to reimplement it without any SWTBot dependencies
 * if it' easy to implement something without SWTBot usage you should be encouraged to do it
+* by default higher layers like eclipse and specific layers like direct and junit should not use SWTBot API at all
 
 ## Exception handling
 * if possible you should use unchecked Exceptions specific for layer you're using, like SWTLayerException, etc. 
@@ -25,6 +26,4 @@ You might consider these points while writing comments:
     * info (user readable information like "TreeItem 'Project1' is selected"
     * debug (for internal information like "Subitem matches string 'src')
     * error, typically used before throwing an exception if needed "Cannot add a new Server 'AS7 Server'"
-
-
 
