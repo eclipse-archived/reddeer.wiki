@@ -9,9 +9,9 @@ RedDeer was created to mainly solve several problems coming from SWTBot usage:
 
 ### Why should I use RedDeer instead of SWTBot? 
 SWTBot provides element operations for SWT and Eclipse parts. 
-* you don't have to bother with low level things
-* you can focus on testing things and not work around it
-* you have modular requirements support for various needs (runtimes, prerequisites, etc.)
+You don't have to bother with low level things and workarounds and can fully focus on things you're testing and test stability and reliability should be significantly better. For more see following comparison:
+
+![Comparsion](rd-vs-swtbot.png)
 
 ### Which version of Eclipse RedDeer supports?
 Currently only Eclipse 4.2.x (Juno) is supported
