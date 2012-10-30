@@ -19,7 +19,7 @@
     * Devel site http://p2-reddeer.rhcloud.com/master/
 * Select All, Next, Next, Accept, Finish, Restart
 
-## RedDeer and maven
+## RedDeer and Maven
 * if you have maven-based build and test executin then update test pom.xml to add all RedDeer dependencies
 ```xml
 <build>
