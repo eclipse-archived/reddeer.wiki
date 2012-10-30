@@ -22,7 +22,7 @@
 ## RedDeer and Maven/Tycho
 * if you have maven/tycho-based build and test execution then update test pom.xml to add all RedDeer dependencies
 ```xml
-<build>
+<project>
 ...
 <repositories>
    ...
@@ -41,7 +41,7 @@
    ...
 </repositories>
 ...
-</build>
+</project>
 
 ```
 
