@@ -36,10 +36,11 @@
       <releases>
          <enabled>true</enabled>
       </releases>
-</repository>
+   </repository>
+</repositories>
 ...
 </build>
-</repositories>
+
 ```
 
 ## Running the Examples<a name="examples">&nbsp;</a>
