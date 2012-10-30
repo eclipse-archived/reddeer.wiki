@@ -1,6 +1,6 @@
 # Frequently asked questions
 
-### Why RedDeer was created?
+### Why was RedDeer created?
 RedDeer was created to mainly solve several problems coming from SWTBot usage:
 * test instability
 * missing/problematic/not-working API for specific operations (ContextMenus, Trees, etc.)
