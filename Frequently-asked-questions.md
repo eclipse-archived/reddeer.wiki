@@ -16,8 +16,17 @@ You don't have to bother with low level things and workarounds and can fully foc
 ### Is RedDeer using SWTBot?
 In current versions, yes. This might change in the future.
 
+### Is Red Deer Eclipse Specific? Can I use it for Non-Eclipse SWT Tests?
+Red Deer is in the early stages of its development. The initial releases of Red Deer will focus on eclipse-based tests. In the future, Red Deer will support automated tests for all SWT-based applications. 
+
 ### Which version of Eclipse RedDeer supports?
 Currently only Eclipse 4.2.x (Juno) is supported
+
+### How is Red Deer Packaged?
+RedDeer is "packaged" as an update site: http://p2-reddeer.rhcloud.com/stable/
+
+### Can I access Multiple Versions of Red Deer?
+Yes, there are update sites for master branch (development), stable branch and releases (git tags). See http://p2-reddeer.rhcloud.com
 
 ### Is RedDeer suitable for a production environment?
 Not fully until version 1.0. Currently RedDeer can be used partially based on current state of implementation. API changes must be expected. But feel free ty try it and see the advantages.
