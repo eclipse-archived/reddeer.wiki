@@ -19,8 +19,8 @@
     * Devel site http://p2-reddeer.rhcloud.com/master/
 * Select All, Next, Next, Accept, Finish, Restart
 
-## RedDeer and Maven
-* if you have maven-based build and test executin then update test pom.xml to add all RedDeer dependencies
+## RedDeer and Maven/Tycho
+* if you have maven/tycho-based build and test execution then update test pom.xml to add all RedDeer dependencies
 ```xml
 <build>
 ...
@@ -28,7 +28,7 @@
    ...
    <repository>
       <id>red_deer</id>
-      <!-- replace url with any RedDeer update site you require --> 
+      <!-- replace url value with any RedDeer update site you require --> 
       <url>http://p2-reddeer.rhcloud.com/stable</url>
       <layout>p2</layout>
       <snapshots>
