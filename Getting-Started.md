@@ -19,6 +19,29 @@
     * Devel site http://p2-reddeer.rhcloud.com/master/
 * Select All, Next, Next, Accept, Finish, Restart
 
+## RedDeer and maven
+* if you have maven-based build and test executin then update test pom.xml to add all RedDeer dependencies
+```xml
+<build>
+...
+<repositories>
+   <repository>
+      <id>red_deer</id>
+      <!-- replace url with any RedDeer update site you require --> 
+      <url>http://p2-reddeer.rhcloud.com/stable</url>
+      <layout>p2</layout>
+      <snapshots>
+         <enabled>true</enabled>
+      </snapshots>
+      <releases>
+         <enabled>true</enabled>
+      </releases>
+</repository>
+...
+</build>
+</repositories>
+```
+
 ## Running the Examples<a name="examples">&nbsp;</a>
 
 ## Building Your First Red Deer Test<a name="building">&nbsp;</a>
