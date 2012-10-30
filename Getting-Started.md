@@ -25,6 +25,7 @@
 <build>
 ...
 <repositories>
+   ...
    <repository>
       <id>red_deer</id>
       <!-- replace url with any RedDeer update site you require --> 
@@ -37,6 +38,7 @@
          <enabled>true</enabled>
       </releases>
    </repository>
+   ...
 </repositories>
 ...
 </build>
