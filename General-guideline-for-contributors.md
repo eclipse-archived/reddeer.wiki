@@ -27,3 +27,7 @@ You might consider these points while writing comments:
     * debug (for internal information like "Subitem matches string 'src')
     * error, typically used before throwing an exception if needed "Cannot add a new Server 'AS7 Server'"
 
+### Testing of Red Deer
+* each added functionality has to be tested
+* new tests has to be placed respectively to *.test plugin
+* new test should extend [org.jboss.reddeer.swt.test.RedDeerTest.java](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.swt.test/src/org/jboss/reddeer/swt/test/RedDeerTest.java)
