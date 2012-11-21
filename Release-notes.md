@@ -1,3 +1,27 @@
-## Version:
-* 0.0.2
-* 0.0.1
+# Release notes
+
+### Comming version
+
+### 0.1
+* Command menus support added
+* Table implementation
+* ViewToolBar, WorkbenchToolbar and ToolItem support added
+* OutlineView Added
+* JavaPerspective Added
+* DataToolcs Connection profiles support added
+
+### Released versions
+
+### 0.0.2
+* ImportWizardDialog implemented
+* ConsoleView implemented
+* ErrorLog implemented
+
+### 0.0.1
+* Initial wait conditions added
+* Initial JUnit layer with XML configuration added
+* SWTLayer - Browser, Button, CLabel, Combo, Label, Menu, Shell, Text, Tree implementation addd
+* JFACE - Basic Wizard and Preference page implementation added
+* Workbench - Basic View implementation added
+* Basic regex lookup implementation added
+* Eclipse - NewJavaProjectWizard, PackageExplorer,ProblemsView, LogView,ServersView,NewRuntimeWizard added
