@@ -8,7 +8,8 @@
 * ViewToolBar, WorkbenchToolbar and ToolItem support added
 * OutlineView Added
 * JavaPerspective Added
-* DataToolcs Connection profiles support added
+* DataTools Connection profiles support added
+* Target platform moved to 4.2.1
 
 ### Released versions
 
