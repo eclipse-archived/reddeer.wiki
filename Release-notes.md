@@ -4,12 +4,12 @@
 
 ### 0.1
 * Command menus support added
-* Table implementation
+* Table implementation added
 * ViewToolBar, WorkbenchToolbar and ToolItem support added
-* OutlineView Added
-* JavaPerspective Added
+* OutlineView added
+* JavaPerspective added
 * DataTools Connection profiles support added
-* Target platform moved to 4.2.1
+* Target platform changed to 4.2.1
 
 ### Released versions
 
