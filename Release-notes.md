@@ -1,8 +1,10 @@
 # Release notes
 
-### Comming version
+### Comming version(s)
+### 0.2 (1Q 2013)
 
-### 0.1
+### Released versions
+### 0.1 (2012-12-03)
 * Command menus support added
 * Table implementation added
 * ViewToolBar, WorkbenchToolbar and ToolItem support added
@@ -11,14 +13,12 @@
 * DataTools Connection profiles support added
 * Target platform changed to 4.2.1
 
-### Released versions
-
-### 0.0.2
+### 0.0.2 (2012-10-04)
 * ImportWizardDialog implemented
 * ConsoleView implemented
 * ErrorLog implemented
 
-### 0.0.1
+### 0.0.1 (2012-09-27)
 * Initial wait conditions added
 * Initial JUnit layer with XML configuration added
 * SWTLayer - Browser, Button, CLabel, Combo, Label, Menu, Shell, Text, Tree implementation addd
