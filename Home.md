@@ -18,7 +18,7 @@ server.start();
 </code></pre>
 Note that you do not have to worry to wait for the server to start - the framework will take care of it for you so you can focus on your test logic!
 
-### Project status: current version 0.0.2
-* **-> concept proof (till version <0.0.1-0.1), API can change significantly**, 
-* incubation (since version <0.1-1.0)), API can grow, minor API changes are possible
-* production (since version >1.0), API will not change until next major version
+### Project status: current version ** 0.1.0 **
+* concept proof (till version <0.0.1-0.0.x), API can change significantly, 
+* **-> incubation (since version <0.1-1.0)), API can grow, API changes are possible**
+* production (since version >1.0), API will not reduce until next major version
