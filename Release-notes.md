@@ -12,7 +12,7 @@
 * JavaPerspective added
 * DataTools Connection profiles support added
 * Target platform changed to 4.2.1
-* ...
+* many others https://github.com/jboss-reddeer/reddeer/commits/stable
 
 ### 0.0.2 (2012-10-04)
 * ImportWizardDialog implemented
