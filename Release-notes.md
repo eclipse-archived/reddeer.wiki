@@ -12,6 +12,7 @@
 * JavaPerspective added
 * DataTools Connection profiles support added
 * Target platform changed to 4.2.1
+* ...
 
 ### 0.0.2 (2012-10-04)
 * ImportWizardDialog implemented
