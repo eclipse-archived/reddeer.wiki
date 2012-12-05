@@ -15,8 +15,8 @@
 * In Eclipse: Help -> Install New Software
 * Add one of the these update sites:
     * Last stable: http://p2-reddeer.rhcloud.com/stable/
-    * Specific version:  http://p2-reddeer.rhcloud.com/release/[v0.0.1|v0.0.2]
     * Devel site http://p2-reddeer.rhcloud.com/master/
+
 * Select All, Next, Next, Accept, Finish, Restart
 
 ## RedDeer and Maven/Tycho
