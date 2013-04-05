@@ -1,16 +1,16 @@
-* [Preparing test requirements](https://github.com/jboss-reddeer/reddeer/wiki/Requirements)
+## User Section
 
-* JUnit
+### JUnit
   * Runner
   * Suite
   * Configurations
 
-* Fundamentals
+### Fundamentals
   * Matchers
   * Conditions
   * Exceptions
 
-* Lo-Level API
+### Lo-Level API
   * Buttons
   * CLabel
   * Combo
@@ -22,11 +22,11 @@
   * ToolBar
   * Tree
 
-* JFace Abstracts
+### JFace Abstracts
   * Import/Export Wizards
 
 
-* Hi-Level API
+### Hi-Level API
   * Database Connection Profiles
   * Wizards
     * New Project
@@ -46,18 +46,19 @@
   * Preferences 
     * Runtimes Prefereces
 
-* Test Requirement extensions
+### Test Requirement extensions
   * Clean Workspace
 
-* RedDeer UI Tooling
+### RedDeer UI Tooling
   * Project Wizard
   * Runner
 
-* Not yet implemented
+### Not yet implemented
   * Selenium
   * GEF
   * Zest
 
-* Obsolete
+### Obsolete
+  * [Preparing test requirements](https://github.com/jboss-reddeer/reddeer/wiki/Requirements)
   * [SWT components](https://github.com/jboss-reddeer/reddeer/wiki/SWT-Layer-usage)
   * [Wizards](https://github.com/jboss-reddeer/reddeer/wiki/Wizards)
