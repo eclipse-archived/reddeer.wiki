@@ -1,5 +1,3 @@
-## User Section
-
 ### JUnit
 * Runner
 * Suite
