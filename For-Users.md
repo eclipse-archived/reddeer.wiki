@@ -1,64 +1,64 @@
 ## User Section
 
 ### JUnit
-  * Runner
-  * Suite
-  * Configurations
+* Runner
+* Suite
+* Configurations
 
 ### Fundamentals
-  * Matchers
-  * Conditions
-  * Exceptions
+* Matchers
+* Conditions
+* Exceptions
 
 ### Lo-Level API
-  * Buttons
-  * CLabel
-  * Combo
-  * Label
-  * Menu
-  * Shell
-  * Tab
-  * Table
-  * ToolBar
-  * Tree
+* Buttons
+* CLabel
+* Combo
+* Label
+* Menu
+* Shell
+* Tab
+* Table
+* ToolBar
+* Tree
 
 ### JFace Abstracts
-  * Import/Export Wizards
+* Import/Export Wizards
 
 
 ### Hi-Level API
-  * Database Connection Profiles
-  * Wizards
-    * New Project
-    * New File
-    * New Java Class Wizard
-    * New Java Project Wizard
-    * Project Import
-  * Views
-    * Package Explorer
-    * Project Explorer
-    * Browser View
-    * Console View
-    * Problems View
-    * Outline View
-    * Error Log View
-    * Servers View
-  * Preferences 
-    * Runtimes Prefereces
+* Database Connection Profiles
+* Wizards
+  * New Project
+  * New File
+  * New Java Class Wizard
+  * New Java Project Wizard
+  * Project Import
+* Views
+  * Package Explorer
+  * Project Explorer
+  * Browser View
+  * Console View
+  * Problems View
+  * Outline View
+  * Error Log View
+  * Servers View
+* Preferences 
+  * Runtimes Prefereces
 
 ### Test Requirement extensions
-  * Clean Workspace
+* Clean Workspace
 
 ### RedDeer UI Tooling
-  * Project Wizard
-  * Runner
+* Project Wizard
+* Runner
 
 ### Not yet implemented
-  * Selenium
-  * GEF
-  * Zest
+* Selenium
+* GEF
+* Zest
 
 ### Obsolete
-  * [Preparing test requirements](https://github.com/jboss-reddeer/reddeer/wiki/Requirements)
-  * [SWT components](https://github.com/jboss-reddeer/reddeer/wiki/SWT-Layer-usage)
-  * [Wizards](https://github.com/jboss-reddeer/reddeer/wiki/Wizards)
+* [Preparing test requirements](https://github.com/jboss-reddeer/reddeer/wiki/Requirements)
+* [SWT components](https://github.com/jboss-reddeer/reddeer/wiki/SWT-Layer-usage)
+* [Wizards](https://github.com/jboss-reddeer/reddeer/wiki/Wizards)
