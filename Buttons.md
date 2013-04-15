@@ -1,10 +1,24 @@
-## API
+## API / Abstract
+* Button / AbstractButton
 
-## Implementation
+## Implementation(s)
 * PushButton
 * CheckButton
 * RadioButton
 
+## Usage
+### PushButton
 [[img/swt-buttons.png]]
 
-## Usage
+**Lookup for a button with text "Apply"**
+```java
+Button b = new PushButton("Apply");
+```
+**Click a button**
+```java
+b.click(); 
+```
+**Short notation**
+```java
+new PushButton("Apply").click();
+```
