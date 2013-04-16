@@ -19,7 +19,7 @@ This section provides basic understanding of basic building stones of lo-level R
 * Conditions
 * Exceptions
 
-### Lo-Level API
+### Lo-Level SWT API
 This API is usable for building your own RedDeer API for 3rd party plugins or for unsupported Eclipse UI parts
 * [[Button]]
 * CLabel
