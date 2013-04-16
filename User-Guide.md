@@ -19,7 +19,7 @@ This section provides basic understanding of basic building stones of lo-level R
 * Conditions
 * Exceptions
 
-### Lo-Level SWT API
+### Lo-Level API (SWT Layer)
 This API is usable for building your own RedDeer API for 3rd party plugins or for unsupported Eclipse UI parts
 * [[Button]]
 * CLabel
@@ -37,7 +37,7 @@ This provides basic abstract for writing specific implementations of:
 * Import/Export Wizards
 
 
-### Hi-Level API
+### Hi-Level API (Eclipse Layer)
 This is key API for building functional tests by using RedDeer 
 * Database Connection Profiles
 * Wizards
