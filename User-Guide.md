@@ -6,7 +6,7 @@ RedDeer provides API and other tools for writing functional tests for Eclipse pl
 * Write minimal requirement
 * Write complex requirement with own schema
 
-## RedDeer features documentation
+## Simplified reference guide
 ### JUnit
 This provides runners and configuration support for your functional tests 
 * Runner
