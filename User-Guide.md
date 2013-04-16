@@ -1,6 +1,6 @@
 RedDeer provides API and other tools for writing functional tests for Eclipse platform and 3rd party tools. 
 
-## Tutorials
+## Getting started
 * Write and run your first minimal functional test
 * Write your own RedDeer API for your tests
 * Write minimal requirement
@@ -75,7 +75,3 @@ These are not yet implemeneted or are in early development phase but are expecte
 * Recorder
 * Mavenized RedDeer execution plugin
 
-### Obsolete
-* [Preparing test requirements](https://github.com/jboss-reddeer/reddeer/wiki/Requirements)
-* [SWT components](https://github.com/jboss-reddeer/reddeer/wiki/SWT-Layer-usage)
-* [Wizards](https://github.com/jboss-reddeer/reddeer/wiki/Wizards)
