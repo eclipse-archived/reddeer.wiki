@@ -73,5 +73,5 @@ RedDeer provides UI tooling for more comfortable running and generating RedDeer 
 * GEF - not yet included
 * Zest - not yet included
 
-### Commandline supoprt
+### Other tools, utils and integration
 * Maven execution - not yet included
