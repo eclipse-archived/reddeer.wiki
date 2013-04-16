@@ -63,15 +63,15 @@ Requirement extensions provides user friendly support for some common operations
 * Clean Workspace
 
 ### RedDeer UI Tooling
-RedDeer provides UI tooling for more comfortable running and generatig RedDeer tests and projects
-* Project Wizard
-* Runner
+RedDeer provides UI tooling for more comfortable running and generating RedDeer tests and projects
+* RedDeer Project Wizard
+* RedDeer Runner
+* RedDeer Recorder - not yet included
 
-### Not yet implemented
-These are not yet implemeneted or are in early development phase but are expected to be present in future versions
-* Selenium
-* GEF
-* Zest
-* Recorder
-* Mavenized RedDeer execution plugin
+### Other framework support
+* Selenium - not yet included
+* GEF - not yet included
+* Zest - not yet included
 
+### Commandline supoprt
+* Maven execution - not yet included
