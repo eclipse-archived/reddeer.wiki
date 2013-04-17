@@ -75,3 +75,6 @@ RedDeer provides UI tooling for more comfortable running and generating RedDeer 
 
 ### Other tools, utils and integration
 * Maven execution - not yet included
+
+### Internals
+* Howto build RedDeer
