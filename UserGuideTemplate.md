@@ -1,3 +1,14 @@
+## General Rules
+* from simple to complex
+* example driven
+* for complete API there is javadoc
+* use formatting, images
+* well structured, API, Implementations,
+* use code hightlight and blocks
+* keep page short, if growing split it into more
+
+Some Example of API usage
+
 ## API / Abstract
 * Interface / Abstract
 
