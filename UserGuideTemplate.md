@@ -7,7 +7,7 @@
 * use code hightlight and blocks
 * keep page short, if growing split it into more
 
-Some Example of API usage
+Some Example of API usage how it can be structured
 
 ## API / Abstract
 * Interface / Abstract
