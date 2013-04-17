@@ -25,7 +25,6 @@ Some Example of API usage how it can be structured
 
 ## Usage
 ### Implementation
-image
 [[img/swt-buttons.png]]
 
 **Lookup for ...."**
