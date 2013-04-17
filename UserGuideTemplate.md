@@ -23,7 +23,7 @@ image
 ```java
 // code
 ```
-See example below, go from simple to more complex
+See example below, go from simple to more complex, add whatever details that are important, focus mainly on examples with comments
 
 ## API / Abstract
 * Button / AbstractButton
