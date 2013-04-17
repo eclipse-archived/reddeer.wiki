@@ -9,6 +9,7 @@ These are basic rules for RedDeer user guide (https://github.com/jboss-reddeer/r
 * use code hightlight and blocks
 * keep page short, if growing split it into more
 * from basic and simpel usage to comples
+* when done add link to userguide doc
 
 Some Example of API usage how it can be structured
 
