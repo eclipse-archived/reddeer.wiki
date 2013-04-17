@@ -1,6 +1,8 @@
 RedDeer provides API and other tools for writing functional tests for Eclipse platform and 3rd party tools. 
 
 ## Getting started
+* RedDeer installation
+* Test execution of imported RedDeer examples
 * Write and run your first minimal functional test
 * Write your own RedDeer API for your tests
 * Write minimal requirement
@@ -35,7 +37,6 @@ This API is usable for building your own RedDeer API for 3rd party plugins or fo
 ### JFace Abstracts
 This provides basic abstract for writing specific implementations of:
 * Import/Export Wizards
-
 
 ### Hi-Level API (Eclipse Layer)
 This is key API for building functional tests by using RedDeer 
