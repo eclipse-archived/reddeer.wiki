@@ -1,16 +1,16 @@
-These are basic rules for RedDeer user guide (https://github.com/jboss-reddeer/reddeer/wiki/User-Guide)
+# Basic rules writing RedDeer User Guide
 
-## General Rules
-* from simple to complex
-* example driven, for API specific there is javadoc
-* for complete API there is javadoc
-* use formatting, images
-* well structured, API, Implementations,
-* use code hightlight and blocks
-* keep page short, if growing split it into more
-* from basic and simpel usage to comples
-* when done add link to userguide doc
+When you received task to create wiki User Guide section , it refers to pages under User Guide wiki page (https://github.com/jboss-reddeer/reddeer/wiki/User-Guide)
 
+These are basic rules and principles that good user wiki section page should fulfill:
+* example driven, for API specific there is javadoc 
+* from simple to complex - start with simple examples 
+* use syntax formatting and images when referring to somthing that can be shown visually
+* start with simple introduction (API and usage) and  follow with examples
+* if page grows please split it into multiple documents so it user can find particular information quickly directly from main UserGuide page
+* when it's finish please update main UserGuide wiki page
+
+# General Example
 Some Example of API usage how it can be structured
 
 ## API / Abstract
@@ -38,6 +38,9 @@ image
 ```java
 // code
 ```
+
+# Specific example structure
+
 See example below, go from simple to more complex, add whatever details that are important, focus mainly on examples with comments
 
 ## API / Abstract
