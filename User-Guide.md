@@ -76,6 +76,8 @@ RedDeer provides UI tooling for more comfortable running and generating RedDeer 
 
 ### Other tools, utils and integration
 * Maven execution - not yet included
+* Howto run RedDeer tests in Jenkins environment
 
-### Internals
+### Advanced topics
 * Howto build RedDeer
+
