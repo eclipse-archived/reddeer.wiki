@@ -7,10 +7,14 @@ These are basic rules and principles that good user wiki section page should ful
 * from simple to complex - start with simple examples 
 * use syntax formatting and images when referring to somthing that can be shown visually
 * start with simple introduction (API and usage) and  follow with examples
-* if page grows please split it into multiple documents so it user can find particular information quickly directly from main UserGuide page
+* note possible issues there and unsupported scenarios
+* if page grows please split it into multiple documents so it user can find particular information 
+* if referring to real example doc should link to existing code in org.jboss.reddeer.examples
+quickly directly from main UserGuide page
 * when it's finish please update main UserGuide wiki page
 
-# General Example
+
+# Possible general example
 Some Example of API usage how it can be structured
 
 ## API / Abstract
@@ -39,7 +43,7 @@ image
 // code
 ```
 
-# Specific example structure
+# Specific wiki page (just the beginning)
 
 See example below, go from simple to more complex, add whatever details that are important, focus mainly on examples with comments
 
