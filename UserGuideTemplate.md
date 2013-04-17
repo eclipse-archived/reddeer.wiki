@@ -1,11 +1,14 @@
+These are basic rules for RedDeer user guide (https://github.com/jboss-reddeer/reddeer/wiki/User-Guide)
+
 ## General Rules
 * from simple to complex
-* example driven
+* example driven, for API specific there is javadoc
 * for complete API there is javadoc
 * use formatting, images
 * well structured, API, Implementations,
 * use code hightlight and blocks
 * keep page short, if growing split it into more
+* from basic and simpel usage to comples
 
 Some Example of API usage how it can be structured
 
