@@ -5,7 +5,6 @@ There pages are obsolete and needs to be rewritten, updated, or removed
 * https://github.com/jboss-reddeer/reddeer/wiki/SWT-Layer-usage
 * https://github.com/jboss-reddeer/reddeer/wiki/SWT-Layer-details-for-contributors
 * https://github.com/jboss-reddeer/reddeer/wiki/Requirements
-* https://github.com/jboss-reddeer/reddeer/wiki/Questions-and-Answers
 * https://github.com/jboss-reddeer/reddeer/wiki/Logging-Usage
 * https://github.com/jboss-reddeer/reddeer/wiki/JUnit
 * https://github.com/jboss-reddeer/reddeer/wiki/Getting-Started
