@@ -1,3 +1,5 @@
+## Obsolete page !!!
+
 When implementing views, one should not think of trees, buttons and text fields, but more of objects represented by those widgets. E.g. Package Explorer does not contain tree with tree items, but projects with files. 
 
 You could use these steps when creating a new view:
