@@ -1,3 +1,5 @@
+## Obsolete page !!!
+
 A requirement represents one prerequisite required by a test (e.g. created user or running server). Each requirement consists of two parts:
  * requirement declaration (in a form of annotation)
  * code for fulfilling the requirement (java class)
