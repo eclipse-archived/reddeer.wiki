@@ -1,3 +1,5 @@
+There pages are obsolete and needs to be rewritten, updated, or removed
+
 https://github.com/jboss-reddeer/reddeer/wiki/Wizards
 https://github.com/jboss-reddeer/reddeer/wiki/Views
 https://github.com/jboss-reddeer/reddeer/wiki/SWT-Layer-usage
