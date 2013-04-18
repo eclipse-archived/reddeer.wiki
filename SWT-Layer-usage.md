@@ -1,4 +1,5 @@
-# SWT Layer(draft, incubation)
+## Obsolete page !!!
+
 
 The Red Deer SWT layer provides an API for directly accessing and manipulating SWT Widgets and Controls based on [SWTBot](http://www.eclipse.org/swtbot/). 
 
