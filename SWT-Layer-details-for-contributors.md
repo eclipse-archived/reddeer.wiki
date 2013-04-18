@@ -1,3 +1,5 @@
+## Obsolete page !!!
+
 ## Basic guidelines for implementation SWT widgets on SWT Layer
 
 ### General instructions
@@ -40,4 +42,3 @@ There are also classes for constructing array of matchers, which are usable for 
 
 ### Exceptions and Error Handling
 SWT Layer should throw unchecked SWTLayerException with short but precise message what happened for unexpected state. If you need more indication, feel free to add some indicator properties that can be set into that Exception.
-
