@@ -1,3 +1,5 @@
+## Obsolete page !!!
+
 # Contents
 * **[Home](/jboss-reddeer/reddeer/wiki)**
 * **[Prerequisites to Using Red Deer](/jboss-reddeer/reddeer/wiki/Getting-Started#wiki-prereq)**
@@ -50,4 +52,3 @@
 ## Building Your First Red Deer Test<a name="building">&nbsp;</a>
 
 ## What's Next?<a name="next">&nbsp;</a>
-
