@@ -1,4 +1,4 @@
-DRAFT, Incubation! 
+## Obsolete page !!!
 
 RedDeer project aims to provide framework for integration testing of Eclipse-based based applications and plugins
 
