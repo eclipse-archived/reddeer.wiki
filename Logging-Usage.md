@@ -1,3 +1,5 @@
+## Obsolete page !!!
+
 For logging purposes Red Deer uses [Apache Log4J library](http://logging.apache.org/log4j).
 
 **Here are instructions for common usage of logging within Red Deer project:**
