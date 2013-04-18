@@ -1,3 +1,5 @@
+## Obsolete page !!!
+
 # JUnit Component
 This component is an extension of JUnit framework that contains features useful during UI testing. It is not specific to any UI testing framework, although it is packaged as OSGI bundle.
 
