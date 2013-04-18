@@ -1,4 +1,4 @@
-RedDeer provides API and other tools for writing functional tests for Eclipse platform and 3rd party tools. 
+RedDeer User Guide is under construction now!
 
 ## Getting started
 * RedDeer Installation
