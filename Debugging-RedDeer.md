@@ -15,7 +15,7 @@ When you want more detail information about what is happening you should enable 
 -Dlog.debug=true
 ```
 [[img/enable-debug.png]]
-Then you'll also see messages marked by DEBUG
+Then after test restart you'll also see messages marked by DEBUG
 ```
 DEBUG [thread][class] Debug message
 ...
