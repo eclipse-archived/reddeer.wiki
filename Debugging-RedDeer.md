@@ -10,10 +10,11 @@ ERROR [thread][class] Something bad and unexpected happened
 INFO [thread][class] Log message-n+1
 ```
 ## Enable and see debug log
-When you want more detail information about what is happening you should enable DEBUG messages. You can do it by setting appropriate vm variable ```log.debug``` to true
+When you want more detail information about what is happening you should enable DEBUG messages. You can do it by setting appropriate vm variable ```log.debug``` to true either in eclipse
 ```
 -Dlog.debug=true
 ```
+[[debug-enable.png]]
 Then you'll also see messages marked by DEBUG
 ```
 DEBUG [thread][class] Debug message
