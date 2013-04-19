@@ -14,7 +14,7 @@ When you want more detail information about what is happening you should enable 
 ```
 -Dlog.debug=true
 ```
-[[debug-enable.png]]
+[[enable-debug.png]]
 Then you'll also see messages marked by DEBUG
 ```
 DEBUG [thread][class] Debug message
