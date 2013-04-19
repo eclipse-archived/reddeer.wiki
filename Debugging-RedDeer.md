@@ -7,6 +7,9 @@ INFO [thread][class] Log message-1
 INFO [thread][class] Log message-n
 ...
 ERROR [thread][class] Something bad and unexpected happened
+TRACE [thread][class] Some additional information for the 
+
+
 INFO [thread][class] Log message-n+1
 ```
 ## Enable and see debug log
@@ -22,4 +25,3 @@ DEBUG [thread][class] Debug message
 ```
 ## Eclipse debugging
 Of course you can also use Eclipse debugger and set your breakpoints to track cause of the problem right in the source code. But this is not specific so you can follow some good tutorial on the web for example [[ this one | http://www.vogella.com/articles/EclipseDebugging/article.html ]]
-
