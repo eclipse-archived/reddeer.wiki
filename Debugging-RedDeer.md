@@ -7,8 +7,7 @@ INFO [thread][class] Log message-1
 INFO [thread][class] Log message-n
 ...
 ERROR [thread][class] Something bad and unexpected happened
-TRACE [thread][class] Some additional information for the 
-
+DEBUG [thread][class] Some additional information for the 
 
 INFO [thread][class] Log message-n+1
 ```
