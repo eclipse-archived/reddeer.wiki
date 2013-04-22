@@ -13,7 +13,4 @@ http://p2-reddeer.rhcloud.com/master/
 There is a basic simplified RedDeer structure:
 [[img/reddeer-schema.png]]
 
-### Project status: current version ** 0.1.0 **
-* concept proof (till version <0.0.1-0.0.x), API can change significantly, 
-* **-> incubation (since version <0.1-1.0)), API can grow, API changes are possible**
-* production (since version >1.0), API will not reduce until next major version
+Note that RedDeer is still in incubation phase until version 1.0 so API can change between each version. 
