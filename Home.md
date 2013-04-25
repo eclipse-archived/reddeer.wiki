@@ -1,4 +1,4 @@
-Red Deer project is extensible framework to support building automated Eclipse tests. Red Deer provides high level API for comfortable testing of standard Eclipse components and also allows creating and extending own product API to be used in your specific tests either build on RedDeer abstract classes or just only API provided for SWT.
+Red Deer project is extensible framework supporting building automated Eclipse tests. Red Deer provides high level API for comfortable testing of standard Eclipse components and also allows creating and extending own product API to be used in your specific tests either build on RedDeer abstract classes or just only API provided for SWT. For more information see [[User Guide | UserGuide ]] or [[Frequently asked questions || FAQ]]
 
 In you Eclipse based IDE you can install RedDeer from one of these p2 update sites:
 For for last stable version (0.1) - Juno 
