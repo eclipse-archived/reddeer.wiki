@@ -3,11 +3,11 @@ Red Deer project is extensible framework supporting building automated Eclipse t
 In you Eclipse based IDE you can install RedDeer from one of these p2 update sites:
 For for last stable version (0.1) - for [[Juno | http://www.eclipse.org/juno/ ]]
 ```
-http://p2-reddeer.rhcloud.com/stable/
+[[http://p2-reddeer.rhcloud.com/stable/]]
 ```
 For last development version - for [[Kepler | http://www.eclipse.org/kepler ]]
 ```
-http://download.jboss.org/jbosstools/builds/staging/RedDeer_master/all/repo/
+[[http://download.jboss.org/jbosstools/builds/staging/RedDeer_master/all/repo/]]
 ```
 
 There is a basic simplified RedDeer structure:
