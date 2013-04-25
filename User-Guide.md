@@ -61,8 +61,8 @@ Red Deer's .jar file will be created in the target directory.
 
 First, install Red Deer into eclipse:
 
-Help->Install New Software
-   Create a new install site referencing this URL:  http://p2-reddeer.rhcloud.com/stable/
+    Help->Install New Software
+    Create a new install site referencing this URL:  http://p2-reddeer.rhcloud.com/stable/
 
 And install Red Deer from that site.
 
