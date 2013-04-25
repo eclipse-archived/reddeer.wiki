@@ -1,7 +1,7 @@
 RedDeer User Guide is under construction now!
 
 ## Getting started
-* [[RedDeer Installation | Installation]]
+* [[RedDeer Installation * | Installation]]
 * Test execution of imported examples
 * Write and run your first minimal functional test
 * Write your own RedDeer API for your tests
@@ -79,4 +79,6 @@ RedDeer provides UI tooling for more comfortable running and generating RedDeer 
 * Howto run RedDeer tests in Jenkins environment
 
 ### Advanced topics
-* [[Howto build RedDeer | Building]]
+* [[Howto build RedDeer * | Building]]
+
+_*) needs to be reviewd _
