@@ -53,4 +53,5 @@ Red Deer does not provide any special support except for what already provides J
     }
 
 ### What Eclipse version is currently supported?
-Kepler, Eclipse 4.3.x
+Juno - up-to version 0.1 included
+Kepler - master branch
