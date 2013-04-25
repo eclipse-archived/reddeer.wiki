@@ -1,8 +1,12 @@
 RedDeer User Guide is under construction now!
 
 ## Getting started
-
-### RedDeer Installation
+* RedDeer Installation
+* Test execution of imported examples
+* Write and run your first minimal functional test
+* Write your own RedDeer API for your tests
+* Write minimal requirement
+* Write complex requirement with own schema
 
 ## Simplified reference guide
 ### JUnit
@@ -76,4 +80,3 @@ RedDeer provides UI tooling for more comfortable running and generating RedDeer 
 
 ### Advanced topics
 * Howto build RedDeer
-
