@@ -51,3 +51,6 @@ Red Deer does not provide any special support except for what already provides J
                 // cleanup workspace
         }
     }
+
+### What Eclipse version is currently supported?
+Kepler, Eclipse 4.3.x
