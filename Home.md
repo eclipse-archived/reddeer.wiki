@@ -7,7 +7,7 @@ http://p2-reddeer.rhcloud.com/stable/
 ```
 For last development version
 ```
-http://p2-reddeer.rhcloud.com/master/
+http://download.jboss.org/jbosstools/builds/staging/RedDeer_master/all/repo/
 ```
 
 There is a basic simplified RedDeer structure:
