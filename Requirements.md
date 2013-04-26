@@ -1,10 +1,8 @@
-## Obsolete page !!!
-
 A requirement represents one prerequisite required by a test (e.g. created user or running server). Each requirement consists of two parts:
  * requirement declaration (in a form of annotation)
  * code for fulfilling the requirement (java class)
 
-The biggest difference between a Red Deer requirement and the the @BeforeClass annotation from the JUnit framework is that if a requirement cannot be fulfilled the test is not executed. 
+The biggest difference between a Red Deer requirement and the the @BeforeClass annotation from the JUnit framework is that if a requirement cannot be fulfilled the test is not executed. This is implemented via RedDeerSuite class therefore all tests requiring requirement functionality has to be run with RedDeerSuite suite i. e. has to be annotated with annotation @RunWith(RedDeerSuite.class)
 
 There are (4) ways to define requirements:
 * **[Simple Requirement](/jboss-reddeer/reddeer/wiki/Requirements#wiki-simple)**
@@ -86,33 +84,48 @@ public class UserTest {
 </code>
 </pre>
 
+[example source](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.examples/src/org/jboss/reddeer/junit/annotation/advanced)
+
 #### Requirement Fulfilling Class
 This is how you access the parameters of the declared annotation.
 <pre>
-<code>public class UserRequirement implements Requirement<User> {
+<code>package org.jboss.reddeer.junit.annotation.advanced;
 
-        @Retention(RetentionPolicy.RUNTIME)
-        @Target(ElementType.TYPE)
-        public @interface User {
-                String name();
-        }
+import java.lang.annotation.ElementType;
+import java.lang.annotation.Retention;
+import java.lang.annotation.RetentionPolicy;
+import java.lang.annotation.Target;
 
-        private User user;
+import org.jboss.reddeer.junit.requirement.Requirement;
+import org.jboss.reddeer.junit.annotation.advanced.UserRequirement.User;
+/**
+ * Parameterized requirement with paramer name 
+ * @author vpakan
+ *
+ */
+public class UserRequirement implements Requirement<User> {
 
-        public boolean canFulfill() {
-                // return true if you can connect to the database
-                return true;
-        }
+	@Retention(RetentionPolicy.RUNTIME)
+	@Target(ElementType.TYPE)
+	public @interface User {
+		String name();
+	}
 
-        public void fulfill() {
-                user.name();
-                // create a user with name admin in the database if it does not exist yet
-        }
+	private User user;
 
-        @Override
-        public void setDeclaration(User user) {
-                this.user = user;
-        }
+	public boolean canFulfill() {
+		// return true if you can connect to the database
+		return true;
+	}
+
+	public void fulfill() {
+		System.out.println("Fulfilling reuirement User with name: " + user.name());
+		// create an admin user in the database if it does not exist yet
+	}
+
+	public void setDeclaration(User user) {
+		this.user = user;
+	}
 }</code>
 </pre>
 
