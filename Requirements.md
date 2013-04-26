@@ -230,21 +230,20 @@ Let's say you have many configuration options or you want to use the same user r
 
 #### Configuration File
 <pre>
-<code>
-&lt;?xml version="1.0" encoding="UTF-8"?>
-&lt;testrun
-        xmlns="http://www.jboss.org/NS/Req"
-        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-        xmlns:user="http://www.jboss.org/NS/user-schema"
-        xsi:schemaLocation="http://www.jboss.org/NS/Req RedDeerSchema.xsd http://www.jboss.org/NS/user-schema user-schema.xsd">
+<code>&lt;?xml version="1.0" encoding="UTF-8"?>
+&lt;testrun 
+	xmlns="http://www.jboss.org/NS/Req" 
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:user="http://www.jboss.org/NS/user-schema"
+	xsi:schemaLocation="http://www.jboss.org/NS/Req RedDeerRequirements.xsd http://www.jboss.org/NS/user-schema user-schema.xsd">
 
-        &lt;requirements>
-                &lt;user:user-requirement name="user-requirement">
-                        &lt;user:db-name>USERS_ADMINISTRATION</user:db-name>
-                        &lt;user:ip>127.0.0.1</user:ip>
-                        &lt;user:port>1111</user:port>
-                &lt;/user:user-requirement>
-        &lt;/requirements>
+	&lt;requirements>
+		&lt;user:user-requirement name="user-requirement">
+			&lt;user:db-name>USERS_ADMINISTRATION</user:db-name>
+			&lt;user:ip>127.0.0.1</user:ip>
+			&lt;user:port>1111</user:port>
+		&lt;/user:user-requirement>
+	&lt;/requirements>
 &lt;/testrun>
 </code>
 </pre>
@@ -301,89 +300,89 @@ public class UserTest {
 </code>
 </pre>
 
+[example source](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.examples/src/org/jboss/reddeer/junit/configuration/advanced)
+
 #### Requirement Configuration
 To read the configuration from the Red Deer configuration file using your own schema you need to create a configuration object with JAXB annotations:
 <pre>
-<code>
-@XmlRootElement(name="user-requirement", namespace="http://www.jboss.org/NS/user-schema")
+<code>@XmlRootElement(name="user-requirement", namespace="http://www.jboss.org/NS/user-schema")
 public class UserConfiguration {
 
-        private String dbName;
-        private String ip;
-        private String port;
+	private String dbName;
 
-        public String getIp() {
-                return ip;
-        }
+	private String ip;
 
-        @XmlElement(namespace="http://www.jboss.org/NS/user-schema")
-        public void setIp(String ip) {
-                this.ip = ip;
-        }
+	private String port;
 
-        public String getPort() {
-                return port;
-        }
+	public String getIp() {
+		return ip;
+	}
 
-        @XmlElement(namespace="http://www.jboss.org/NS/user-schema")
-        public void setPort(String port) {
-                this.port = port;
-        }
+	@XmlElement(namespace="http://www.jboss.org/NS/user-schema")
+	public void setIp(String ip) {
+		this.ip = ip;
+	}
 
-        public String getDbName() {
-                return dbName;
-        }
+	public String getPort() {
+		return port;
+	}
 
-        @XmlElement(name="db-name", namespace="http://www.jboss.org/NS/user-schema")
-        public void setDbName(String dbName) {
-                this.dbName = dbName;
-        }
+	@XmlElement(namespace="http://www.jboss.org/NS/user-schema")
+	public void setPort(String port) {
+		this.port = port;
+	}
+
+	public String getDbName() {
+		return dbName;
+	}
+
+	@XmlElement(name="db-name", namespace="http://www.jboss.org/NS/user-schema")
+	public void setDbName(String dbName) {
+		this.dbName = dbName;
+	}
+}
 </code>
 </pre>
 
 #### Requirement
 Since it is possible to use requirements without any configuration or with a property based configuration, you need to let Red Deer know that you'd like to use a custom configuration by implementing CustomConfiguration. You'll also need to indicate the class of JAXB annotated object (called Userconfiguration):
 <pre>
-<code>
-public class UserRequirement implements Requirement<User>, CustomConfiguration<UserConfiguration> {
+<code>public class UserRequirement implements Requirement<User>, CustomConfiguration<UserConfiguration> {
 
-        @Retention(RetentionPolicy.RUNTIME)
-        @Target(ElementType.TYPE)
-        public @interface User {
-                String name();
-        }
+	@Retention(RetentionPolicy.RUNTIME)
+	@Target(ElementType.TYPE)
+	public @interface User {
+		String name();
+	}
 
-        private User user;
+	private User user;
 
-        private UserConfiguration userConfiguration;
+	private UserConfiguration userConfiguration;
 
-        public boolean canFulfill() {
-                // return true if you can connect to the database
-                return true;
-        }
+	public boolean canFulfill() {
+		// return true if you can connect to the database
+		return true;
+	}
 
-        public void fulfill() {
-                user.name();
-                userConfiguration.getDbName();
-                userConfiguration.getPort();
-                userConfiguration.getIp();
-                // create an admin user in the database if it does not exist yet
-        }
+	public void fulfill() {
+		System.out.println("fulfiling requirement User with\nName: " + user.name() +
+			"\nDB name: " +	userConfiguration.getDbName() +
+			"\nPort: " + userConfiguration.getPort() +
+		    "\nIP: " + userConfiguration.getIp());
+		// create an admin user in the database if it does not exist yet
+	}
 
-        @Override
-        public void setDeclaration(User user) {
-                this.user = user;
-        }
+	public void setDeclaration(User user) {
+		this.user = user;
+	}
 
-        @Override
-        public Class<UserConfiguration> getConfigurationClass() {
-                return UserConfiguration.class;
-        }
+	public Class<UserConfiguration> getConfigurationClass() {
+		return UserConfiguration.class;
+	}
 
-        @Override
-        public void setConfiguration(UserConfiguration config) {
-                this.userConfiguration = config;
-        }
+	public void setConfiguration(UserConfiguration config) {
+		this.userConfiguration = config;
+	}
 }
 </code>
 </pre>
@@ -392,7 +391,7 @@ public class UserRequirement implements Requirement<User>, CustomConfiguration<U
 It is also possible to inject the whole Requirement instance into the test class so that you are able to access the configuration defined in the XML file. 
 
 #### Example
-You need to access user's password (defined in the XML configuration file) in your test.  You can inject the whole UserRequirement instance into the test's property and access all data that the requirement exposes.  
+You need to access user's password (defined in the XML configuration file) in your test. You can inject the whole UserRequirement instance into the test's property and access all data that the requirement exposes.  
 
 #### Configuration file
 <pre>
@@ -483,3 +482,5 @@ public class UserRequirement implements Requirement<User>, PropertyConfiguration
 	}
 </code>
 </pre>
+
+[example source](https://github.com/jboss-reddeer/reddeer/tree/master/org.jboss.reddeer.examples/src/org/jboss/reddeer/junit/injection)
