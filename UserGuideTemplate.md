@@ -11,6 +11,8 @@ These are basic rules and good principles that user wiki section page should ful
 * if page grows please split it into multiple documents so it user can find particular information quickly from main User Guide Page
 * if referring to real example doc should link to existing code in org.jboss.reddeer.examples (formely wiki - this will be updated)
 * when it's finish please update main UserGuide wiki page
+* Userguide page is just content page, don't add content there directly
+* Make it interactive if possible, more pictures, screenshots and videos are welcome
 
 # Possible template example (not suiteable for all sections)
 Some Example of API usage how it can be structured
