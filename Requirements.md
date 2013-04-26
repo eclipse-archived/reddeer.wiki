@@ -12,6 +12,8 @@ There are (4) ways to define requirements:
 * **[Requirement with Property Based Configuration](/jboss-reddeer/reddeer/wiki/Requirements#wiki-property)**
 * **[Requirement with a Custom Schema](/jboss-reddeer/reddeer/wiki/Requirements#wiki-custom)**
 
+Complete source code of used code snippets could be found here [RedDeer Examples](https://github.com/jboss-reddeer/reddeer/tree/master/org.jboss.reddeer.examples)
+
 ***
 
 ## Simple Requirement<a name="simple">&nbsp;</a>
