@@ -89,18 +89,6 @@ This is how you access the parameters of the declared annotation.
 <pre>
 <code>package org.jboss.reddeer.junit.annotation.advanced;
 
-import java.lang.annotation.ElementType;
-import java.lang.annotation.Retention;
-import java.lang.annotation.RetentionPolicy;
-import java.lang.annotation.Target;
-
-import org.jboss.reddeer.junit.requirement.Requirement;
-import org.jboss.reddeer.junit.annotation.advanced.UserRequirement.User;
-/**
- * Parameterized requirement with paramer name 
- * @author lucia jelinkova
- *
- */
 public class UserRequirement implements Requirement&lt;User&gt; {
 
 	@Retention(RetentionPolicy.RUNTIME)
@@ -156,20 +144,20 @@ You probably do not want to hard-code some database information into your Java c
 
 #### Configuration file
 <pre>
-    &lt;?xml version="1.0" encoding="UTF-8"?>
+&lt;?xml version="1.0" encoding="UTF-8"?>
     &lt;testrun
         xmlns="http://www.jboss.org/NS/Req"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-        xsi:schemaLocation="http://www.jboss.org/NS/Req RedDeerSchema.xsd">
+        xsi:schemaLocation="http://www.jboss.org/NS/Req RedDeerRequirements.xsd">
 
         &lt;requirements>
-                &lt;requirement class="org.jboss.reddeer.wiki.user.db.simple.UserRequirement" name="userRequirement">
+                &lt;requirement class="org.jboss.reddeer.junit.configuration.simple.UserRequirement" name="userRequirement">
                         &lt;property key="name" value="USERS_ADMINISTRATION" />
                         &lt;property key="ip" value="127.0.0.1" />
                 &lt;/requirement>
         &lt;/requirements>
     &lt;/testrun>
-</pre>
+&lt;/pre>
 
 #### Requirement usage
 This is how you declare the requirement that user with name ''admin'' has to be present in the database:
@@ -190,45 +178,44 @@ public class UserTest {
 Since it is possible to use requirements without any configuration, you need to let Red Deer know that you'd like to use property based config by implementing the PropertyConfiguration interface.
 <pre>
 <code>
-public class UserRequirement implements Requirement<User>, PropertyConfiguration {
+package org.jboss.reddeer.junit.configuration.simple;
 
-        @Retention(RetentionPolicy.RUNTIME)
-        @Target(ElementType.TYPE)
-        public @interface User {
-                String name();
-        }
+public class UserRequirement implements Requirement&lt;User&gt;, PropertyConfiguration{
 
-        private User user;
+	@Retention(RetentionPolicy.RUNTIME)
+	@Target(ElementType.TYPE)
+	public @interface User {
+	}
+	private String name;
 
-        private String name;
+	private String ip;
 
-        private String ip;
+	public boolean canFulfill() {
+		// return true if you can connect to the database
+		return true;
+	}
 
-        public boolean canFulfill() {
-                // return true if you can connect to the database with the specified name and ip
-                return true;
-        }
+	public void fulfill() {
+		System.out.println("Fulfilling User requirement with\nName: " + name + "\nIP: " + ip);
+		// create an admin user in the database if it does not exist yet
+	}
 
-        public void fulfill() {
-                user.name();
-                // create an admin user in the database if it does not exist yet
-        }
+	public void setDeclaration(User user) {
+		// annotation has no parameters so no need to store it
+	}
 
-        @Override
-        public void setDeclaration(User user) {
-                this.user = user;
-        }
+	public void setName(String name) {
+		this.name = name;
+	}
 
-        public void setName(String name) {
-                this.name = name;
-        }
-
-        public void setIp(String ip) {
-                this.ip = ip;
-        }
+	public void setIp(String ip) {
+		this.ip = ip;
+	}
 }
 </code>
 </pre>
+
+[example source](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.examples/src/org/jboss/reddeer/junit/configuration/simple/)
 
 ***
 
