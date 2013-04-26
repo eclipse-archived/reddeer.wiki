@@ -300,8 +300,6 @@ public class UserTest {
 </code>
 </pre>
 
-[example source](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.examples/src/org/jboss/reddeer/junit/configuration/advanced)
-
 #### Requirement Configuration
 To read the configuration from the Red Deer configuration file using your own schema you need to create a configuration object with JAXB annotations:
 <pre>
@@ -387,7 +385,9 @@ Since it is possible to use requirements without any configuration or with a pro
 </code>
 </pre>
 
-### Accessing XML configuration from within test class
+[example source](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.examples/src/org/jboss/reddeer/junit/configuration/advanced)
+
+## Accessing XML configuration from within test class
 It is also possible to inject the whole Requirement instance into the test class so that you are able to access the configuration defined in the XML file. 
 
 #### Example
