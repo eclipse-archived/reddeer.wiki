@@ -356,10 +356,6 @@ Since it is possible to use requirements without any configuration or with a pro
 	}
 
 	public void fulfill() {
-		System.out.println("fulfiling requirement User with\nName: " + user.name() +
-			"\nDB name: " +	userConfiguration.getDbName() +
-			"\nPort: " + userConfiguration.getPort() +
-		    "\nIP: " + userConfiguration.getIp());
 		// create an admin user in the database if it does not exist yet
 	}
 
