@@ -143,8 +143,7 @@ This approach makes use of a simple, property based, configuration in a Red Deer
 You probably do not want to hard-code some database information into your Java code. Instead, you can put that information into a Red Deer configuration file:
 
 #### Configuration file
-<pre>
-&lt;?xml version="1.0" encoding="UTF-8"?>
+<pre>&lt;?xml version="1.0" encoding="UTF-8"?>
     &lt;testrun
         xmlns="http://www.jboss.org/NS/Req"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -157,13 +156,12 @@ You probably do not want to hard-code some database information into your Java c
                 &lt;/requirement>
         &lt;/requirements>
     &lt;/testrun>
-&lt;/pre>
+</pre>
 
 #### Requirement usage
 This is how you declare the requirement that user with name ''admin'' has to be present in the database:
 <pre>
-<code>
-@RunWith(RedDeerSuite.class)
+<code>@RunWith(RedDeerSuite.class)
 @User(name="admin")
 public class UserTest {
         @Test
@@ -177,8 +175,7 @@ public class UserTest {
 #### Requirement Fulfilling Code
 Since it is possible to use requirements without any configuration, you need to let Red Deer know that you'd like to use property based config by implementing the PropertyConfiguration interface.
 <pre>
-<code>
-package org.jboss.reddeer.junit.configuration.simple;
+<code>package org.jboss.reddeer.junit.configuration.simple;
 
 public class UserRequirement implements Requirement&lt;User&gt;, PropertyConfiguration{
 
@@ -196,7 +193,6 @@ public class UserRequirement implements Requirement&lt;User&gt;, PropertyConfigu
 	}
 
 	public void fulfill() {
-		System.out.println("Fulfilling User requirement with\nName: " + name + "\nIP: " + ip);
 		// create an admin user in the database if it does not exist yet
 	}
 
