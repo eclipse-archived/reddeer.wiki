@@ -73,8 +73,7 @@ If you do not want a special requirement for each database user you can create a
 
 #### Requirement usage
 This is how you declare the requirement that a user with name ''admin'' has to be present in the database:<pre>
-<code>
-@RunWith(RedDeerSuite.class)
+<code>@RunWith(RedDeerSuite.class)
 @User(name="admin")
 public class UserTest {
         @Test
@@ -87,9 +86,7 @@ public class UserTest {
 #### Requirement Fulfilling Class
 This is how you access the parameters of the declared annotation.
 <pre>
-<code>package org.jboss.reddeer.junit.annotation.advanced;
-
-public class UserRequirement implements Requirement&lt;User&gt; {
+<code>public class UserRequirement implements Requirement&lt;User&gt; {
 
 	@Retention(RetentionPolicy.RUNTIME)
 	@Target(ElementType.TYPE)
@@ -175,9 +172,7 @@ public class UserTest {
 #### Requirement Fulfilling Code
 Since it is possible to use requirements without any configuration, you need to let Red Deer know that you'd like to use property based config by implementing the PropertyConfiguration interface.
 <pre>
-<code>package org.jboss.reddeer.junit.configuration.simple;
-
-public class UserRequirement implements Requirement&lt;User&gt;, PropertyConfiguration{
+<code>public class UserRequirement implements Requirement&lt;User&gt;, PropertyConfiguration{
 
 	@Retention(RetentionPolicy.RUNTIME)
 	@Target(ElementType.TYPE)
@@ -250,8 +245,7 @@ Let's say you have many configuration options or you want to use the same user r
 
 #### XSD schema (user-schema.xsd)
 <pre>
-<code>
-&lt;?xml version="1.0" encoding="UTF-8"?>
+<code>&lt;?xml version="1.0" encoding="UTF-8"?>
 &lt;xs:schema
         xmlns:xs="http://www.w3.org/2001/XMLSchema"
         elementFormDefault="qualified"
@@ -288,8 +282,7 @@ Let's say you have many configuration options or you want to use the same user r
 #### Requirement Usage
 This is how you declare the requirement that user with name ''admin'' has to be present in the database:
 <pre>
-<code>
-@RunWith(RedDeerSuite.class)
+<code>@RunWith(RedDeerSuite.class)
 @User(name="admin")
 public class UserTest {
         @Test
@@ -414,8 +407,7 @@ You need to access user's password (defined in the XML configuration file) in yo
 #### Requirement Usage
 This is how you inject the UserRequirement instance into the test and access the password:
 <pre>
-<code>
-@RunWith(RedDeerSuite.class)
+<code>@RunWith(RedDeerSuite.class)
 @User(name="admin")
 public class UserTest {
 	
@@ -433,8 +425,7 @@ public class UserTest {
 #### Requirement
 The UserRequirement needs to provide methods for accessing data (in this case getPassword()):
 <pre>
-<code>
-public class UserRequirement implements Requirement<User>, PropertyConfiguration{
+<code>public class UserRequirement implements Requirement<User>, PropertyConfiguration{
 
 	@Retention(RetentionPolicy.RUNTIME)
 	@Target(ElementType.TYPE)
