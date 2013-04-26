@@ -84,8 +84,6 @@ public class UserTest {
 </code>
 </pre>
 
-[example source](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.examples/src/org/jboss/reddeer/junit/annotation/advanced)
-
 #### Requirement Fulfilling Class
 This is how you access the parameters of the declared annotation.
 <pre>
@@ -100,10 +98,10 @@ import org.jboss.reddeer.junit.requirement.Requirement;
 import org.jboss.reddeer.junit.annotation.advanced.UserRequirement.User;
 /**
  * Parameterized requirement with paramer name 
- * @author vpakan
+ * @author lucia jelinkova
  *
  */
-public class UserRequirement implements Requirement<User> {
+public class UserRequirement implements Requirement&lt;User&gt; {
 
 	@Retention(RetentionPolicy.RUNTIME)
 	@Target(ElementType.TYPE)
@@ -119,7 +117,6 @@ public class UserRequirement implements Requirement<User> {
 	}
 
 	public void fulfill() {
-		System.out.println("Fulfilling reuirement User with name: " + user.name());
 		// create an admin user in the database if it does not exist yet
 	}
 
@@ -128,6 +125,8 @@ public class UserRequirement implements Requirement<User> {
 	}
 }</code>
 </pre>
+
+[example source](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.examples/src/org/jboss/reddeer/junit/annotation/advanced)
 
 ***
 
