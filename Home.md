@@ -1,9 +1,13 @@
 Red Deer project is extensible framework supporting building automated Eclipse tests. Red Deer provides high level API for comfortable testing of standard Eclipse components and also allows creating and extending own product API to be used in your specific tests either build on RedDeer abstract classes or just only API provided for SWT. For more information see [[User Guide | User-Guide ]] or [[Frequently asked questions | frequently-asked-questions]]
 
 In you Eclipse based IDE you can install RedDeer from one of these p2 update sites:
-For for last stable version (0.1) - for [[Juno | http://www.eclipse.org/juno/ ]]
+For for last stable version (0.3.0) - for [[Kepler | http://www.eclipse.org/kepler/ ]]
 ```
-http://p2-reddeer.rhcloud.com/stable/
+http://download.jboss.org/jbosstools/updates/stable/kepler/core/reddeer/0.3.0/
+```
+For for last stable version (0.2.0) - for [[Juno | http://www.eclipse.org/juno/ ]]
+```
+http://download.jboss.org/jbosstools/updates/stable/juno/core/reddeer/0.2.0/
 ```
 For last development version - for [[Kepler | http://www.eclipse.org/kepler ]]
 ```
