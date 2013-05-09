@@ -1,7 +1,41 @@
 # Release notes
 
-### Comming version(s)
-### 0.2 (1Q 2013)
+### 0.3.1 (Service version)
+* Unable to locate LabeledText when an icon is present bug
+* Set focus to view when instantiated if it's open enhancement
+* Opening preference dialog takes more time than expected bug
+* Implicit focus is set and error logged when no control in opened view has a focus enhancement blocker
+
+### 0.3
+* Migration to Kepler
+* Remove SWTBot Dependency from Views enhancement
+* Improved logging without multiple log4jxml and ability to enable debug messages added enhancement
+
+### 0.2 (2013-05-07)
+* Added support for composite widget approach 
+* Create new plugin with basic requirements (clean workspace, open perspective, ...) 
+* RedDeer Project wizard is available 
+* Added possibility to check table item 
+* Added TableHasRows condition 
+* Added possibility to choose table row according to column index and name 
+* Added constructor for LabeledText within group 
+* Added DefaultTree/DefaultTreeItem. Previous implementations: ShellTree(Item)/ViewTree(Item) are now deprecated 
+* RedDeer source feature is available on update site 
+* Added support for List widget in SWT layer 
+* BrowserView implementation 
+* StyledText widget implementation without SWTBot dependencies 
+* Abstract Editor implementation without SWTBot dependencies 
+* Text reimplementation without SWTBot dependencies 
+* Project Explorer View implementation 
+* Wizard API supporting dynamic pages reimplementation 
+* Added implicit conditions on Workbench layer 
+* Added implicit conditions on SWT layer 
+* Added implicit conditions on Eclipse layer 
+* Added possibility to select Tool item in any shell 
+* Support for Eclipse Forms 
+* [[ Many bug fixes | https://github.com/jboss-reddeer/reddeer/issues?labels=bug&milestone=4&page=1&state=closed ]]
+
+For complete list of resolved issues click [[ here | https://github.com/jboss-reddeer/reddeer/issues?labels=&milestone=4&page=1&state=closed ]]
 
 ### Released versions
 ### 0.1 (2012-12-03)
