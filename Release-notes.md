@@ -6,7 +6,7 @@
 * Opening preference dialog takes more time than expected bug
 * Implicit focus is set and error logged when no control in opened view has a focus enhancement blocker
 
-### 0.3 (2013-05-07) - Version for Kepler
+### 0.3 (2013-05-07) - version for Kepler
 * Migration to Kepler
 * Remove SWTBot Dependency from Views enhancement
 * Improved logging without multiple log4jxml and ability to enable debug messages added enhancement
