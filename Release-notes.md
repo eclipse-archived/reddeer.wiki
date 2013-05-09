@@ -1,17 +1,17 @@
 # Release notes
 
-### 0.3.1 (Service version, 2013-05-07 )
+### 0.3.1 (Service version for Kepler, 2013-05-07 )
 * Unable to locate LabeledText when an icon is present bug
 * Set focus to view when instantiated if it's open enhancement
 * Opening preference dialog takes more time than expected bug
 * Implicit focus is set and error logged when no control in opened view has a focus enhancement blocker
 
-### 0.3 (2013-05-07)
+### 0.3 (2013-05-07) - Version for Kepler
 * Migration to Kepler
 * Remove SWTBot Dependency from Views enhancement
 * Improved logging without multiple log4jxml and ability to enable debug messages added enhancement
 
-### 0.2 (2013-05-07)
+### 0.2 (2013-05-07) - version for Juno
 * Added support for composite widget approach 
 * Create new plugin with basic requirements (clean workspace, open perspective, ...) 
 * RedDeer Project wizard is available 
