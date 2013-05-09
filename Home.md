@@ -9,7 +9,7 @@ For for last stable version (0.2.0) - for [[Juno | http://www.eclipse.org/juno/ 
 ```
 http://download.jboss.org/jbosstools/updates/stable/juno/core/reddeer/0.2.0/
 ```
-For last development version - for [[Kepler | http://www.eclipse.org/kepler ]]
+For last nightly development version built from master (0.4.0-SNAPSHOT) - for [[Kepler | http://www.eclipse.org/kepler ]]
 ```
 http://download.jboss.org/jbosstools/builds/staging/RedDeer_master/all/repo/
 ```
