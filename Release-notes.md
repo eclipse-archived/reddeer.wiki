@@ -1,6 +1,6 @@
 # Release notes
 
-### 0.3.1 (Service version, )
+### 0.3.1 (Service version, 2013-05-07 )
 * Unable to locate LabeledText when an icon is present bug
 * Set focus to view when instantiated if it's open enhancement
 * Opening preference dialog takes more time than expected bug
