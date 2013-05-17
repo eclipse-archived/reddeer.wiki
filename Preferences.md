@@ -4,19 +4,15 @@ Tests usually consist of these steps:
 
 1. Instantiate RedDeer class implementing required Preferences page
 2. Open Preferences dialog with required preferences page displayed calling method open
-<code><pre>&lt;preferencesPage&gt;.open()</pre></code>
+<pre><code>&lt;preferencesPage&gt;.open()</code></pre>
 3. Invoke required methods handling interaction with view
-<code><pre>
-&lt;preferencesPage&gt;.&lt;method0(...)&gt;
+<pre><code>&lt;preferencesPage&gt;.&lt;method0(...)&gt;
 &lt;preferencesPage&gt;.&lt;method1(...)&gt;
 &lt;preferencesPage&gt;.&lt;method2(...)&gt;
-</pre></code>
-4. Close Preferences widow either via methos ok or cancel
-<code><pre>
-&lt;preferencesPage&gt;.&lt;ok()&gt;
-</pre></code>
-<code><pre>
-&lt;preferencesPage&gt;.&lt;cancel()&gt;
-</pre></code>
+</code></pre>
+4. Close Preferences dialog widow either applying changes or discarding them via method ok or cancel
+<pre><code>&lt;preferencesPage&gt;.ok()
+or
+&lt;preferencesPage&gt;.cancel()</code></pre>
 
 For more details see documentation of [Runtime Preferences](Runtime-Preferences).
