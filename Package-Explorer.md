@@ -6,7 +6,7 @@
 * PackageExplorer
 
 ## Usage
-**Instantiate Package Explorer
+**Instantiate Package Explorer**
 ```java
 PackageExplorer packageExplorer = new PackageExplorer();
 ```
