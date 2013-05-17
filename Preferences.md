@@ -11,5 +11,12 @@ Tests usually consist of these steps:
 &lt;preferencesPage&gt;.&lt;method1(...)&gt;
 &lt;preferencesPage&gt;.&lt;method2(...)&gt;
 </pre></code>
+4. Close Preferences widow either via methos ok or cancel
+<code><pre>
+&lt;preferencesPage&gt;.&lt;ok()&gt;
+</pre></code>
+<code><pre>
+&lt;preferencesPage&gt;.&lt;cancel()&gt;
+</pre></code>
 
 For more details see documentation of [Runtime Preferences](Runtime-Preferences).
