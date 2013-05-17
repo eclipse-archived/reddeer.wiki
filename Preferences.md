@@ -1,4 +1,4 @@
-Preferences API offers functionality to set all available Eclipse preferences accessible via Eclipse menu Window > Preferences.
+Preferences API offers functionality to set available Eclipse preferences accessible via Eclipse menu Window > Preferences.
 
 Tests usually consist of these steps:
 
