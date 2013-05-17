@@ -56,7 +56,7 @@ This is key API for building functional tests by using RedDeer
   * Outline View
   * Error Log View
   * Servers View
-* Preferences 
+* [[Preferences]] 
   * Runtimes Prefereces
 
 ### Test Requirement extensions
