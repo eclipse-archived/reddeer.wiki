@@ -48,7 +48,7 @@ This is key API for building functional tests by using RedDeer
   * New Java Project Wizard
   * Project Import
 * [[Views]]
-  * [Package Eplorer](PackageExplorer)
+  * [Package Eplorer](Package-Explorer)
   * Project Explorer
   * Browser View
   * Console View
