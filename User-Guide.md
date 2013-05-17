@@ -57,7 +57,7 @@ This is key API for building functional tests by using RedDeer
   * Error Log View
   * Servers View
 * [[Preferences]] 
-  * [Runtime-Preferences](Runtime Preferences)
+  * [Runtime Preferences](Runtime-Preferences)
 
 ### Test Requirement extensions
 Requirement extensions provides user friendly support for some common operations used in your tests (like prerequisites and specific tasks)
