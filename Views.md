@@ -11,4 +11,4 @@ Tests usually consist of these steps:
 &lt;view&gt;.&lt;method2(...)&gt;
 </pre></code>
 
-For more details see documentation of [Package Eplorer](Package-Explorer) view.
+For more details see documentation of [Package Explorer](Package-Explorer) view.
