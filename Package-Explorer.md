@@ -1,5 +1,5 @@
 ## API / Abstract
-* WorkbenchPart / View / WorkbenchView / AbstractExplorer, 
+* WorkbenchPart / View / WorkbenchView / AbstractExplorer 
 * implements ReferencedComposite
 
 ## Implementation
