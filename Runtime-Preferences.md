@@ -5,7 +5,7 @@
 * [RuntimePreferencePage](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.eclipse/src/org/jboss/reddeer/eclipse/wst/server/ui/RuntimePreferencePage.java)
 
 ## Test Implementation
-[RuntimePreferencePageTest](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.eclipse.test/src/org/jboss/reddeer/eclipse/test/wst/server/ui/RuntimePreferencePageTest.java)
+* [RuntimePreferencePageTest](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.eclipse.test/src/org/jboss/reddeer/eclipse/test/wst/server/ui/RuntimePreferencePageTest.java)
 
 ## Usage
 **Instantiate Runtime Preference Page**
