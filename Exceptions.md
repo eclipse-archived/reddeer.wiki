@@ -1,4 +1,4 @@
-RedDeer is made of a bunch of plugins and each of them is designed for specific needs. Some plugins are independent and some others are utilizing API from plug-ins bellow. So exception handing is important part what to expect when something goes wrong or if there is some unexpected state. For this reasons some approaches were taken to make it simply and expect-able what can happens in different plugins. RedDeer API can throw sever unchecked exceptions based on where this exception was thrown. 
+RedDeer is made of a bunch of plugins and each of them is designed for specific needs. Some plugins are independent and some others are utilizing API from plug-ins bellow. So exception handing is important part what to expect when something goes wrong or if there is some unexpected state. RedDeer API can throw sever unchecked exceptions based on where (in which plugin) this exception was thrown. 
 
 You can see these unchecked exception mainly indicating that UI state of operation was not achieved on particular layer. 
 
@@ -16,4 +16,4 @@ try {
 } 
 ```
 
-For Eclipse calling it's similar.
+For Eclipse layer call EclipseLayerException would be used.
