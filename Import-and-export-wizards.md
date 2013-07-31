@@ -6,8 +6,8 @@
 * [ExportWizardDialog](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.jface/src/org/jboss/reddeer/eclipse/jface/wizard/ExportWizardDialog.java)
 
 ## Test Implementation
-* [TestingImportWizard](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.jface.test/src/org/jboss/reddeer/jface/test/wizard/ImportWizardDialogTest.java)
-* [TestingExportWizard](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.jface.test/src/org/jboss/reddeer/jface/test/wizard/TestingExportWizard.java)
+* [ImportWizardDialogTest](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.jface.test/src/org/jboss/reddeer/jface/test/wizard/ImportWizardDialogTest.java)
+* [ExportWizardDialogTest](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.jface.test/src/org/jboss/reddeer/jface/test/wizard/ExportWizardDialogTest.java)
 
 ## Usage
 **Instantiate Package Explorer**
