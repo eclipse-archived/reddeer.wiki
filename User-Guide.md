@@ -36,7 +36,8 @@ This API is usable for building your own RedDeer API for 3rd party plugins or fo
 
 ### JFace Abstracts
 This provides basic abstract for writing specific implementations of:
-* Import/Export Wizards
+* [Import/Export Wizards](Import-Export-Wizards)
+* [New Wizards](New-Wizards)
 
 ### Hi-Level API (Eclipse Layer)
 This is key API for building functional tests by using RedDeer 
