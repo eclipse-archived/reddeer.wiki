@@ -10,27 +10,36 @@
 * [ExportWizardDialogTest](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.jface.test/src/org/jboss/reddeer/jface/test/wizard/ExportWizardDialogTest.java)
 
 ## Usage
-**Instantiate Package Explorer**
+**Implement Export\Import Wizard Dialog**
 ```java
-PackageExplorer packageExplorer = new PackageExplorer();
+public class ExportWizardDialogImpl extends ExportWizardDialog {
+  public ExportWizardDialogImpl() {
+    super(<category>, <name>);
+  }
+  @Override
+  public WizardPage getFirstPage() {
+    return <wizard page>;
+  }
+}
 ```
 
-**Open Package Explorer**
+**Open Export\Import Wizard**
 ```java
-packageExplorer.open();
+ExportWizardDialogImpl exportWizardDialogImpl = new ExportWizardDialogImpl();
+exportWizardDialogImpl.open();
 ```
 
-**Select project within Package Explorer**
+**Move to next page**
 ```java
-packageExplorer.selectProject("testProject");
+exportWizardDialogImpl.next();
 ```
 
-**Get all projects contained in Package Explorer**
+**Select page**
 ```java
-packageExplorer.getProjects();
+exportWizardDialogImpl.selectPage(pageIndex);
 ```
 
-**Check if project is displayed within Package Explorer**
+**Finish Wizard**
 ```java
-boolean containsProject = packageExplorer.containsProject("testProject");
+exportWizardDialogImpl.finish();
 ```
