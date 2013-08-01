@@ -8,7 +8,7 @@ WaitUntil(WaitCondition condition);
 WaitWhile(WaitCondition condition);
 ```
 
-These classes can utilize any WaitCondition comply instance to perform desired condition evaluation in time. For example if you want to wait until Shell with text "Delete Server" you can achieve this by this expression
+These classes can utilize any WaitCondition comply instance to perform desired condition evaluation in time. For example if you want to wait until Shell with text "Delete Server" is available you can achieve this by this expression
 
 ```java
 new WaitUntil(new ShellWithTextIsActive("Delete Server")
