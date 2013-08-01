@@ -15,8 +15,8 @@ For last nightly development version built from master (0.4.0-SNAPSHOT) - for [[
 http://download.jboss.org/jbosstools/builds/staging/RedDeer_master/all/repo/
 ```
 
-Then, in your project's MANIFEST.MF file, add Red Deer to the list of required bundles:
+Then, in your project's MANIFEST.MF file, add Red Deer to the list of required bundles for example:
 
     Require-Bundle: org.jboss.reddeer.swt
 
-Use "reddeer" filter to see what RedDeer plugins you can use
+Use "reddeer" filter to see what RedDeer plugins you can use in your tests.
