@@ -5,7 +5,7 @@ _Note that the URLs and version numbers included in these instructions will chan
 Prerequisites: 
 * You will need git (http://git-scm.com) and maven (http://maven.apache.org/) (and Java) to be installed before you install Red Deer.
 
-And, you will have to configure maven's settings.xml to:
+And, you will have to configure maven's settings.xml to use jboss nexus repo:
 
 
    
