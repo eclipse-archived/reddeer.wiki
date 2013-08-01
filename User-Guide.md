@@ -43,7 +43,6 @@ This provides basic abstract for writing specific implementations of:
 
 ### Hi-Level API (Eclipse Layer)
 This is key API for building functional tests by using RedDeer 
-* Database Connection Profiles
 * Wizards
   * New Project
   * New File
@@ -61,6 +60,11 @@ This is key API for building functional tests by using RedDeer
   * Servers View
 * [[Preferences]] 
   * [Runtime Preferences](Runtime-Preferences)
+* Database Connection Profiles
+
+* Editors
+  * Code completion
+  * Quick fix
 
 ### Test Requirement extensions
 Requirement extensions provides user friendly support for some common operations used in your tests (like prerequisites and specific tasks)
