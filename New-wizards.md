@@ -5,40 +5,39 @@
 * [NewWizardDialog](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.jface/src/org/jboss/reddeer/eclipse/jface/wizard/NewWizardDialog.java)
 
 ## Test Implementation
-* [ImportWizardDialogTest](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.jface.test/src/org/jboss/reddeer/jface/test/wizard/ImportWizardDialogTest.java)
-* [ExportWizardDialogTest](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.jface.test/src/org/jboss/reddeer/jface/test/wizard/ExportWizardDialogTest.java)
+* [NewWizardDialogTest](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.jface.test/src/org/jboss/reddeer/jface/test/wizard/NewWizardDialogTest.java)
 
 ## Usage
-**Implement Export\Import Wizard Dialog**
+**Implement New Wizard Dialog**
 ```java
-public class ExportWizardDialogImpl extends ExportWizardDialog {
-  public ExportWizardDialogImpl() {
+private class NewWizardDialogImpl extends NewWizardDialog {
+  public NewWizardDialogImpl() {
     super(<category>, <name>);
   }
   @Override
   public WizardPage getFirstPage() {
     return <wizard page>;
-  }
+   }
 }
 ```
 
-**Open Export\Import Wizard**
+**Open New Wizard**
 ```java
-ExportWizardDialogImpl exportWizardDialogImpl = new ExportWizardDialogImpl();
-exportWizardDialogImpl.open();
+NewWizardDialogImpl newWizardDialogImpl = new NewWizardDialogImpl();
+newWizardDialogImpl.open();
 ```
 
 **Move to next page**
 ```java
-exportWizardDialogImpl.next();
+newWizardDialogImpl.next();
 ```
 
 **Select page**
 ```java
-exportWizardDialogImpl.selectPage(pageIndex);
+newWizardDialogImpl.selectPage(pageIndex);
 ```
 
 **Finish Wizard**
 ```java
-exportWizardDialogImpl.finish();
+newWizardDialogImpl.finish();
 ```
