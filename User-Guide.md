@@ -14,6 +14,7 @@ This provides runners and configuration support for your functional tests
 * Runner
 * Suite
 * Configurations
+* Running tests
 
 ### Fundamentals
 This section provides basic understanding of basic building stones of lo-level RedDeer
