@@ -83,5 +83,6 @@ RedDeer provides UI tooling for more comfortable running and generating RedDeer 
 
 ### Advanced topics
 * [[Howto build RedDeer * | Building]]
+* Debugging RedDeer
 
 *) needs to be reviewd 
