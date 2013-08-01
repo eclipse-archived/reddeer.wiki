@@ -1,22 +1,22 @@
 **Using Red Deer in a Maven Project in Eclipse**
 
-First, install Red Deer into eclipse:
+In you Eclipse based IDE you can install RedDeer from one of these p2 update sites (Help->Install New Software):
 
-    Help->Install New Software
-    Create a new install site referencing this URL:  http://p2-reddeer.rhcloud.com/stable/
-
-And install Red Deer from that site.
+For for last stable version (0.3.1) - for [[Kepler | http://www.eclipse.org/kepler/ ]]
+```
+http://download.jboss.org/jbosstools/updates/stable/kepler/core/reddeer/0.3.1/
+```
+For for last stable version (0.2.0) - for [[Juno | http://www.eclipse.org/juno/ ]]
+```
+http://download.jboss.org/jbosstools/updates/stable/juno/core/reddeer/0.2.0/
+```
+For last nightly development version built from master (0.4.0-SNAPSHOT) - for [[Kepler | http://www.eclipse.org/kepler ]]
+```
+http://download.jboss.org/jbosstools/builds/staging/RedDeer_master/all/repo/
+```
 
 Then, in your project's MANIFEST.MF file, add Red Deer to the list of required bundles:
 
     Require-Bundle: org.jboss.reddeer.swt
 
-Note that, depending on which Red Deer elements you use, you will also have to add Import-Package statements such as these to the MANIFEST.MF file:
-
-    Import-Package: 
-    org.jboss.reddeer.swt.impl.button,  
-    org.jboss.reddeer.swt.impl.menu, 
-    org.jboss.reddeer.swt.impl.shell,
-    org.jboss.reddeer.swt.impl.table,
-    org.jboss.reddeer.swt.impl.text,
-    org.jboss.reddeer.swt.impl.tree
+Use "reddeer" filter to see what RedDeer plugins you can use
