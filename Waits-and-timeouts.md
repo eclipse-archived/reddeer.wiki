@@ -1,7 +1,8 @@
 Waits are used in case when tests have to wait for some time, event or condition to be passed. Best practice is to use conditional waiting so test continues only in case when specific condition passed so developer can be sure that test is in proper state. Unfortunately there are situation when such a condition doesn't exist. In that case it's fine to pause test for some fixed time period.
 
 ## Conditional waiting
-RedDeer imlements these two main wait classes to perform conditional waiting. Optionally timeout for waiting can be specified using [TimePeriod](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/wait/TimePeriod.java) class. If timeout is not specified TimePeriod.NORMAL is used as default timeout value.
+RedDeer imlements these two main wait classes to perform conditional waiting. Optionally timeout for waiting can be specified using [TimePeriod](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/wait/TimePeriod.java) enum. If timeout is not specified ****TimePeriod.NORMAL**** is used as default timeout value.
+Both methods throws [WaitTimeoutExpiredException](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/exception/WaitTimeoutExpiredException.java) when waiting expires for timeout
 
 [WaitUntil](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/wait/WaitUntil.java)([WaitCondition](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/condition/WaitCondition.java) condition); - waits until specified condition is fulfilled
 
