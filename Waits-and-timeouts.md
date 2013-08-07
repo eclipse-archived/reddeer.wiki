@@ -32,7 +32,7 @@ Pauses test for 5 seconds
 AbstractWait.sleep(5000);
 ```
 ## TimePeriod
-[TimePeriod](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/wait/TimePeriod.java) enum is used to specify common time periods. There are defined couple of enum values in seconds which should be sufficient enough for each purpose. In case that some special time period value is needed static method TimePeriod.getCustom(timeInSeconds) can be used to create TimePeriod.CUstom enum with proper time period
+[TimePeriod](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/wait/TimePeriod.java) enum is used to specify common time periods. There are defined couple of enum values in seconds which should be sufficient enough for each purpose. In case that some special time period value is needed static method TimePeriod.getCustom(timeInSeconds) can be used to create TimePeriod.Custom enum with proper time period
 
 ### Usage
 Creates custom TimePeriod for 10 seconds long time period
