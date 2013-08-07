@@ -2,5 +2,7 @@ Waits are used in case when tests have to wait for some time, event or condition
 
 ### Conditional waiting
 Red Deer imlements these two main wait classes to perfor conditional waiting
-[WaitUntil](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/wait/WaitUntil.java)(WaitCondition condition);
-[WaitWhile](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/wait/WaitWhile.java) (WaitCondition condition);
+
+[WaitUntil](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/wait/WaitUntil.java)([WaitCondition](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/condition/WaitCondition.java) condition);
+
+[WaitWhile](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/wait/WaitWhile.java) ([WaitCondition](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/condition/WaitCondition.java condition);
