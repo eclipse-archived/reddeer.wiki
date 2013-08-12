@@ -46,7 +46,7 @@ First, get a copy of the Red Deer source code:
 
 Then, build Red Deer:
 
-    cd reddeer
+    cd reddeer/org.jboss.reddeer.parent
     mvn clean install
 
 Red Deer's .jar file will be created in the target directory.
