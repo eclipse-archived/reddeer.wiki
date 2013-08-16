@@ -22,6 +22,7 @@ This section provides basic understanding of basic building stones of lo-level R
 * [[ Conditions | Conditions ]]
 * [[ Exceptions | Exceptions ]]
 * [Waits and timeouts](Waits-and-timeouts)
+* Platform specifics
 
 ### Lo-Level API (SWT Layer)
 This API is usable for building your own RedDeer API for 3rd party plugins or for unsupported Eclipse UI parts
@@ -81,11 +82,9 @@ RedDeer provides UI tooling for more comfortable running and generating RedDeer 
 * GEF - not yet included
 * Zest - not yet included
 
-### Other tools, utils and integration
+### Other topics
 * Maven execution - not yet included
 * Howto run RedDeer tests in Jenkins environment
-
-### Advanced topics
 * [[Howto build RedDeer * | Building]]
 * Debugging RedDeer
 
