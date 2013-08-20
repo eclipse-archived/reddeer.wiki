@@ -23,7 +23,7 @@ Waits while there are running jobs with TimePeriod.LONG timeout
 new WaitWhile(new JobIsRunning(), TimePeriod.LONG);
 ```
 
-## Waiting for exact time period
+## Waiting for exact time period (not recommended)
 To pause test for exact time period use static method sleep(millis) of class [AbstractWait](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/wait/AbstractWait.java). It will put current thread to sleep state for specified time
 
 ### Usage
