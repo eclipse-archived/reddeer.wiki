@@ -1,6 +1,6 @@
 From time to time you need to customize test behaviour based on specific platforms. You can use Utils class providing simple test if you're running expected platform. 
 
-Test if you're running Mac OSX
+Customizing your code based on platform
 ```java
 import org.eclipse.core.runtime.Platform;
 import org.jboss.reddeer.swt.util;
