@@ -31,10 +31,27 @@ wizardDialog.finish();
 
 **Get server by name**
 ```java
-Server = serversView.getServer(<serverName>);
+Server server = serversView.getServer(<serverName>);
 ```
 
 **Get all defined servers**
 ```java
 List<Server> servers = serversView.getServers();
+```
+
+**Manage server**
+
+To manage particular server [Server](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.eclipse/src/org/jboss/reddeer/eclipse/wst/server/ui/view/Server.java) class can be used
+```java
+Server server = serversView.getServer(<serverName>);
+server.<managingMethod>
+```
+
+**Get server status**
+
+To get particulart server status [ServerLabel](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.eclipse/src/org/jboss/reddeer/eclipse/wst/server/ui/view/ServerLabel.java) class can be used
+```java
+ServerLabel serverLabel = serversView.getServer(<serverName>).getLabel();
+ServerState serverState = serverLabel.getState();
+ServerPublishState serverPublishState = serverLabel.getPublishState()
 ```
