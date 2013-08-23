@@ -10,27 +10,31 @@
 * [ServerTest](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.eclipse.test/src/org/jboss/reddeer/eclipse/test/wst/server/ui/view/ServerTest.java)
 
 ## Usage
-**Instantiate Package Explorer**
+**Instantiate Servers View**
 ```java
-PackageExplorer packageExplorer = new PackageExplorer();
+ServersView serversView = new ServersView();
 ```
 
-**Open Package Explorer**
+**Open Servers View**
 ```java
-packageExplorer.open();
+serversView.open();
 ```
 
-**Select project within Package Explorer**
+**Add server**
 ```java
-packageExplorer.selectProject("testProject");
+NewServerWizardDialog wizardDialog = serversView.newServer();
+NewServerWizardPage newServerPage = wizardDialog.getFirstPage();
+newServerPage.selectType(<pathToServerTypeWithinServerTypeTree>);
+newServerPage.setName(<newServerName>);		
+wizardDialog.finish();
 ```
 
-**Get all projects contained in Package Explorer**
+**Get server by name**
 ```java
-packageExplorer.getProjects();
+Server = serversView.getServer(<serverName>);
 ```
 
-**Check if project is displayed within Package Explorer**
+**Get all defined servers**
 ```java
-boolean containsProject = packageExplorer.containsProject("testProject");
+List<Server> servers = serversView.getServers();
 ```
