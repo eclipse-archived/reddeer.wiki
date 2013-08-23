@@ -43,3 +43,4 @@ browserView.getPageURL();
 **Get text of opened page**
 ```java
 browserView.getText();
+```
