@@ -10,16 +10,19 @@
 
 ## Usage
 **Instantiate Error Log View**
+
 ```java
 LogView logView = new LogView();
 ```
 
 **Open Error Log View**
+
 ```java
 logView.open();
 ```
 
 **Get Messages**
+
 ```java
 List<LogMessage> messages = logView.getErrorMessages();
 List<LogMessage> messages = logView.getInfoMessages();
@@ -28,6 +31,7 @@ List<LogMessage> messages = logView.getWarningMessages();
 ```
 
 **Get message info**
+
 To gather information about particular message within Error Log View [LogMessage](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.eclipse/src/org/jboss/reddeer/eclipse/ui/views/log/LogMessage.java) class can be used
 
 ```java
