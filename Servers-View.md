@@ -24,14 +24,14 @@ serversView.open();
 ```java
 NewServerWizardDialog wizardDialog = serversView.newServer();
 NewServerWizardPage newServerPage = wizardDialog.getFirstPage();
-newServerPage.selectType(<pathToServerTypeWithinServerTypeTree>);
-newServerPage.setName(<newServerName>);		
+newServerPage.selectType("Basic","HTTP Server");
+newServerPage.setName("TestHTTPServer");		
 wizardDialog.finish();
 ```
 
 **Get server by name**
 ```java
-Server server = serversView.getServer(<serverName>);
+Server server = serversView.getServer("TestHTTPServer");
 ```
 
 **Get all defined servers**
@@ -43,15 +43,15 @@ List<Server> servers = serversView.getServers();
 
 To manage particular server [Server](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.eclipse/src/org/jboss/reddeer/eclipse/wst/server/ui/view/Server.java) class can be used
 ```java
-Server server = serversView.getServer(<serverName>);
-server.<managingMethod>
+Server server = serversView.getServer("TestHTTPServer");
+server.restart();
 ```
 
 **Get server status**
 
 To get particulart server status [ServerLabel](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.eclipse/src/org/jboss/reddeer/eclipse/wst/server/ui/view/ServerLabel.java) class can be used
 ```java
-ServerLabel serverLabel = serversView.getServer(<serverName>).getLabel();
+ServerLabel serverLabel = serversView.getServer("TestHTTPServer").getLabel();
 ServerState serverState = serverLabel.getState();
 ServerPublishState serverPublishState = serverLabel.getPublishState()
 ```
