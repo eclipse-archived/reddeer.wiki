@@ -21,15 +21,6 @@ problemsView.open();
 
 **Get All Errors/Warnigns**
 ```java
-problemsView.getAllWarnings()
-```
-
-**Get all projects contained in Package Explorer**
-```java
-packageExplorer.getProjects();
-```
-
-**Check if project is displayed within Package Explorer**
-```java
-boolean containsProject = packageExplorer.containsProject("testProject");
+problemsView.getAllErrors();
+problemsView.getAllWarnings();
 ```
