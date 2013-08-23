@@ -3,33 +3,33 @@
 * implements [ReferencedComposite](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/reference/ReferencedComposite.java)
 
 ## Implementation
-* [PackageExplorer](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.eclipse/src/org/jboss/reddeer/eclipse/jdt/ui/packageexplorer/PackageExplorer.java)
+* [ProjectExplorer](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.eclipse/src/org/jboss/reddeer/eclipse/jdt/ui/ProjectExplorer.java)
 
 ## Test Implementation
-* [PackageExplorerTest](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.eclipse.test/src/org/jboss/reddeer/eclipse/test/jdt/ui/packageexplorer/PackageExplorerTest.java)
+* [ProjectExplorerTest](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.eclipse.test/src/org/jboss/reddeer/eclipse/test/jdt/internal/ui/ProjectExplorerTest.java)
 
 ## Usage
-**Instantiate Package Explorer**
+**Instantiate Project Explorer**
 ```java
-PackageExplorer packageExplorer = new PackageExplorer();
+ProjectExplorer projectExplorer = new ProjectExplorer();
 ```
 
-**Open Package Explorer**
+**Open Project Explorer**
 ```java
-packageExplorer.open();
+projectExplorer.open();
 ```
 
-**Select project within Package Explorer**
+**Select project within Project Explorer**
 ```java
-packageExplorer.selectProject("testProject");
+projectExplorer.getProject("testProject").select();
 ```
 
-**Get all projects contained in Package Explorer**
+**Get all projects contained in Project Explorer**
 ```java
-packageExplorer.getProjects();
+projectExplorer.getProjects();
 ```
 
-**Check if project is displayed within Package Explorer**
+**Check if project is displayed within Project Explorer**
 ```java
-boolean containsProject = packageExplorer.containsProject("testProject");
+boolean containsProject = projectExplorer.containsProject("testProject");
 ```
