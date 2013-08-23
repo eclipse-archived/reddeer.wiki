@@ -53,5 +53,5 @@ To get particulart server status [ServerLabel](https://github.com/jboss-reddeer/
 ```java
 ServerLabel serverLabel = serversView.getServer("TestHTTPServer").getLabel();
 ServerState serverState = serverLabel.getState();
-ServerPublishState serverPublishState = serverLabel.getPublishState()
+ServerPublishState serverPublishState = serverLabel.getPublishState();
 ```
