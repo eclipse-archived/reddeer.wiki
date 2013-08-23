@@ -52,13 +52,13 @@ This is key API for building functional tests by using RedDeer
   * Project Import
 * [[Views]]
   * [Package Eplorer](Package-Explorer)
-  * Project Explorer
-  * Browser View
-  * Console View
-  * Problems View
-  * Outline View
-  * Error Log View
-  * Servers View
+  * [Project Explorer](Project-Explorer)
+  * [Browser View](Browser-View)
+  * [Console View](Console-View)
+  * [Problems View](Problems-View)
+  * [Outline View](Outline-View)
+  * [Error Log View](Error-Log-View)
+  * [Servers View](Servers-View)
 * [[Preferences]] 
   * [Runtime Preferences](Runtime-Preferences)
 * Database Connection Profiles
