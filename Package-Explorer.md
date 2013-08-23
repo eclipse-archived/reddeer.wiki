@@ -21,7 +21,7 @@ packageExplorer.open();
 
 **Select project within Package Explorer**
 ```java
-packageExplorer.selectProject("testProject");
+packageExplorer.getProject("testProject").select();
 ```
 
 **Get all projects contained in Package Explorer**
