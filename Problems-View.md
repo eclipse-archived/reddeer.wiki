@@ -9,19 +9,19 @@
 * [ProblemsViewTest](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.eclipse.test/src/org/jboss/reddeer/eclipse/test/ui/problems/ProblemsViewTest.java)
 
 ## Usage
-**Instantiate Package Explorer**
+**Instantiate Problems View**
 ```java
-PackageExplorer packageExplorer = new PackageExplorer();
+ProblemsView problemsView = new ProblemsView();
 ```
 
-**Open Package Explorer**
+**Open Problems View**
 ```java
-packageExplorer.open();
+problemsView.open();
 ```
 
-**Select project within Package Explorer**
+**Get All Errors/Warnigns**
 ```java
-packageExplorer.selectProject("testProject");
+problemsView.getAllWarnings()
 ```
 
 **Get all projects contained in Package Explorer**
