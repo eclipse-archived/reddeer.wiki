@@ -9,27 +9,29 @@
 * [OutlineViewTest](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.eclipse.test/src/org/jboss/reddeer/eclipse/test/ui/views/contentoutline/OutlineViewTest.java)
 
 ## Usage
-**Instantiate Package Explorer**
+**Instantiate Outline View**
 ```java
-PackageExplorer packageExplorer = new PackageExplorer();
+OutlineView outlineView = new OutlineView();
 ```
 
-**Open Package Explorer**
+**Open Outline View**
 ```java
-packageExplorer.open();
+outlineView.open();
 ```
 
-**Select project within Package Explorer**
+**Collapse All items**
 ```java
-packageExplorer.selectProject("testProject");
+outlineView.collapseAll();
 ```
 
-**Get all projects contained in Package Explorer**
+**Sort items**
 ```java
-packageExplorer.getProjects();
+outlineView.sort();
 ```
 
-**Check if project is displayed within Package Explorer**
+**Hide items**
 ```java
-boolean containsProject = packageExplorer.containsProject("testProject");
+outlineView.hideFields();
+outlineView.hideStaticFieldsAndMethods();
+outlineView.hideNonPublicMembers();
 ```
