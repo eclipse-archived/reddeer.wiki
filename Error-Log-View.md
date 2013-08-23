@@ -9,48 +9,33 @@
 * [LogViewTest](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.eclipse.test/src/org/jboss/reddeer/eclipse/test/ui/views/log/LogViewTest.java)
 
 ## Usage
-**Instantiate Servers View**
+**Instantiate Error Log View**
 ```java
-ServersView serversView = new ServersView();
+LogView logView = new LogView();
 ```
 
-**Open Servers View**
+**Open Error Log View**
 ```java
-serversView.open();
+logView.open();
 ```
 
-**Add server**
+**Get Messages**
 ```java
-NewServerWizardDialog wizardDialog = serversView.newServer();
-NewServerWizardPage newServerPage = wizardDialog.getFirstPage();
-newServerPage.selectType("Basic","HTTP Server");
-newServerPage.setName("TestHTTPServer");		
-wizardDialog.finish();
+List<LogMessage> messages = logView.getErrorMessages();
+List<LogMessage> messages = logView.getInfoMessages();
+List<LogMessage> messages = logView.getOKMessages();
+List<LogMessage> messages = logView.getWarningMessages();
 ```
 
-**Get server by name**
+**Get message info**
+To gather information about particular message within Error Log View [LogMessage](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.eclipse/src/org/jboss/reddeer/eclipse/ui/views/log/LogMessage.java) class can be used
+
 ```java
-Server server = serversView.getServer("TestHTTPServer");
-```
-
-**Get all defined servers**
-```java
-List<Server> servers = serversView.getServers();
-```
-
-**Manage server**
-
-To manage particular server [Server](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.eclipse/src/org/jboss/reddeer/eclipse/wst/server/ui/view/Server.java) class can be used
-```java
-Server server = serversView.getServer("TestHTTPServer");
-server.restart();
-```
-
-**Get server status**
-
-To get particulart server status [ServerLabel](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.eclipse/src/org/jboss/reddeer/eclipse/wst/server/ui/view/ServerLabel.java) class can be used
-```java
-ServerLabel serverLabel = serversView.getServer("TestHTTPServer").getLabel();
-ServerState serverState = serverLabel.getState();
-ServerPublishState serverPublishState = serverLabel.getPublishState();
+LogMessage logMessage = logView.getErrorMessages().get(0);
+int severity = logMessage.getSeverity();
+String message = logMessage.getMessage();
+String pluginName = logMessage.getPlugin();
+String date = logMessage.getDate();
+String stackTrace = logMessage.getStackTrace();
+String sessionData = logMessage.getSessionData();
 ```
