@@ -9,7 +9,7 @@ public DefaultText(Matcher... matchers){
 for example if you want to find DefaultText with text that contains version in standard (major,minor,build) format inside you can perform something like this:
 
 ```java
-Matcher m = new RegexMatcher(".*\d+\.\d+\.\d+.*)
+Matcher m = new RegexMatcher(".*\\d+\\.\\d+\\.\\d+.*")
 Text t = new DefaultText(m);
 ```
 
