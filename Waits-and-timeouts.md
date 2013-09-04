@@ -15,7 +15,7 @@ Both methods throws [WaitTimeoutExpiredException](https://github.com/jboss-redde
 
 Waits until Shell with Text "Delete Server" is active with default timeout
 ```java
-new WaitUntil(new ShellWithTextIsActive("Delete Server")
+new WaitUntil(new ShellWithTextIsActive("Delete Server"));
 ```
 
 Waits while there are running jobs with TimePeriod.LONG timeout
