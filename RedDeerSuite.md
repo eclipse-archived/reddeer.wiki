@@ -1,4 +1,3 @@
-# JUnit Component
 ## RedDeerSuite
 RedDeerSuite takes care of proper test initialization and configuration of tests (via annotations and configuration xml files)
 ### Basic testsuite
