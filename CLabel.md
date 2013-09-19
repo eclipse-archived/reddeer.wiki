@@ -7,7 +7,7 @@
 ## Usage
 ### DefaultCLabel
 
-**Lookup for a CLabel
+**Lookup for a CLabel**
 ```java
 CLabel cLabel = new DefaultCLabel();
 ```
