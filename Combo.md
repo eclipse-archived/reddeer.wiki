@@ -7,12 +7,12 @@
 ## Usage
 ### DefaultCombo
 
-**Lookup for a button with text "Apply"**
+**Lookup for a combo with selection "Selection1"**
 ```java
 Combo c = new DefaultCombo("Selection1");
 ```
 
-**Get current ComboText**
+**Get current combo text**
 ```java
 String selection = c.getText(); 
 ```
