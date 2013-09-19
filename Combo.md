@@ -17,7 +17,7 @@ Combo c = new DefaultCombo("Selection1");
 String selection = c.getText(); 
 ```
 
-**Set combo selection**
+**Set combo selection to "Selection2"**
 ```java
 c.setText("Selection2"); 
 ```
