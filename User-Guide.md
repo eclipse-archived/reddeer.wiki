@@ -4,7 +4,7 @@ RedDeer User Guide is under construction now!
 * [[RedDeer Installation | Installation]]
 * Test execution of imported examples
 * Write and run your first minimal functional test
-* [Write your own RedDeer API for your tests | Write-you-own-RedDeer-API-for-your-tests]
+* [[Write your own RedDeer API for your tests | Write-you-own-RedDeer-API-for-your-tests]]
 * Write minimal requirement
 * Write complex requirement with own schema
 
