@@ -10,7 +10,7 @@ Here I show you hypothetical example for your API that consists of Login Shell o
 ```java
 package com.myeclipseproduct.reddeer.usermodule;
 
-public class LoginShell extends Abstract Shell
+public class LoginShell extends AbstractShell
 import ...
 
 String username;
