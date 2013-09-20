@@ -33,7 +33,7 @@ This API is usable for building your own RedDeer API for 3rd party plugins or fo
 * [[Menu]]
 * [[Shell]]
 * [[TabItem]]
-* Table
+* [[Table]]
 * ToolBar
 * Tree
 
