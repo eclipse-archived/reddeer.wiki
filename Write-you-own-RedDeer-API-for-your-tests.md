@@ -1,9 +1,9 @@
-Once you start using RedDeer in your tests you find out that would be good to create similar level of abstraction also for your own tested UI Parts. Starting with that is simple and it usually contains these steps:
+Once you start using RedDeer in your tests you find out that would be good to create similar level of abstraction also for your own tested UI Parts. Starting with that is simple and it usually contains just few steps:
 
 * create new eclipse plugin for your eclipse API
 * write new View, Editor or Shell Implementation by extending appropriate RedDeer implementations or abstract classes.
 * set exports and all needed things in you MANIFEST.MF
-* start using your API in your test along with RedDeer API
+* start using your API in your test plugin along with RedDeer API
 * if this API covers some specific Eclipse features that are not covered by RedDeer you can also create an issue and provide you code as a pull request to be part of next version of RedDeer.
 
 Here I show you hypothetical example for your API that consists of Login Shell of your product
