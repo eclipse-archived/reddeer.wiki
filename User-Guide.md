@@ -67,7 +67,6 @@ This is key API for building functional tests by using RedDeer
   * Quick fix
 
 ### Test Requirement extensions
-Requirement extensions provides user friendly support for some common operations used in your tests (like prerequisites and specific tasks)
 * Clean Workspace
 
 ### RedDeer UI Tooling
