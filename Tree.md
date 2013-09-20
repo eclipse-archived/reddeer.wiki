@@ -10,7 +10,7 @@
 ```java
 Tree t = new DefaultTree();
 ```
-**Get all items**
+**Get all tree items**
 ```java
 List<TreeItem> = t.getAllItems();
 ```
