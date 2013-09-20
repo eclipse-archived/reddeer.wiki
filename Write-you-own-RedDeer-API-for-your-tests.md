@@ -10,6 +10,7 @@ Here I show you hypothetical example for your API that consists of Login Shell o
 ```java
 package com.myeclipseproduct.reddeer.usermodule;
 
+// Your own RedDeer API implementation
 public class LoginShell extends AbstractShell
 import ...
 
@@ -42,7 +43,7 @@ public testMyLoginShell();
   Menu m = new ShellMenu("MyEclipseProduct","Login to My Eclipse product");
   m.select();
 
-  // Your OWN RedDeer API
+  // Your own RedDeer API usage
   LoginShell s = new LoginShell();
   s.setUsername("tester");
   s.setPassword("secret");
