@@ -11,7 +11,7 @@ RedDeer User Guide is under construction now!
 ## Simplified reference guide
 ### JUnit
 This provides runners and configuration support for your functional tests 
-* [[Suite | RedDeerSuite]
+* [[Suite | RedDeerSuite]]
 * [[Configurations | Test-configuration]]
 * [[Running tests | Running-RedDeer-tests]]
 
