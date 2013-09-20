@@ -12,7 +12,7 @@ Usually any shell
 **Lookup for a shell with title "Preferences"**
 ```java
 Shell b = new DefaultShell("Preferences");
-
+```
 ### WorkbenchShell
 Main Eclipse Workbench Shell
 **Get title text of workbench Shell**
