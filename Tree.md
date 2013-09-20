@@ -5,9 +5,7 @@
 * DefaultTree
 
 ## Usage
-### PushButton
-[[img/swt-buttons.png]]
-
+### DefaultTree
 **Lookup for a tree**
 ```java
 Tree t = new DefaultTree();
