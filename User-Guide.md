@@ -34,7 +34,7 @@ This API is usable for building your own RedDeer API for 3rd party plugins or fo
 * [[Shell]]
 * [[TabItem]]
 * [[Table]]
-* ToolBar
+* [[ToolBar]]
 * Tree
 
 ### JFace Abstracts
