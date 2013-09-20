@@ -41,10 +41,13 @@ public testMyLoginShell();
   Shell s = new WorkbenchShell();
   Menu m = new ShellMenu("MyEclipseProduct","Login to My Eclipse product");
   m.select();
-  LoginShell s = new LoginShell(); // lookup
+
+  // Your OWN RedDeer API
+  LoginShell s = new LoginShell();
   s.setUsername("tester");
   s.setPassword("secret");
   s.login();
+
   waitWhile(ShellIsActive(s.getText());
 }
 ```
