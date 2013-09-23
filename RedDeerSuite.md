@@ -1,6 +1,6 @@
 RedDeerSuite takes care of proper test initialization and configuration of tests (via annotations and configuration xml files)
 ### Basic testsuite
-For simple use of RedDeer JUnit component, just annotate your test class as `@RedDeerTestSuite` like so:
+For simple use of RedDeer JUnit component, just annotate your test class as `@RedDeerSuite` like so:
 ```java
 package org.jboss.reddeer.test;
 
