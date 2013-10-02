@@ -1,5 +1,18 @@
 # Release notes
 
+### Planned 0.4.0 (2013-10-XX)
+* No SWTBot dependencies in RedDeer 
+* Reference composite API reimplemented
+* Table implementation
+* UIForms support added
+* Almost Widgets reimplemented/improved
+* UI Wizards icons update
+* Optional Waits support
+* No log4j dependencies in RedDeer
+* Userguide improvements
+* Codebase tree structure 
+* more than 100 issues/improvements available, see more https://github.com/jboss-reddeer/reddeer/issues?labels=&milestone=5&page=1&state=closed
+
 ### 0.3.1 (Service version for Kepler, 2013-05-07 )
 * Unable to locate LabeledText when an icon is present bug
 * Set focus to view when instantiated if it's open enhancement
