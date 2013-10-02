@@ -11,7 +11,7 @@
 * No log4j dependencies in RedDeer
 * Userguide improvements
 * Codebase tree structure 
-* more than 100 issues/improvements available, see [[ more https://github.com/jboss-reddeer/reddeer/issues?labels=&milestone=5&page=1&state=closed ]]
+* more than 100 issues/improvements available, see [[ more | https://github.com/jboss-reddeer/reddeer/issues?labels=&milestone=5&page=1&state=closed ]]
 
 ### 0.3.1 (Service version for Kepler, 2013-05-07 )
 * Unable to locate LabeledText when an icon is present bug
