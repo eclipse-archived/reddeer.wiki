@@ -1,6 +1,6 @@
 # Release notes
 
-### Planned 0.4.0 (2013-10-XX)
+### Planned 0.4.0 (2013-10-03)
 * No SWTBot dependencies in RedDeer 
 * Reference composite API reimplemented
 * Table implementation
