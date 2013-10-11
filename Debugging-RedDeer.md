@@ -24,3 +24,10 @@ DEBUG [thread][class] Debug message
 ```
 ## Eclipse debugging
 Of course you can also use Eclipse debugger and set your breakpoints to track cause of the problem right in the source code. But this is not specific so you can follow some good tutorial on the web for example [[ this one | http://www.vogella.com/articles/EclipseDebugging/article.html ]]
+
+## Saving screencast of failed tests
+To enable automatic saving of screencasts of failed tests vm variable ```recordScreenCast``` has to be set to true either in Eclipse Run configurations or from command line for maven
+```
+-DrecordScreenCast=true
+```
+Screencasts are stored in screencast subdirectory of particular test plugin
