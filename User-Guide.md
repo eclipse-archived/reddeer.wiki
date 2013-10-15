@@ -83,7 +83,7 @@ RedDeer provides UI tooling for more comfortable running and generating RedDeer 
 ### Other topics
 * Maven execution - not yet included
 * Howto run RedDeer tests in Jenkins environment
-* [[Howto build RedDeer * | Building]]
-* Debugging RedDeer
+* [[Howto build RedDeer  | Building]]
+* [[Debugging RedDeer | Debugging-RedDeer ]]
 
 *) needs to be reviewd 
