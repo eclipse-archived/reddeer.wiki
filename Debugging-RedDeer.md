@@ -47,7 +47,6 @@ Then set your breakpoints and attach to the running process from IDE
 
 
 ## Saving screencast of failed tests 
-_(since version 0.5)_
 
 To enable automatic saving of screencasts of failed tests vm variable ```recordScreenCast``` has to be set to true either in Eclipse Run configurations or from command line for maven
 ```
