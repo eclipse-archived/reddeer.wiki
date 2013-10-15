@@ -35,7 +35,7 @@ Sometimes you know there are failing test but you would like to check IDE state 
 mvn clean verify -DpauseFailedTest=true
 ```
 
-Once test failes, it hooks to RedDeer watch dog and test exeuction is paused until resumed by pressing [Enter] key.
+Once test failes, it hooks to RedDeer watch dog and test exeuction is paused until resumed by pressing ```[Enter]``` key.
 
 
 ## Eclipse debugging
