@@ -3,8 +3,8 @@ From time to time you can observed unexpected behavior that is not caused by you
 You have several ways that could help you to diagnose the issue: 
 * examining log debug and error messages
 * debugging code with Eclipse (with or without maven)
-* enable pausing of failed tests and examine running test
-* check screenshot or screencast (since version 0.5)
+* enable pausing of failed tests and examine running test @since 0.4
+* check screenshot or screencast @since 0.5
 
 ## Find error in common log
 There is a standard RedDeer log produced on in your primary output (either terminal or Eclipse console view).
