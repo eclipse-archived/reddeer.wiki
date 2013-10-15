@@ -75,13 +75,7 @@ RedDeer provides UI tooling for more comfortable running and generating RedDeer 
 * RedDeer Runner
 * RedDeer Recorder - not yet included
 
-### Other framework support
-* Selenium - not yet included
-* GEF - not yet included
-* Zest - not yet included
-
 ### Other topics
-* Maven execution - not yet included
 * [[Howto build RedDeer  | Building]]
 * [[Debugging RedDeer | Debugging-RedDeer ]]
 
