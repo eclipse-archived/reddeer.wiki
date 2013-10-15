@@ -17,10 +17,10 @@ DEBUG [thread][class] Some additional debug information
 
 INFO [thread][class] Log message-n+1
 ```
-## Enable and see debug log
-When you want more detail information about what is happening you should enable DEBUG messages. You can do it by setting appropriate vm variable ```logDebug``` to true either in eclipse
+## Disable debug log 
+Debug log is enabled by default. When you don't want to see debug and trace messages in your log you can disable it by setting vm variable ```logDebug``` to false either in eclipse or as a part of your mvn command.
 ```
--DlogDebug=true
+mvn clean verify -DlogDebug=true
 ```
 Then after test restart you'll also see messages marked by DEBUG
 ```
