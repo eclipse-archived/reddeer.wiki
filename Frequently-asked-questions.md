@@ -55,3 +55,12 @@ Red Deer does not provide any special support except for what already provides J
 ### What Eclipse version is currently supported?
 * Juno - up-to version 0.1 included
 * Kepler - master branch
+
+### SWT Browser is not working on Linux
+* check [Eclipse SWT FAQ (http://www.eclipse.org/swt/faq.php#browserlinuxrcp)]
+* on Ubuntu install these components
+`
+sudo apt-get install libicu48
+sudo apt-get install libwebkitgtk-1.0-common
+sudo apt-get install libwebkitgtk-1.0-0
+`
