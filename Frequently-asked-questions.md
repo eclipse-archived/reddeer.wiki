@@ -61,5 +61,7 @@ Red Deer does not provide any special support except for what already provides J
 * on Ubuntu install these components
 
 `sudo apt-get install libicu48`
+
 `sudo apt-get install libwebkitgtk-1.0-common`
+
 `sudo apt-get install libwebkitgtk-1.0-0`
