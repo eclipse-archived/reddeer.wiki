@@ -59,8 +59,7 @@ Red Deer does not provide any special support except for what already provides J
 ### SWT Browser is not working on Linux
 * check [Eclipse SWT FAQ (http://www.eclipse.org/swt/faq.php#browserlinuxrcp)]
 * on Ubuntu install these components
-`
-sudo apt-get install libicu48
-sudo apt-get install libwebkitgtk-1.0-common
-sudo apt-get install libwebkitgtk-1.0-0
-`
+
+`sudo apt-get install libicu48`
+`sudo apt-get install libwebkitgtk-1.0-common`
+`sudo apt-get install libwebkitgtk-1.0-0`
