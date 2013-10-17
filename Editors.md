@@ -21,3 +21,9 @@ The main interface to interact with editors in RedDeer is `Editor` from `org.jbo
 	
 	}
 This is the most basic test scenario. This test focuses currently active editor (editor which is currently visible), execute some desired actions and save&close the editor - `close(boolean save)`.
+
+## QuickFix
+Sorry. Editor capability for quickFix is not yet implemented. As a workaround you can invoke QuickFix shell from Problems View and then use `org.jboss.reddeer.eclipse.ui.ide.QuickFixDialog`.
+
+## CodeCompletion
+This feature will be introduced in RedDeer 0.5 
