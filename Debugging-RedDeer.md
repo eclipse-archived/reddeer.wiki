@@ -1,4 +1,4 @@
-From time to time you can observed unexpected behavior that is not caused by your code but by a bug in RedDeer itself. This chapter covers some basic approaches of howto find a problem and gather enough information for issue reporting or fixing a problem
+From time to time you can observe unexpected behavior that is not caused by your code but by a bug in RedDeer itself. This chapter covers some basic approaches of howto find a problem and gather enough information for issue reporting or fixing a problem
 
 You have several ways that could help you to diagnose the issue: 
 * examining log debug and error messages
