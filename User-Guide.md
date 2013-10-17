@@ -62,9 +62,7 @@ This is key API for building functional tests by using RedDeer
   * [Runtime Preferences](Runtime-Preferences)
 * Database Connection Profiles
 
-* Editors
-  * Code completion
-  * Quick fix
+* [[Editors]]
 
 ### Test Requirement extensions
 * Clean Workspace
