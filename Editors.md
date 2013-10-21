@@ -6,6 +6,7 @@ The main interface to interact with editors in RedDeer is `Editor` from `org.jbo
 * `TextEditor` is extension of `DefaultEditor` and on top of it provides basic text operations (for version 0.4 there are just few methods to operate with text, but this will improve with RedDeer 0.5). This class should in general be used with eclipse editors implementing `ITextEditor`.
 
 ## Usage
+```java
 	package test;
 	//skipped imports
 	@RunWith(RedDeerSuite.class)
@@ -20,6 +21,7 @@ The main interface to interact with editors in RedDeer is `Editor` from `org.jbo
 		}
 	
 	}
+```
 This is the most basic test scenario. This test focuses currently active editor (editor which is currently visible), execute some desired actions and save&close the editor - `close(boolean save)`.
 
 ## QuickFix
