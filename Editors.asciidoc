@@ -7,20 +7,20 @@ The main interface to interact with editors in RedDeer is `Editor` from `org.jbo
 
 ## Usage
 ```java
-	package test;
-	//skipped imports
-	@RunWith(RedDeerSuite.class)
-	@SuiteClasses(TestClass.class)
-	public class TestClass {
-	
-		@Test
-		public void test(){
-			new DefaultEditor(); //Currently active editor will gain focus
-			//some logic here
-			new DefaultEditor().close(true); //This will save&close currently active editor
-		}
-	
+package test;
+//skipped imports
+@RunWith(RedDeerSuite.class)
+@SuiteClasses(TestClass.class)
+public class TestClass {
+
+	@Test
+	public void test(){
+		new DefaultEditor(); //Currently active editor will gain focus
+		//some logic here
+		new DefaultEditor().close(true); //This will save&close currently active editor
 	}
+
+}
 ```
 This is the most basic test scenario. This test focuses currently active editor (editor which is currently visible), execute some desired actions and save&close the editor - `close(boolean save)`.
 
