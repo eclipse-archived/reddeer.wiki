@@ -1,6 +1,4 @@
-## Obsolete page !!!
-
-All wizard dialogs in RedDeer extend *org.jboss.reddeer.eclipse.jface.wizard.WizardDialog* class. It represents the dialog itself, not a concrete wizard page and offers methods like next, finish etc. It does not specify how the dialog is open (you instantiate the dialog once it is open in Eclipse). 
+All wizard dialogs in RedDeer extend _org.jboss.reddeer.eclipse.jface.wizard.WizardDialog_ class. It represents the dialog itself, not a concrete wizard page and offers methods like next, finish etc. It does not specify how the dialog is open (you instantiate the dialog once it is open in Eclipse). 
 
 ### New Wizard Dialog
 Mostly you will extend _org.jboss.reddeer.eclipse.jface.wizard.NewWizardDialog_ which is a special abstract subclass of wizard dialog. It represents wizards accessible by top menu (File -> New -> Other...). It contain logic for opening the wizard. Other examples of such a wizard are
