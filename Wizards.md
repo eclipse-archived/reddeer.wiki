@@ -49,12 +49,12 @@ public class NewJavaClassWizardDialog extends NewWizardDialog {
 Example of using wizards in Red Deer framework
 
 ```java
-NewJavaClassWizardDialog javaClassWizardDialog = new NewJavaClassWizardDialog();
-javaClassWizardDialog.open();
+NewJavaClassWizardDialog wizard = new NewJavaClassWizardDialog();
+wizard.open();
 		
-NewJavaClassWizardPage wizardPage = javaClassWizardDialog.getFirstPage();
-wizardPage.setName("MyClass");
-wizardPage.setPackage("org.reddeer.example");
+NewJavaClassWizardPage page = javaClassWizardDialog.getFirstPage();
+page.setName("MyClass");
+page.setPackage("org.reddeer.example");
 		
-javaClassWizardDialog.finish();
+wizard.finish();
 ```
