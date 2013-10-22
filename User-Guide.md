@@ -60,7 +60,7 @@ This is key API for building functional tests by using RedDeer
   * [Servers View](Servers-View)
 * [[Preferences]] 
   * [Runtime Preferences](Runtime-Preferences)
-* Database Connection Profiles
+* [[Database Connection Profiles]]
 
 * [[Editors]]
 
