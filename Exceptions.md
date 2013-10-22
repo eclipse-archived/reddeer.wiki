@@ -16,4 +16,12 @@ try {
 } 
 ```
 
+If you re-throw an exception don't forget to pass the cause exception.
+```java
+catch (WaitTimeoutExpiredException cause) {
+   throw new SWTLayerException("Something bad happens",cause)
+}
+```
+ 
+
 For Eclipse layer call EclipseLayerException would be used.
