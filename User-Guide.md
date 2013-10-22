@@ -23,7 +23,7 @@ This section provides basic understanding of basic building stones of lo-level R
 * [Waits and timeouts](Waits-and-timeouts)
 * [Platform specifics](Platform-specifics)
 
-### Lo-Level API (SWT Layer)
+### Low-Level API (SWT Layer)
 This API is usable for building your own RedDeer API for 3rd party plugins or for unsupported Eclipse UI parts
 * [[Button]]
 * [[CLabel]]
