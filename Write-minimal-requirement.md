@@ -4,8 +4,11 @@ Using minimal requirement simplify tests writing. It ensures that some action is
 It's a powerful tool that provides cleaner code by using annotations.
 
 # API/Abstract
+* org.jboss.reddeer.junit.requirement.Requirement<T>
 
 # Implementation(s)
+* CleanWorkspaceRequirement
+* OpenPerspectiveRequirement
 
 # Usage
 - list of examples
