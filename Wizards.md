@@ -24,7 +24,7 @@ public class NewJavaClassWizardPage extends WizardPage {
 	}
 }
 ```
-As you can see the wizard page can exist as standalone unit. So, you can instantiate a wizard page by yourself but you can still use the dialog's methods next, cancel, finish etc. 
+As you can see the wizard page can exist as a standalone unit. So, you can instantiate a wizard page by yourself but you can still use the dialog's methods next, cancel, finish etc. 
 
 For accessing pages from wizard dialog you have to add these pages to the wizard by the method _addWizardPage(WizardPage page, int pageIndex)_. This approach allows you to add wizard pages at runtime. Then, you can get the page by calling _getWizardPage()_ (or by _getFirstPage()_ for the first page).
 
