@@ -52,7 +52,7 @@ Example of using wizards in Red Deer framework
 NewJavaClassWizardDialog wizard = new NewJavaClassWizardDialog();
 wizard.open();
 		
-NewJavaClassWizardPage page = javaClassWizardDialog.getFirstPage();
+NewJavaClassWizardPage page = wizard.getFirstPage();
 page.setName("MyClass");
 page.setPackage("org.reddeer.example");
 		
