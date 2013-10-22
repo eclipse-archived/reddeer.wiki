@@ -37,5 +37,5 @@ AbstractWait.sleep(5000);
 ### Usage
 Creates custom TimePeriod for 10 seconds long time period
 ```java
-TimePeriod.getCustom(10)
+TimePeriod.getCustom(10);
 ```
