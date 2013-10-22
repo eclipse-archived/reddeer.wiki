@@ -10,6 +10,7 @@ It's a powerful tool that provides cleaner code by using annotations.
 * CleanWorkspaceRequirement
 * OpenPerspectiveRequirement
 (list of annotations or class?)
+
 # Usage
 - list of examples
 - simple examples with screenshots
