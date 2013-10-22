@@ -9,10 +9,11 @@ Once you start using RedDeer in your tests you find out that would be good to cr
 Here I show you hypothetical example for your API that consists of Login Shell of your product
 ```java
 package com.myeclipseproduct.reddeer.usermodule;
+import ...
 
 // Your own RedDeer API implementation
 public class LoginShell extends AbstractShell
-import ...
+
 
 String username;
 String password;
