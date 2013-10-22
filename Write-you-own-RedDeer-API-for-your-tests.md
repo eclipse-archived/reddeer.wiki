@@ -31,8 +31,10 @@ public setPassword(String password) {
   u.setText(username);
 }
 
-public user void login() {
+public void login() {
   Button b = new PushButton("Login");
+  b.click();
+  waitWhile(ShellIsActive(getText());
 }
 ```
 
@@ -49,8 +51,6 @@ public testMyLoginShell();
   s.setUsername("tester");
   s.setPassword("secret");
   s.login();
-
-  waitWhile(ShellIsActive(s.getText());
 }
 ```
 You can add some assertion and other code that check the condition but essentially this would test your code and provide re-usability for you test and also for other test components that would need to work with this Login Shell. 
