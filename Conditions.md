@@ -22,5 +22,4 @@ You can use several predefined condition like:
 
 or you can create your own implementation 
 
-
-
+See also [[ Wait and timeouts chapter | https://github.com/jboss-reddeer/reddeer/wiki/Waits-and-timeouts ]]
