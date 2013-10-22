@@ -45,7 +45,7 @@ This provides basic abstract for writing specific implementations of:
 This is key API for building functional tests by using RedDeer 
 * [[Wizards]]
   * New Project
-  * New File
+  * [[New File]]
   * New Java Class Wizard
   * New Java Project Wizard
   * Project Import
