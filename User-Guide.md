@@ -44,11 +44,11 @@ This provides basic abstract for writing specific implementations of:
 ### Hi-Level API (Eclipse Layer)
 This is key API for building functional tests by using RedDeer 
 * [[Wizards]]
-  * New Project
+  * [[New Project]]
   * [[New File]]
-  * New Java Class Wizard
-  * New Java Project Wizard
-  * Project Import
+  * [[New Java Class Wizard]]
+  * [[New Java Project Wizard]]
+  * [[Project Import]]
 * [[Views]]
   * [Package Eplorer](Package-Explorer)
   * [Project Explorer](Project-Explorer)
