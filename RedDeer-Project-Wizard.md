@@ -4,4 +4,4 @@ New RedDeer project can be created through wizard (_File -> New -> Project -> Ot
 
 [[img/RedDeer_Wizard.png]]
 
-// TODO
+After filling in required fields in form press Finish button to create RedDeer project.
