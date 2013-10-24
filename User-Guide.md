@@ -70,10 +70,7 @@ This is key API for building functional tests by using RedDeer
 RedDeer provides UI tooling for more comfortable running and generating RedDeer tests and projects
 * [[RedDeer Project Wizard | RedDeer-Project-Wizard]]
 * [[RedDeer Runner | RedDeer-Runner]]
-* RedDeer Recorder - not yet included
 
 ### Other topics
 * [[Howto build RedDeer  | Building]]
 * [[Debugging RedDeer | Debugging-RedDeer ]]
-
-*) needs to be reviewd 
