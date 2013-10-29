@@ -11,8 +11,6 @@ It's a powerful tool that provides cleaner code by using annotations.
 * [OpenPerspectiveRequirement](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.requirements/src/org/jboss/reddeer/requirements/openperspective/OpenPerspectiveRequirement.java)
 
 # Usage
-- list of examples
-- simple examples with screenshots
+- examples
 
-
-
+See also [Requirements page](https://github.com/jboss-reddeer/reddeer/wiki/Requirements) and [Test configuration page](https://github.com/jboss-reddeer/reddeer/wiki/Tests-configuration)
