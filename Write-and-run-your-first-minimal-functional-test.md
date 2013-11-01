@@ -3,14 +3,20 @@ This section describes how to create and run your first Red Deer test.
 ### Step 1 - Install Eclipse
 For this illustration, we'll use Kepler
 
-Step 2 - Install Red Deer into Eclipse
+###Step 2 - Install Red Deer into Eclipse
 In Eclipse, navigate to: Help->Install New Software:
 
 Then, enter the Red Deer update site URL. For this illustration, we'll use the latest stable version (0.4.0):
 ```
 http://download.jboss.org/jbosstools/updates/stable/kepler/core/reddeer/0.4.0/
 ```
-Step 3 - Create a new Project of Type "Red Deer Test"
+[[img/install_reddeer.png]]
+
+See also [Installation page](https://github.com/jboss-reddeer/reddeer/wiki/Installation) for more details on installing Red Deer
+
+###Step 3 - Create a new Project of Type "Red Deer Test"
+
+[[img/new_reddeer_project.png]]
 
 Step 4 - Add the Test Source Code
 
@@ -45,6 +51,13 @@ public class SimpleTest {
 ```
 
 Step 5 - Run the Test
+
+[[img/run_reddeer_test.png]]
+
+And - there's the green bar!
+
+[[img/reddeer_test_output.png]]
+
 
 
 
