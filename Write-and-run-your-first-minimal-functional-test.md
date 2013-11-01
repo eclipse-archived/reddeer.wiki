@@ -1,7 +1,7 @@
-This section describes how to create and run your first Red Deer test.
+This section describes how to create and run your first Red Deer test from scratch. 
 
 ### Step 1 - Install Eclipse
-For this illustration, we'll use Kepler
+For this illustration, we'll use Kepler and assume that you already have it installed.
 
 ###Step 2 - Install Red Deer into Eclipse
 In Eclipse, navigate to: Help->Install New Software:
@@ -14,11 +14,16 @@ http://download.jboss.org/jbosstools/updates/stable/kepler/core/reddeer/0.4.0/
 
 See also [Installation page](https://github.com/jboss-reddeer/reddeer/wiki/Installation) for more details on installing Red Deer
 
+After Red Deer is installed, you can create your first Red Deer project.
+
 ###Step 3 - Create a new Project of Type "Red Deer Test"
 
 [[img/new_reddeer_project.png]]
 
-Step 4 - Add the Test Source Code
+After the empty project is created by the wizard, you can define a package and create a test class. 
+
+Step 4 - Add the Test Class Source Code
+Here's the code for a minimal functional test. The test will verify that the eclipse configuration is not empty. 
 
 ```
 package com.example.redhat.qe;
@@ -38,17 +43,18 @@ public class SimpleTest {
 		
 		new ShellMenu("Help", "About Eclipse Platform").select();
 		new PushButton("Installation Details").click();
-
-		DefaultTree RepoTree = new DefaultTree();
-		List<TreeItem> repoItems = RepoTree.getAllItems();
 		
-		assertFalse ("The list is empty!", repoItems.isEmpty());
-		for (TreeItem item : repoItems) {
+		DefaultTree ConfigTree = new DefaultTree();
+		List<TreeItem> ConfigItems = ConfigTree.getAllItems();
+		
+		assertFalse ("The list is empty!", ConfigItems.isEmpty());
+		for (TreeItem item : ConfigItems) {
 			System.out.println ("Found: " + item.getText());
 		}
 	}
 }
 ```
+After you save the test's source file, you can run the test.
 
 Step 5 - Run the Test
 
@@ -58,6 +64,4 @@ And - there's the green bar!
 
 [[img/reddeer_test_output.png]]
 
-
-
-
+Congratulations! You've created and run your first test. 
