@@ -17,12 +17,13 @@ See also [Installation page](https://github.com/jboss-reddeer/reddeer/wiki/Insta
 After Red Deer is installed, you can create your first Red Deer project.
 
 ###Step 3 - Create a new Project of Type "Red Deer Test"
+To create the new Red Deer test project, select New->Project->Other->Red Deer Test:
 
 [[img/new_reddeer_project.png]]
 
 After the empty project is created by the wizard, you can define a package and create a test class. 
 
-Step 4 - Add the Test Class Source Code
+### Step 4 - Add the Test Class Source Code
 Here's the code for a minimal functional test. The test will verify that the eclipse configuration is not empty. 
 
 ```
@@ -56,7 +57,8 @@ public class SimpleTest {
 ```
 After you save the test's source file, you can run the test.
 
-Step 5 - Run the Test
+### Step 5 - Run the Test
+To run the test, select the Run As->Red Deer Test option:
 
 [[img/run_reddeer_test.png]]
 
@@ -64,4 +66,4 @@ And - there's the green bar!
 
 [[img/reddeer_test_output.png]]
 
-Congratulations! You've created and run your first test. 
+Congratulations! You've created and run your first Red Deer test!
