@@ -23,19 +23,15 @@ import org.jboss.reddeer.swt.api.TreeItem;
 import org.jboss.reddeer.swt.impl.button.PushButton;
 import org.jboss.reddeer.swt.impl.menu.ShellMenu;
 import org.jboss.reddeer.swt.impl.tree.DefaultTree;
-import org.jboss.reddeer.swt.wait.AbstractWait;
 import org.junit.Test;
 
 public class SimpleTest {
 
 	@Test
 	public void TestIt() {
-
-		AbstractWait.sleep(10000l);
+		
 		new ShellMenu("Help", "About Eclipse Platform").select();
-		AbstractWait.sleep(10000l);
 		new PushButton("Installation Details").click();
-		AbstractWait.sleep(10000l);
 
 		DefaultTree RepoTree = new DefaultTree();
 		List<TreeItem> repoItems = RepoTree.getAllItems();
