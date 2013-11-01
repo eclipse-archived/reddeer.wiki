@@ -1,4 +1,4 @@
-Using minimal requirement simplify tests writing. It ensures that some action is done before a test execution, e.g. clean workspace or open Java EE perspective. Thus, you can omit doing this actions from @Before methods.
+Using minimal requirement simplify tests writing. It ensures that some action is done before a tests execution, e.g. clean workspace or open Java EE perspective. Thus, you can omit doing this actions from @BeforeClass methods.
 It's a powerful tool that provides cleaner code by using annotations.
 
 # API/Abstract
