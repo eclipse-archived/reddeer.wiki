@@ -34,7 +34,7 @@ import java.lang.annotation.Target;
 public class OpenConsoleViewRequirement {
 	
 	@Retention(RetentionPolicy.RUNTIME)
-    @Target(ElementType.TYPE)
+	@Target(ElementType.TYPE)
 	public @interface OpenConsoleView{
 		
 	}
@@ -59,7 +59,7 @@ import requirements.OpenConsoleViewRequirement.OpenConsoleView;
 public class OpenConsoleViewRequirement implements Requirement<OpenConsoleView>{
 	
 	@Retention(RetentionPolicy.RUNTIME)
-    @Target(ElementType.TYPE)
+	@Target(ElementType.TYPE)
 	public @interface OpenConsoleView{
 		
 	}
