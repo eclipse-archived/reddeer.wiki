@@ -83,7 +83,7 @@ public class OpenConsoleViewRequirement implements Requirement<OpenConsoleView>{
 	}
 }
 ```
-4. Now we finally implement desired action and remaining methods.
+4. Finally, we implement desired action and remaining methods.
 ```java
 package requirements;
 
