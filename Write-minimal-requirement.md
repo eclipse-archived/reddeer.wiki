@@ -34,7 +34,7 @@ This simple example demonstrates cleaning workspace before test cases are execut
 
 # Writing requirement
 
-To define your own requirement, you have to define class, which will fulfil requirement, and annotation, which will represent our action. Creating requirement is described on simple example of creating requirement that will ensure that Console View is opened.
+To define your own requirement, you have to define class and annotation. Class is fulfilling requirement and annotation is representing our action. Creating requirement is described on simple example of creating requirement that will ensure that Console View is opened.
 
 1. The first step is creating fulfilling java class.
 ```java
