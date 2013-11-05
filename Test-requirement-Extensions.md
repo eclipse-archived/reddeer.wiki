@@ -101,7 +101,8 @@ import requirements.OpenConsoleViewRequirement.OpenConsoleView;
  * This requirement ensures, that Console view is opened.
  */
 public class OpenConsoleViewRequirement implements Requirement<OpenConsoleView>{
-	private ConsoleView consoleView;
+
+	private ConsoleView consoleView = new ConsoleView();
 	
 	@Retention(RetentionPolicy.RUNTIME)
 	@Target(ElementType.TYPE)
