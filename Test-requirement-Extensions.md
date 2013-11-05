@@ -83,13 +83,49 @@ public class OpenConsoleViewRequirement implements Requirement<OpenConsoleView>{
 	}
 }
 ```
-4. Now we finally implement desired action.
+4. Now we finally implement desired action and remaining methods.
 ```java
-test
-```
-5. The last step is to implement remaining methods.
-```java
-test
+package requirements;
+
+import java.lang.annotation.ElementType;
+import java.lang.annotation.Retention;
+import java.lang.annotation.RetentionPolicy;
+import java.lang.annotation.Target;
+
+import org.jboss.reddeer.eclipse.ui.console.ConsoleView;
+import org.jboss.reddeer.junit.requirement.Requirement;
+
+import requirements.OpenConsoleViewRequirement.OpenConsoleView;
+
+/**
+ * This requirement ensures, that Console view is opened.
+ */
+public class OpenConsoleViewRequirement implements Requirement<OpenConsoleView>{
+	private ConsoleView consoleView;
+	
+	@Retention(RetentionPolicy.RUNTIME)
+	@Target(ElementType.TYPE)
+	public @interface OpenConsoleView{
+		
+	}
+
+	@Override
+	public boolean canFulfill() {
+		//console view can be always open
+		return true;
+	}
+
+	@Override
+	public void fulfill() {
+		//do the action
+		consoleView.open();
+	}
+
+	@Override
+	public void setDeclaration(OpenConsoleView declaration) {
+		//this annotation has no elements so we leave this method empty 
+	}
+}
 ```
 
 
