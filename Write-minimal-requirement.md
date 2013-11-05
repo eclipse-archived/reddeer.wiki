@@ -32,31 +32,92 @@ public class Tests {
 ```
 This simple example demonstrates cleaning workspace before test cases are executed.
 
+# Writing requirement
 
-- OpenPerspectiveRequirement
+To define your own requirement, you have to define class, which will fulfil requirement, and annotation, which will represent our action. Creating requirement is described on simple example of creating requirement that will ensure that Console View is opened.
 
-Usage is simple. Annotate test class with OpenPerspective annotation and define which perspective will be opened.
-You can use one of the perspectives definitions from org.jboss.reddeer.eclipse plugin (package
-[org.jboss.reddeer.eclipse.ui.perspectives](https://github.com/jboss-reddeer/reddeer/tree/master/plugins/org.jboss.reddeer.eclipse/src/org/jboss/reddeer/eclipse/ui/perspectives)).
+1. The first step is creating fulfilling java class.
 ```java
-package tests;
-		
-import org.jboss.reddeer.eclipse.ui.perspectives.JavaPerspective;
-import org.jboss.reddeer.junit.runner.RedDeerSuite;
-import org.jboss.reddeer.requirements.openperspective.OpenPerspectiveRequirement.OpenPerspective;
-import org.junit.Test;
-import org.junit.runner.RunWith;
-	
-@RunWith(RedDeerSuite.class)
-@OpenPerspective(JavaPerspective.class)
-public class Tests {
+package requirements;
 
-	@Test
-	public void testCase() {
-		//testCase logic
+/**
+ * This requirement ensures, that Console view is opened.
+ */
+public class OpenConsoleViewRequirement {
+
+}
+```
+2. The second step is to create annotation that will represent our action.
+```java
+package requirements;
+
+import java.lang.annotation.ElementType;
+import java.lang.annotation.Retention;
+import java.lang.annotation.RetentionPolicy;
+import java.lang.annotation.Target;
+
+/**
+ * This requirement ensures, that Console view is opened.
+ */
+public class OpenConsoleViewRequirement {
+	
+	@Retention(RetentionPolicy.RUNTIME)
+    @Target(ElementType.TYPE)
+	public @interface OpenConsoleView{
+		
 	}
 }
 ```
-In this example, we used JavaPerspective as value of OpenPerspective annotation, so JavaPerspective will be opened.
+3. Each annotation requirement class must implement [Requirement<Annotation> interface](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.junit/src/org/jboss/reddeer/junit/requirement/Requirement.java). So the next step is to implement this interface. It consists of 3 methods. The generic parameter T will be our annotation created in previous step.
+```java
+package requirements;
+
+import java.lang.annotation.ElementType;
+import java.lang.annotation.Retention;
+import java.lang.annotation.RetentionPolicy;
+import java.lang.annotation.Target;
+
+import org.jboss.reddeer.junit.requirement.Requirement;
+
+import requirements.OpenConsoleViewRequirement.OpenConsoleView;
+
+/**
+ * This requirement ensures, that Console view is opened.
+ */
+public class OpenConsoleViewRequirement implements Requirement<OpenConsoleView>{
+	
+	@Retention(RetentionPolicy.RUNTIME)
+    @Target(ElementType.TYPE)
+	public @interface OpenConsoleView{
+		
+	}
+
+	@Override
+	public boolean canFulfill() {
+		// TODO Auto-generated method stub
+		return false;
+	}
+
+	@Override
+	public void fulfill() {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public void setDeclaration(OpenConsoleView declaration) {
+		// TODO Auto-generated method stub
+		
+	}
+}
+```
+4. Now we finally implement desired action.
+```java
+test
+```
+5. The last step is to implement remaining methods.
+```java
+test
+```
 
 See also [Requirements page](https://github.com/jboss-reddeer/reddeer/wiki/Requirements) and [Test configuration page](https://github.com/jboss-reddeer/reddeer/wiki/Tests-configuration)
