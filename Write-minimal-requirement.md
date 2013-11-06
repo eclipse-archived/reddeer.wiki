@@ -115,7 +115,6 @@ public class OpenConsoleViewRequirement implements Requirement<OpenConsoleView>{
 }
 ```
 4. Now we finally implement desired action and the rest of required methods.
-
 The method setDeclaration(T declaration) is used to set attributes in fulfilling class by values of elements specified in annotation when it is annotating class. In this requirement we don't have any elements in our annotation so we leave this method empty.
 ```java
 package requirements;
