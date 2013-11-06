@@ -62,7 +62,7 @@ import java.lang.annotation.Target;
 public class OpenConsoleViewRequirement {
 	
 	@Retention(RetentionPolicy.RUNTIME)
-    @Target(ElementType.TYPE)
+	@Target(ElementType.TYPE)
 	public @interface OpenConsoleView{
 		
 	}
@@ -77,6 +77,9 @@ import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolicy;
 import java.lang.annotation.Target;
 
+/*
+ * Import out annotation in order to use it as generic argument of implemented interface Requirement<T>
+ */
 import org.jboss.reddeer.junit.requirement.Requirement;
 
 import requirements.OpenConsoleViewRequirement.OpenConsoleView;
@@ -87,7 +90,7 @@ import requirements.OpenConsoleViewRequirement.OpenConsoleView;
 public class OpenConsoleViewRequirement implements Requirement<OpenConsoleView>{
 	
 	@Retention(RetentionPolicy.RUNTIME)
-    @Target(ElementType.TYPE)
+	@Target(ElementType.TYPE)
 	public @interface OpenConsoleView{
 		
 	}
@@ -111,11 +114,7 @@ public class OpenConsoleViewRequirement implements Requirement<OpenConsoleView>{
 	}
 }
 ```
-4. Now we finally implement desired action.
-```java
-test
-```
-5. The last step is to implement remaining methods.
+4. Now we finally implement desired action and the rest of required methods.
 ```java
 test
 ```
