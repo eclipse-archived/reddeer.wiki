@@ -114,9 +114,50 @@ public class OpenConsoleViewRequirement implements Requirement<OpenConsoleView>{
 	}
 }
 ```
-4. Now we finally implement desired action and the rest of required methods.
+4. Now we finally implement desired action and the rest of required methods. The method setDeclaration(T declaration) is used to set attributes in fulfilling class by values of elements specified in annotation when it is annotating class. In this requirement we don't have any elements in our annotation so we leave this method empty.
 ```java
-test
+package requirements;
+
+import java.lang.annotation.ElementType;
+import java.lang.annotation.Retention;
+import java.lang.annotation.RetentionPolicy;
+import java.lang.annotation.Target;
+
+import org.jboss.reddeer.eclipse.ui.console.ConsoleView;
+import org.jboss.reddeer.junit.requirement.Requirement;
+
+import requirements.OpenConsoleViewRequirement.OpenConsoleView;
+
+/**
+ * This requirement ensures, that Console view is opened.
+ */
+public class OpenConsoleViewRequirement implements Requirement<OpenConsoleView>{
+	
+	private ConsoleView consoleView = new ConsoleView();
+	
+	@Retention(RetentionPolicy.RUNTIME)
+	@Target(ElementType.TYPE)
+	public @interface OpenConsoleView{
+		
+	}
+
+	@Override
+	public boolean canFulfill() {
+		//console view can be always open
+		return true;
+	}
+
+	@Override
+	public void fulfill() {
+		//do the action
+		consoleView.open();
+	}
+
+	@Override
+	public void setDeclaration(OpenConsoleView declaration) {
+		//this annotation has no elements so we leave this method empty 
+	}
+}
 ```
 
 Purpose of this example is just show how to create your own requirement. Requirements are useful when you are dealing with more complex actions like preparing database (e.g. creating tables and adding required records) or preparing server (e.g. adding and running server specified in user xml).
