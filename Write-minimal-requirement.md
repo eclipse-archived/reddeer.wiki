@@ -1,37 +1,6 @@
 Using minimal requirement simplify tests writing. It ensures that some action is done before a tests execution, e.g. clean workspace or open Java EE perspective. Thus, you can omit doing this actions from @BeforeClass methods.
 It's a powerful tool that provides cleaner code by using annotations.
 
-# API/Abstract
-* [Requirement](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.junit/src/org/jboss/reddeer/junit/requirement/Requirement.java)
-
-# Implementation(s)
-* [CleanWorkspaceRequirement](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.requirements/src/org/jboss/reddeer/requirements/cleanworkspace/CleanWorkspaceRequirement.java)
-* [OpenPerspectiveRequirement](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.requirements/src/org/jboss/reddeer/requirements/openperspective/OpenPerspectiveRequirement.java)
-
-# Usage
-- CleanWorkspaceRequirement
-
-It has very simple usage - just annotate test class with @CleanWorkspace annotation.
-```java
-package reddeertest;
-		
-import org.jboss.reddeer.junit.runner.RedDeerSuite;
-import org.jboss.reddeer.requirements.cleanworkspace.CleanWorkspaceRequirement.CleanWorkspace;
-import org.junit.Test;
-import org.junit.runner.RunWith;
-		
-@RunWith(RedDeerSuite.class)
-@CleanWorkspace
-public class Tests {
-			
-	@Test
-	public void testCase() {
-		//testCase logic
-	}
-}
-```
-This simple example demonstrates cleaning workspace before test cases are executed.
-
 # Writing requirement
 
 To define your own requirement, you have to define class and annotation. Class is fulfilling requirement and annotation is representing our action. Creating requirement is described on simple example of creating requirement that will ensure that Console View is opened.
