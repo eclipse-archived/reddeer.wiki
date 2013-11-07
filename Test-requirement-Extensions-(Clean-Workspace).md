@@ -1,4 +1,3 @@
-
 # API/Abstract
 * [Requirement](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.junit/src/org/jboss/reddeer/junit/requirement/Requirement.java)
 
