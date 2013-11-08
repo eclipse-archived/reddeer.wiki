@@ -12,7 +12,17 @@ The examples are located in this directory in the Red Deer download:
 reddeer/plugins/org.jboss.reddeer.examples
 ```
 ### Import the Examples
-The Red Deer examples 
+The Red Deer examples are packaged as a Maven project. To import the examples:
+
+Navigate to: File->Import->Maven->Existing Mavin Projects:
+
+And select the directory in which the examples project exists:
+
+
+
+
+
+
 
 ### Execute the Examples
 
