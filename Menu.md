@@ -14,7 +14,7 @@ Menu cm = new ContextMenu("New","File");
 cm.select();
 ```
 ### ShellMenu
-**Trigger shell (or workbench) menu New -> File**
+**Trigger shell (or workbench) menu Project -> Properties**
 ```java
 Menu cm = new ShellMenu("Project","Properties");
 cm.select();
