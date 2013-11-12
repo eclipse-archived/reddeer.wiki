@@ -1,79 +1,77 @@
-Work in progress...
-
-
-## Requirements with a Custom Schema<a name="custom">&nbsp;</a>
-### Approach 2 - Requirements with a Custom Schema
-This approach makes use of a Red Deer configuration file but also provides its own XML schema. This is more complex than a property based configuration but has the advantages of:
+Using your own XML schema is more complex than [a property based configuration](/jboss-reddeer/reddeer/wiki/Requirements#wiki-property) but has the advantage of:
 
 * Protects you from making typo errors
 * Allows you to refactor your code without a need for changes in configuration files, and 
 * Enables you to mark some properties as required so that XML schema validation will prevent you from forgetting some parameters
 
-This approach is intended to be used mainly if you provide your requirements for other teams or components.
+It is intended to use this approach mainly if you provide your requirements for other teams or components.
+
+In this page we will describe each step of creating and using your XML schema.
+
+You will have to create XML schema, XML configuration and a special configuration object that will be injected into your requirement.
+
 
 #### Example
-Let's say you have many configuration options or you want to use the same user requirements in several configuration files. You can create a simple XSD schema and read it using JAXB annotations all within a Red Deer configuration file:
+Let's say you have many configuration options or you want to use the same user requirements in several configuration files. You can create a simple XSD schema and read it using [JAXB](http://www.oracle.com/technetwork/articles/javase/index-140168.html) annotations all within a Red Deer configuration file:
 
 #### Configuration File
-<pre>
-<code>&lt;?xml version="1.0" encoding="UTF-8"?>
-&lt;testrun 
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<testrun 
 	xmlns="http://www.jboss.org/NS/Req" 
 	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
 	xmlns:user="http://www.jboss.org/NS/user-schema"
 	xsi:schemaLocation="http://www.jboss.org/NS/Req RedDeerRequirements.xsd http://www.jboss.org/NS/user-schema user-schema.xsd">
 
-	&lt;requirements>
-		&lt;user:user-requirement name="user-requirement">
+	<requirements>
+		<user:user-requirement name="user-requirement">
 			&lt;user:db-name>USERS_ADMINISTRATION</user:db-name>
 			&lt;user:ip>127.0.0.1</user:ip>
 			&lt;user:port>1111</user:port>
-		&lt;/user:user-requirement>
-	&lt;/requirements>
-&lt;/testrun>
-</code>
-</pre>
+		</user:user-requirement>
+	</requirements>
+</testrun>
+```
 
 #### XSD schema (user-schema.xsd)
-<pre>
-<code>&lt;?xml version="1.0" encoding="UTF-8"?>
-&lt;xs:schema
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema
         xmlns:xs="http://www.w3.org/2001/XMLSchema"
         elementFormDefault="qualified"
         targetNamespace="http://www.jboss.org/NS/user-schema"
         xmlns:user="http://www.jboss.org/NS/user-schema"
         xmlns:rd="http://www.jboss.org/NS/Req">
 
-        &lt;!-- Import basic RedDeer requirements -->
-        &lt;xs:import namespace="http://www.jboss.org/NS/Req" schemaLocation="RedDeerSchema.xsd" />
+        <!-- Import basic RedDeer requirements -->
+        <xs:import namespace="http://www.jboss.org/NS/Req" schemaLocation="RedDeerSchema.xsd" />
 
-        &lt;!-- Specify user-requirement -->
-        &lt;xs:element name="user-requirement" type="user:userRequirementType" substitutionGroup="rd:abstractRequirement">
-                &lt;xs:annotation>
-                        &lt;xs:documentation>Specifies all data needed to create a user in the database</xs:documentation>
+        <!-- Specify user-requirement -->
+        <xs:element name="user-requirement" type="user:userRequirementType" substitutionGroup="rd:abstractRequirement">
+                <xs:annotation>
+                        <xs:documentation>Specifies all data needed to create a user in the database</xs:documentation>
                 </xs:annotation>
         </xs:element>
 
-        &lt;!-- type for user-requirement -->
-        &lt;xs:complexType name="userRequirementType">
-                &lt;xs:complexContent>
-                        &lt;xs:extension base="rd:abstractRequirementType">
-                                &lt;xs:sequence>
-                                        &lt;xs:element name="db-name" type="xs:string" minOccurs="1" maxOccurs="1"/>
-                                        &lt;xs:element name="ip" type="xs:string" minOccurs="1" maxOccurs="1"/>
-                                        &lt;xs:element name="port" type="xs:string" minOccurs="1" maxOccurs="1"/>
-                                &lt;/xs:sequence>
-                        &lt;/xs:extension>
-                &lt;/xs:complexContent>
-        &lt;/xs:complexType>
-&lt;/xs:schema>
-</code>
-</pre>
+        <!-- type for user-requirement -->
+        <xs:complexType name="userRequirementType">
+                <xs:complexContent>
+                        <xs:extension base="rd:abstractRequirementType">
+                                <xs:sequence>
+                                        <xs:element name="db-name" type="xs:string" minOccurs="1" maxOccurs="1"/>
+                                        <xs:element name="ip" type="xs:string" minOccurs="1" maxOccurs="1"/>
+                                        <xs:element name="port" type="xs:string" minOccurs="1" maxOccurs="1"/>
+                                </xs:sequence>
+                        </xs:extension>
+                </xs:complexContent>
+        </xs:complexType>
+</xs:schema>
+```
 
 #### Requirement Usage
 This is how you declare the requirement that user with name ''admin'' has to be present in the database:
-<pre>
-<code>@RunWith(RedDeerSuite.class)
+```Java
+@RunWith(RedDeerSuite.class)
 @User(name="admin")
 public class UserTest {
         @Test
@@ -81,13 +79,12 @@ public class UserTest {
 
         }
 }
-</code>
-</pre>
+```
 
 #### Requirement Configuration
 To read the configuration from the Red Deer configuration file using your own schema you need to create a configuration object with JAXB annotations:
-<pre>
-<code>@XmlRootElement(name="user-requirement", namespace="http://www.jboss.org/NS/user-schema")
+```Java
+@XmlRootElement(name="user-requirement", namespace="http://www.jboss.org/NS/user-schema")
 public class UserConfiguration {
 
 	private String dbName;
@@ -123,13 +120,12 @@ public class UserConfiguration {
 		this.dbName = dbName;
 	}
 }
-</code>
-</pre>
+```
 
 #### Requirement
 Since it is possible to use requirements without any configuration or with a property based configuration, you need to let Red Deer know that you'd like to use a custom configuration by implementing CustomConfiguration. You'll also need to indicate the class of JAXB annotated object (called Userconfiguration):
-<pre>
-<code>public class UserRequirement implements Requirement<User>, CustomConfiguration<UserConfiguration> {
+```Java
+public class UserRequirement implements Requirement<User>, CustomConfiguration<UserConfiguration> {
 
 	@Retention(RetentionPolicy.RUNTIME)
 	@Target(ElementType.TYPE)
@@ -162,8 +158,7 @@ Since it is possible to use requirements without any configuration or with a pro
 		this.userConfiguration = config;
 	}
 }
-</code>
-</pre>
+```
 
 [example source](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.examples/src/org/jboss/reddeer/junit/configuration/advanced)
 
@@ -174,27 +169,27 @@ It is also possible to inject the whole Requirement instance into the test class
 You need to access user's password (defined in the XML configuration file) in your test. You can inject the whole UserRequirement instance into the test's property and access all data that the requirement exposes.  
 
 #### Configuration file
-<pre>
-    &lt;?xml version="1.0" encoding="UTF-8"?>
-    &lt;testrun
+```xml
+    <?xml version="1.0" encoding="UTF-8"?>
+    <testrun
         xmlns="http://www.jboss.org/NS/Req"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xsi:schemaLocation="http://www.jboss.org/NS/Req RedDeerSchema.xsd">
 
-        &lt;requirements>
-                &lt;requirement class="org.jboss.reddeer.wiki.user.db.password.UserRequirement" name="userRequirement">
-			&lt;property key="name" value="USERS_ADMINISTRATION" />
-			&lt;property key="ip" value="127.0.0.1" />
-			&lt;property key="password" value="abc123" />
-		&lt;/requirement>
-        &lt;/requirements>
-    &lt;/testrun>
-</pre>
+        <requirements>
+                <requirement class="org.jboss.reddeer.wiki.user.db.password.UserRequirement" name="userRequirement">
+			<property key="name" value="USERS_ADMINISTRATION" />
+			<property key="ip" value="127.0.0.1" />
+			<property key="password" value="abc123" />
+		</requirement>
+        </requirements>
+    </testrun>
+```
 
 #### Requirement Usage
 This is how you inject the UserRequirement instance into the test and access the password:
-<pre>
-<code>@RunWith(RedDeerSuite.class)
+```Java
+@RunWith(RedDeerSuite.class)
 @User(name="admin")
 public class UserTest {
 	
@@ -206,13 +201,12 @@ public class UserTest {
 		System.out.println(userRequirement.getPassword());
 	}
 }
-</code>
-</pre>
+```
 
 #### Requirement
 The UserRequirement needs to provide methods for accessing data (in this case getPassword()):
-<pre>
-<code>public class UserRequirement implements Requirement<User>, PropertyConfiguration{
+```Java
+public class UserRequirement implements Requirement<User>, PropertyConfiguration{
 
 	@Retention(RetentionPolicy.RUNTIME)
 	@Target(ElementType.TYPE)
@@ -258,7 +252,6 @@ The UserRequirement needs to provide methods for accessing data (in this case ge
 	public String getPassword() {
 		return password;
 	}
-</code>
-</pre>
+```
 
 [example source](https://github.com/jboss-reddeer/reddeer/tree/master/plugins/org.jboss.reddeer.examples/src/org/jboss/reddeer/junit/injection)
