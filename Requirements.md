@@ -60,7 +60,7 @@ This is how you create a class for fulfilling the declared requirement (the anno
 }</code>
 </pre>
 
-[example source](https://github.com/jboss-reddeer/reddeer/tree/master/org.jboss.reddeer.examples/src/org/jboss/reddeer/junit/annotation/simple)
+[example source](https://github.com/jboss-reddeer/reddeer/tree/master/plugins/org.jboss.reddeer.examples/src/org/jboss/reddeer/junit/annotation/simple)
 
 ***
 
@@ -111,7 +111,7 @@ This is how you access the parameters of the declared annotation.
 }</code>
 </pre>
 
-[example source](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.examples/src/org/jboss/reddeer/junit/annotation/advanced)
+[example source](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.examples/src/org/jboss/reddeer/junit/annotation/advanced)
 
 ***
 
@@ -134,7 +134,7 @@ The following sections describe each of these two approaches.
 
 ## Requirements with Property Based Configuration<a name="property">&nbsp;</a>
 ### Approach 1 - Requirements with Property Based Configuration
-This approach makes use of a simple, property based, configuration in a Red Deer configuration file. This approach requires a mandatory XSD schema. In the future, this schema will be available on public site. Until then you need to have it locally available in the configuration validation phase (you can download it here: https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.junit/resources/RedDeerRequirements.xsd).
+This approach makes use of a simple, property based, configuration in a Red Deer configuration file. This approach requires a mandatory XSD schema. In the future, this schema will be available on public site. Until then you need to have it locally available in the configuration validation phase (you can download it here: https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.junit/resources/RedDeerRequirements.xsd).
 
 #### Example
 You probably do not want to hard-code some database information into your Java code. Instead, you can put that information into a Red Deer configuration file:
@@ -206,7 +206,7 @@ Since it is possible to use requirements without any configuration, you need to 
 </code>
 </pre>
 
-[example source](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.examples/src/org/jboss/reddeer/junit/configuration/simple/)
+[example source](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.examples/src/org/jboss/reddeer/junit/configuration/simple/)
 
 ***
 
@@ -374,7 +374,7 @@ Since it is possible to use requirements without any configuration or with a pro
 </code>
 </pre>
 
-[example source](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.examples/src/org/jboss/reddeer/junit/configuration/advanced)
+[example source](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.examples/src/org/jboss/reddeer/junit/configuration/advanced)
 
 ## Accessing XML configuration from within test class
 It is also possible to inject the whole Requirement instance into the test class so that you are able to access the configuration defined in the XML file. 
@@ -470,4 +470,4 @@ The UserRequirement needs to provide methods for accessing data (in this case ge
 </code>
 </pre>
 
-[example source](https://github.com/jboss-reddeer/reddeer/tree/master/org.jboss.reddeer.examples/src/org/jboss/reddeer/junit/injection)
+[example source](https://github.com/jboss-reddeer/reddeer/tree/master/plugins/org.jboss.reddeer.examples/src/org/jboss/reddeer/junit/injection)
