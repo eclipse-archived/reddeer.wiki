@@ -6,7 +6,7 @@ Using your own XML schema is more complex than [a property based configuration](
 
 It is intended to use this approach mainly if you provide your requirements for other teams or components.
 
-In this page we will describe each step of using XML schema ([creating XML schema](/jboss-reddeer/reddeer/wiki/Write-complex-requirement-with-own-schema#xsd-schema-user-schemaxsd), [XML configuration file](/jboss-reddeer/reddeer/wiki/Write-complex-requirement-with-own-schema#configuration-file)XML configuration and a [special configuration object that will be injected into requirement](/jboss-reddeer/reddeer/wiki/Write-complex-requirement-with-own-schema#requirement-configuration))
+In this page we will describe each step of using XML schema ([creating XML schema](/jboss-reddeer/reddeer/wiki/Write-complex-requirement-with-own-schema#xsd-schema-user-schemaxsd), [XML configuration file](/jboss-reddeer/reddeer/wiki/Write-complex-requirement-with-own-schema#configuration-file), XML configuration and a [special configuration object that will be injected into requirement](/jboss-reddeer/reddeer/wiki/Write-complex-requirement-with-own-schema#requirement-configuration))
 
 Don't forget to specify the following property on the command line, when you run the tests, in order to point to configuration file:
 ```
