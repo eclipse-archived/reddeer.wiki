@@ -32,7 +32,7 @@ public class OpenConsoleViewRequirement {
 	
 	@Retention(RetentionPolicy.RUNTIME)
 	@Target(ElementType.TYPE)
-	public @interface OpenConsoleView{
+	public @interface OpenConsoleView {
 		
 	}
 }
@@ -56,11 +56,11 @@ import requirements.OpenConsoleViewRequirement.OpenConsoleView;
 /**
  * This requirement ensures, that Console view is opened.
  */
-public class OpenConsoleViewRequirement implements Requirement<OpenConsoleView>{
+public class OpenConsoleViewRequirement implements Requirement<OpenConsoleView> {
 	
 	@Retention(RetentionPolicy.RUNTIME)
 	@Target(ElementType.TYPE)
-	public @interface OpenConsoleView{
+	public @interface OpenConsoleView {
 		
 	}
 
@@ -101,13 +101,13 @@ import requirements.OpenConsoleViewRequirement.OpenConsoleView;
 /**
  * This requirement ensures, that Console view is opened.
  */
-public class OpenConsoleViewRequirement implements Requirement<OpenConsoleView>{
+public class OpenConsoleViewRequirement implements Requirement<OpenConsoleView> {
 	
 	private ConsoleView consoleView = new ConsoleView();
 	
 	@Retention(RetentionPolicy.RUNTIME)
 	@Target(ElementType.TYPE)
-	public @interface OpenConsoleView{
+	public @interface OpenConsoleView {
 		
 	}
 
@@ -119,6 +119,7 @@ public class OpenConsoleViewRequirement implements Requirement<OpenConsoleView>{
 
 	@Override
 	public void fulfill() {
+		System.out.println("fulfiling requirement OpenConsoleView");
 		//do the action
 		consoleView.open();
 	}
