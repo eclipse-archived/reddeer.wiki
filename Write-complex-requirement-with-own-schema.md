@@ -6,8 +6,7 @@ Using your own XML schema is more complex than [a property based configuration](
 
 It is intended to use this approach mainly if you provide your requirements for other teams or components.
 
-In this page we will describe each step of creating and using your XML schema.
-You have to create XML schema, XML configuration and a special configuration object that will be injected into your requirement.
+In this page we will describe each step of using XML schema (creating XML schema, XML configuration and a special configuration object that will be injected into requirement)
 
 Don't forget to specify the following property on the command line in order to point to configuration file:
 ```
