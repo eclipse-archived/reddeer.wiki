@@ -8,9 +8,9 @@ It is intended to use this approach mainly if you provide your requirements for 
 
 In this page we will describe each step of using XML schema (creating XML schema, XML configuration and a special configuration object that will be injected into requirement)
 
-Don't forget to specify the following property on the command line in order to point to configuration file:
+Don't forget to specify the following property on the command line, when you run the tests, in order to point to configuration file:
 ```
--Dreddeer.config=/home/path/to/file/or/directory</code>
+-Dreddeer.config=/home/path/to/xml-file/or/directory-with-xml-files</code>
 ```
 
 #### Example
