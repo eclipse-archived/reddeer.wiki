@@ -70,7 +70,7 @@ Let's say you have many configuration options or you want to use the same user r
 
 #### Requirement Usage
 This is how you declare the requirement that user with name ''admin'' has to be present in the database:
-```Java
+```java
 @RunWith(RedDeerSuite.class)
 @User(name="admin")
 public class UserTest {
@@ -83,7 +83,7 @@ public class UserTest {
 
 #### Requirement Configuration
 To read the configuration from the Red Deer configuration file using your own schema you need to create a configuration object with JAXB annotations:
-```Java
+```java
 @XmlRootElement(name="user-requirement", namespace="http://www.jboss.org/NS/user-schema")
 public class UserConfiguration {
 
@@ -124,7 +124,7 @@ public class UserConfiguration {
 
 #### Requirement
 Since it is possible to use requirements without any configuration or with a property based configuration, you need to let Red Deer know that you'd like to use a custom configuration by implementing CustomConfiguration. You'll also need to indicate the class of JAXB annotated object (called Userconfiguration):
-```Java
+```java
 public class UserRequirement implements Requirement<User>, CustomConfiguration<UserConfiguration> {
 
 	@Retention(RetentionPolicy.RUNTIME)
@@ -188,7 +188,7 @@ You need to access user's password (defined in the XML configuration file) in yo
 
 #### Requirement Usage
 This is how you inject the UserRequirement instance into the test and access the password:
-```Java
+```java
 @RunWith(RedDeerSuite.class)
 @User(name="admin")
 public class UserTest {
@@ -205,7 +205,7 @@ public class UserTest {
 
 #### Requirement
 The UserRequirement needs to provide methods for accessing data (in this case getPassword()):
-```Java
+```java
 public class UserRequirement implements Requirement<User>, PropertyConfiguration{
 
 	@Retention(RetentionPolicy.RUNTIME)
