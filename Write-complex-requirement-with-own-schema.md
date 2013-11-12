@@ -7,9 +7,12 @@ Using your own XML schema is more complex than [a property based configuration](
 It is intended to use this approach mainly if you provide your requirements for other teams or components.
 
 In this page we will describe each step of creating and using your XML schema.
-
 You will have to create XML schema, XML configuration and a special configuration object that will be injected into your requirement.
 
+Don't forget to specify the following property on the command line in order to point to configuration file:
+```
+-Dreddeer.config=/home/path/to/file/or/directory</code>
+```
 
 #### Example
 Let's say you have many configuration options or you want to use the same user requirements in several configuration files. You can create a simple XSD schema and read it using [JAXB](http://www.oracle.com/technetwork/articles/javase/index-140168.html) annotations all within a Red Deer configuration file:
@@ -255,3 +258,5 @@ public class UserRequirement implements Requirement<User>, PropertyConfiguration
 ```
 
 [example source](https://github.com/jboss-reddeer/reddeer/tree/master/plugins/org.jboss.reddeer.examples/src/org/jboss/reddeer/junit/injection)
+
+See also [Requirements page](/jboss-reddeer/reddeer/wiki/Requirements) and [Test configuration page](/jboss-reddeer/reddeer/wiki/Tests-configuration)
