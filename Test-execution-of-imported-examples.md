@@ -15,16 +15,13 @@ reddeer/plugins/org.jboss.reddeer.examples
 The Red Deer examples are packaged as a Maven project. To import the examples:
 
 Navigate to: File->Import->Maven->Existing Mavin Projects:
+[[img/import-maven-projects.png]]
 
-And select the directory in which the examples project exists:
-
-
-
-
-
-
+And select the directory (plugins/org.jboss.reddeer.examples under the directory in which you downloaded Red Deer) in which the examples project exists:
+[[img/import_examples.png]]
 
 ### Execute the Examples
-
+To execute the examples, select the examples' top-level pom.xml, and Run As->Maven test:
+[[img/run-maven-examples.png]]
 
 
