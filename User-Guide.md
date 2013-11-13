@@ -2,11 +2,12 @@ RedDeer User Guide is under construction now!
 
 ## Getting started
 * [[RedDeer Installation | Installation]]
-* [[Test execution of imported examples | Test-execution-of-imported-examples]]
-* [[Write and run your first minimal functional test | Write-and-run-your-first-minimal-functional-test]]
+* [[Test execution of imported examples | rev_Test-execution-of-imported-examples]]
+* [[Write and run your first minimal functional test | rev_Write-and-run-your-first-minimal-functional-test]]
 * [[Write your own RedDeer API for your tests | Write-you-own-RedDeer-API-for-your-tests]]
 * [[Write minimal requirement extension | Write-minimal-requirement ]]
 * [[Write complex requirement with own schema| Write-complex-requirement-with-own-schema]]
+* [[How to run Red Deer tests in a Jenkins Environment| How-to-run-Red-Deer-tests-in-a-Jenkins-Environment]]
 
 ## Simplified reference guide
 ### JUnit
