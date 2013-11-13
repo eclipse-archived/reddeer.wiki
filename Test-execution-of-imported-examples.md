@@ -20,8 +20,8 @@ Navigate to: File->Import->Maven->Existing Mavin Projects:
 And select the directory (plugins/org.jboss.reddeer.examples under the directory in which you downloaded Red Deer) in which the examples project exists:
 [[img/import_examples.png]]
 
-### Execute the Examples
-To execute the examples, select the examples' top-level pom.xml, and Run As->Maven test:
+### Run the Examples
+To Run the examples, select the examples' top-level pom.xml, and Run As->Maven test:
 [[img/run-maven-examples.png]]
 
 
