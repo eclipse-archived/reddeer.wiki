@@ -185,7 +185,7 @@ Configuration XML can now look like this:
     <testrun
         xmlns="http://www.jboss.org/NS/Req"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-        xsi:schemaLocation="http://www.jboss.org/NS/Req https://raw.github.com/jboss-reddeer/reddeer/master/org.jboss.reddeer.junit/resources/RedDeerRequirements.xsd">
+        xsi:schemaLocation="http://www.jboss.org/NS/Req https://raw.github.com/jboss-reddeer/reddeer/master/plugins/org.jboss.reddeer.junit/resources/RedDeerRequirements.xsd">
 
         <requirements>
                 <requirement class="org.jboss.reddeer.junit.configuration.simple.UserRequirement" name="userRequirement">
