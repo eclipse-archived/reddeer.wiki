@@ -1,5 +1,5 @@
 ## API / Abstract
-* Button / AbstractButton
+* Menu / AbstractMenu
 
 ## Implementation(s)
 * ContextMenu
