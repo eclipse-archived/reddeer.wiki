@@ -4,7 +4,7 @@ Red Deer project is extensible framework supporting building automated Eclipse t
 
 Basically you'll start with [[RedDeer Installation | Installation ]]
 
-[[img/reddeer-schema.png]]
+[[img/reddeer-arch.jpg]]
 Simplified RedDeer structure
 
 Note that RedDeer is still in incubation phase until version 1.0 so API can change between each version. 
