@@ -1,4 +1,4 @@
-2013-12-19 NEWS: RedDeer 0.4.1 (kepler) released!
+2013-12-19 NEWS: RedDeer 0.4.1 (kepler service version) released!
 
 2013-10-03 NEWS: RedDeer 0.4.0 (kepler) released!
 
