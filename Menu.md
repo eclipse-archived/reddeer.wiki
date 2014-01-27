@@ -22,7 +22,7 @@ cm.select();
 ### ToolbarMenu
 * Note: There is not support for nested toolbar menus yet 
 
-**Trigger ToolBar Search -> File Search**
+**Trigger Toolbar Search -> File Search**
 ```java
 Menu cm = new ToolbarMenu("Search","File Search");
 cm.select();
