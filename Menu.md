@@ -24,6 +24,6 @@ cm.select();
 
 **Trigger ToolBar Search -> File Search**
 ```java
-Menu cm = new ToolBarMenu("Search","File Search");
+Menu cm = new ToolbarMenu("Search","File Search");
 cm.select();
 ```
