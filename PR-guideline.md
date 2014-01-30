@@ -1,9 +1,9 @@
-Contribution into RedDeer are made as standard Pull Requests (PR) which must pass automated verification job and after that are reviewed by one or more RedDeer gatekeepers.
+Contribution into RedDeer are made as a standard Pull Requests (PR) which must pass automated verification job and after that is reviewed by one or more RedDeer gatekeepers.
 
-#### There are mostly these issues preventing code from being accepted
-* issue doesn't fix the problem
+#### Most often issues preventing code from being accepted
+* code doesn't fix the problem
 * missing tests
-* missing javadoc for all public members
+* missing javadoc for all public members (except tests)
 * duplicate code
 * missing issue for the pull request
 
@@ -16,6 +16,6 @@ Contribution into RedDeer are made as standard Pull Requests (PR) which must pas
 1. (GK) pull request is pushed to master (https://github.com/jboss-reddeer/reddeer/commits/master)
 
 ##### Legend
-* D - developer
+* D - developer/contributor
 * A - automated (jenkins, etc.)
 * GK - gatekeeper (reviewer)
