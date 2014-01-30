@@ -9,7 +9,7 @@ Contribution into RedDeer are made as a standard Pull Requests (PR) which must p
 * multiple commits in the PR
 * not linked PR to the issues
 
-#### There are simple steps describing standard contribution flow:
+#### Standard contribution flow steps
 1. (D) issue is created (https://github.com/jboss-reddeer/reddeer/issues/)
 1. (D) pull request is created/updated and linked to the issues (https://github.com/jboss-reddeer/reddeer/pulls)
 1. (A) verification job is triggered (see machydra verification job)
