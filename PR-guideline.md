@@ -15,7 +15,7 @@ Contribution into RedDeer are made as standard Pull Requests (PR) which must pas
 * if needed pull request goes back to developer (dev_ prefix is addded), back to step 2
 1. (GK) pull request is pushed to master (https://github.com/jboss-reddeer/reddeer/commits/master)
 
-#### There are simple steps describing standard contribution flow:
+##### Legend
 * D - developer
 * A - automated (jenkins, etc.)
 * GK - gatekeeper
