@@ -19,5 +19,5 @@ Contribution into RedDeer are made as a standard Pull Requests (PR) which must p
 
 ##### Legend
 * D - developer/contributor
-* A - automated (jenkins, etc.)
-* GK - gatekeeper (reviewer)
+* A - automated (jenkins, etc.), no user action is needed
+* GK - gatekeeper (PR reviewer)
