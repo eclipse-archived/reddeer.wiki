@@ -1,13 +1,14 @@
 Contribution into RedDeer are made as a standard Pull Requests (PR) which must pass automated verification job and after that is reviewed by one or more RedDeer gatekeepers.
 
 #### Most often issues preventing code from being accepted
-* code doesn't fix the problem
-* missing tests
-* missing javadoc for all public members (except tests)
-* duplicate code
-* missing issue for the pull request
-* multiple commits in the PR
-* not linked PR to the issues
+1. code doesn't fix the problem
+1. missing tests
+1. missing javadoc for all public members (except tests)
+1. duplicate code
+1. missing issue for the pull request
+1. multiple commits in the PR
+1. not linked PR to the issues
+1. multi-purpose PR or PR with additional source code re-formatting
 
 #### Standard code contribution flow steps
 1. (D) issue is created and assigned to developer (https://github.com/jboss-reddeer/reddeer/issues/)
