@@ -5,11 +5,11 @@
 * DefaultTabItem
 
 ## Usage
-**Look for tab item with title "tab1"**
+**Look up a tab item with title "Tab1"**
 ```java
-TabItem ti = new DefaultTabItem("tab1");
+TabItem tabItem = new DefaultTabItem("Tab1");
 ```
 **Active the tab item**
 ```java
-ti.activate(); 
+tabItem.activate(); 
 ```
