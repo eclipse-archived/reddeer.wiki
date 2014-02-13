@@ -1,19 +1,35 @@
 ## API / Abstract
-* Table / AbstractButton
+* Table / AbstractTable
 
 ## Implementation(s)
 * DefaultTable
 
 ## Usage
-**Lookup for available Table**
+**Look up a table**
 ```java
-Table t = new DefaultTable();
+Table table = new DefaultTable();
+```
+**Select table item in first row**
+```java
+table.select(0);
+```
+**Select table items in rows 1, 3, 5**
+```java
+table.select(0,2,4);
+```
+**Check if table contains item with text Item1**
+```java
+boolean containsItem1 = table.containsItem("Item1");
 ```
 **Get table item from second row**
 ```java
-t.getItem(1);
+table.getItem(1);
+```
+**Get all table items**
+```java
+table.getItems();
 ```
 **Select all table items**
 ```java
-t.selectAll();
+table.selectAll();
 ```
