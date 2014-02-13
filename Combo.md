@@ -7,7 +7,7 @@
 ## Usage
 ### DefaultCombo
 
-**Lookup for a combo with label "Combo1"**
+**Look up a combo with label "Combo1"**
 ```java
 Combo combo = new DefaultCombo("Combo1");
 ```
