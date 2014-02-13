@@ -8,22 +8,22 @@
 
 ## Usage
 ### ContextMenu
-**Trigger context menu New -> File**
+**Open context menu New -> File**
 ```java
-Menu cm = new ContextMenu("New","File");
-cm.select();
+Menu contextMenu = new ContextMenu("New","File");
+contextMenu.select();
 ```
 ### ShellMenu
-**Trigger shell (or workbench) menu Project -> Properties**
+**Open shell (or workbench) menu Window -> Preferences**
 ```java
-Menu cm = new ShellMenu("Project","Properties");
-cm.select();
+Menu shellMenu = new ShellMenu("Window", "Preferences);
+shellMenu.select();
 ```
 ### ToolbarMenu
 * Note: There is not support for nested toolbar menus yet 
 
 **Trigger Toolbar Search -> File Search**
 ```java
-Menu cm = new ToolbarMenu("Search","File Search");
-cm.select();
+Menu toolbarMenu = new ToolbarMenu("Search","File Search");
+toolbarMenu.select();
 ```
