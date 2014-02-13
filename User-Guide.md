@@ -31,6 +31,7 @@ This API is usable for building your own RedDeer API for 3rd party plugins or fo
 * [[CLabel]]
 * [[Combo]]
 * [[CTabItem]]
+* [[ExpandBar]]
 * [[Label]]
 * [[Menu]]
 * [[Shell]]
