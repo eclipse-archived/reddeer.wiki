@@ -1,29 +1,36 @@
 ## API / Abstract
-* Shell / AbstractButton
+* Shell / AbstractShell
 
 ## Implementation(s)
 * DefaultShell
 * WorkbenchShell
-* QuickFixDialog extends DefaultShell
+* QuickFixDialog
 
 ## Usage
 ### DefaultShell
-Usually any shell 
-**Lookup for a shell with title "Preferences"**
+**Look up a shell with title "Preferences"**
 ```java
-Shell b = new DefaultShell("Preferences");
+Shell preferencesShell = new DefaultShell("Preferences");
 ```
+**Look up a active shell**
+```java
+Shell activeShell() = new DefaultShell();
+```
+
 ### WorkbenchShell
 Main Eclipse Workbench Shell
-**Get title text of workbench Shell**
+
+**Get title text of workbench shell**
 ```java
-Shell wbs = new WorkbenchShell();
-String titleText = wbs.getText();
+Shell workbenchShell = new WorkbenchShell();
+String titleText = workbenchShell.getText();
 ```
+
 ### QuickFixDialog
-Quick fix dialog obtained by invoking quick fix in Eclipse editor
+Quick fix dialog is opened from Eclipse editor. QuickFixDialog is descendant of DefaultShell.
+
 **Select first quick fix in QuickFixDialog**
 ```java
-QuickFixDialog qfd = new QuickFixDialog();
-qfd.selectFix(0);
+QuickFixDialog quickFixDialog = new QuickFixDialog();
+quickFixDialog.selectFix(0);
 ```
