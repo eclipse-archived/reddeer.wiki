@@ -16,9 +16,9 @@ CLabel cLabel = new DefaultCLabel();
 ```
 **Get CLabel text**
 ```java
-cLabel.getText(); 
+String text = cLabel.getText(); 
 ```
 **Short notation**
 ```java
-new DefaultCLabel().getText();
+String text = new DefaultCLabel().getText();
 ```
