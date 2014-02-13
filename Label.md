@@ -9,15 +9,15 @@
 
 **Lookup for a label with text "Name:"**
 ```java
-Label l = new DefaultLabel("Name:");
+Label label = new DefaultLabel("Name:");
 ```
 **Check if label is visible**
 ```java
-bollean isVisible = l.isVisible(); 
+boolean isVisible = label.isVisible(); 
 ```
 
-**Get text of text with index 0**
+**Get text of label with index 0**
 ```java
-Label l = new DefaultLabel(0);
-String text = l.getText();
+Label label = new DefaultLabel(0);
+String text = label.getText();
 ```
