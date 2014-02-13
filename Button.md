@@ -3,7 +3,7 @@
 
 ## Implementation(s)
 * PushButton
-* CheckButton
+* CheckBox
 * RadioButton
 * ToggleButton
 
@@ -13,15 +13,58 @@
 
 **Look up a push button with text "Apply"**
 ```java
-Button button = new PushButton("Apply");
+Button pushButton = new PushButton("Apply");
 ```
 **Click a button**
 ```java
-button.click(); 
+pushButton.click(); 
 ```
 **Short notation**
 ```java
 new PushButton("Apply").click();
+```
+
+### CheckBox
+**Look up a check box with text "Confirm"**
+```java
+Button checkBox = new CheckBox("Confirm");
+```
+**Check if check box is checked**
+```java
+boolean isChecked = checkBox.isChecked(); 
+```
+**Set check box to checked**
+```java
+checkBox.toggle(true);
+```
+### RadioButton
+
+**Look up a radio button with text "Radio1"**
+```java
+Button radioButton = new RadioButton("Radio1");
+```
+**Check if radio button is selected**
+```java
+boolean isSelected = radioButton.isSelected();
+```
+**Select radio button**
+```java
+radioButton.toggle(true);
+```
+
+### ToggleButton
+
+**Look up a toggle button with text "ToggleButton"**
+```java
+Button toggleButton = new ToggleButton("ToggleButton");
+```
+**Check if toggle button is checked**
+```java
+boolean isChecked = toggleButton.isSelected();
+```
+**Check toggle button**
+```java
+togggleButton.toggle(true);
 ```
 ## Predefined buttons
 There are also some predefined basic eclipse buttons. Whole list of predefined buttons:
