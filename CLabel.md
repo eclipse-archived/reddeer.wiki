@@ -4,6 +4,9 @@
 ## Implementation(s)
 * DefaultCLabel
 
+## Description
+Clabel is custom Eclipse label which supports alligned images and texts in different border styles 
+
 ## Usage
 ### DefaultCLabel
 
