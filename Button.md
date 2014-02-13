@@ -11,7 +11,7 @@
 ### PushButton
 [[img/swt-buttons.png]]
 
-**Lookup for a push button with text "Apply"**
+**Look up a push button with text "Apply"**
 ```java
 Button button = new PushButton("Apply");
 ```
