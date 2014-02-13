@@ -7,16 +7,15 @@
 
 ## Usage
 ### ShellToolBar
-**Lookup for Shell Toolbar in Preferences shell"**
+**Look up a shell toolbar in Preferences shell"**
 ```java
-Shell s = new DefaultShell("Preferences")
-ToolBar t = new ShellToolbar();
-
+Shell preferencesShell = new DefaultShell("Preferences");
+ToolBar shellToolbar = new ShellToolBar();
 ```
 ### ViewToolBar
-**Lookup for ToolBar in Outline View **
+**Look up a toolbar in Outline view **
 ```java
-View ov = new OutLineView();
-ov.open();
-ToolBar t = new ViewToolBar();
+View outlineView = new OutlineView();
+outlineView.open();
+ToolBar viewToolbar = new ViewToolBar();
 ```
