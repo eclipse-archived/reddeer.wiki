@@ -7,17 +7,17 @@
 ## Usage
 ### DefaultCombo
 
-**Lookup for a combo with selection "Selection1"**
+**Lookup for a combo with label "Combo1"**
 ```java
-Combo c = new DefaultCombo("Selection1");
+Combo combo = new DefaultCombo("Combo1");
 ```
 
-**Get current combo text**
+**Get current combo selection text**
 ```java
-String selection = c.getText(); 
+String selectionText = combo.getText(); 
 ```
 
-**Set combo selection to "Selection2"**
+**Set combo selection to "Selection1"**
 ```java
-c.setText("Selection2"); 
+combo.setText("Selection1"); 
 ```
