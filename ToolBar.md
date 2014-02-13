@@ -13,7 +13,7 @@ Shell preferencesShell = new DefaultShell("Preferences");
 ToolBar shellToolbar = new ShellToolBar();
 ```
 ### ViewToolBar
-**Look up a toolbar in Outline view **
+**Look up a toolbar in Outline view**
 ```java
 View outlineView = new OutlineView();
 outlineView.open();
