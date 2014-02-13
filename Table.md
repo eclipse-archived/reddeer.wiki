@@ -23,11 +23,11 @@ boolean containsItem1 = table.containsItem("Item1");
 ```
 **Get table item from second row**
 ```java
-table.getItem(1);
+TableItem item1 = table.getItem(1);
 ```
 **Get all table items**
 ```java
-table.getItems();
+List<TableItem> allItems = table.getItems();
 ```
 **Select all table items**
 ```java
