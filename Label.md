@@ -7,7 +7,7 @@
 ## Usage
 ### DefaultLabel
 
-**Lookup for a label with text "Name:"**
+**Look up a label with text "Name:"**
 ```java
 Label label = new DefaultLabel("Name:");
 ```
