@@ -5,20 +5,30 @@
 * PushButton
 * CheckButton
 * RadioButton
+* ToggleButton
 
 ## Usage
 ### PushButton
 [[img/swt-buttons.png]]
 
-**Lookup for a button with text "Apply"**
+**Lookup for a push button with text "Apply"**
 ```java
-Button b = new PushButton("Apply");
+Button button = new PushButton("Apply");
 ```
 **Click a button**
 ```java
-b.click(); 
+button.click(); 
 ```
 **Short notation**
 ```java
 new PushButton("Apply").click();
 ```
+## Predefined buttons
+There are also some predefined basic eclipse buttons. Whole list of predefined buttons:
+* BackButton
+* CancelButton
+* FinishButton
+* NextButton
+* NoButton
+* OkButton
+* YesButton
