@@ -56,7 +56,7 @@ radioButton.toggle(true);
 
 **Look up a toggle button with text "ToggleButton"**
 ```java
-Button toggleButton = new ToggleButton("ToggleButton");
+ToggleButton toggleButton = new ToggleButton("ToggleButton");
 ```
 **Check if toggle button is checked**
 ```java
