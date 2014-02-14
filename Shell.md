@@ -14,7 +14,7 @@ Shell preferencesShell = new DefaultShell("Preferences");
 ```
 **Look up a active shell**
 ```java
-Shell activeShell() = new DefaultShell();
+Shell activeShell = new DefaultShell();
 ```
 
 ### WorkbenchShell
