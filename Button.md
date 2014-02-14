@@ -27,7 +27,7 @@ new PushButton("Apply").click();
 ### CheckBox
 **Look up a check box with text "Confirm"**
 ```java
-Button checkBox = new CheckBox("Confirm");
+CheckBox checkBox = new CheckBox("Confirm");
 ```
 **Check if check box is checked**
 ```java
