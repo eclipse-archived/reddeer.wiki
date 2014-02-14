@@ -41,7 +41,7 @@ checkBox.toggle(true);
 
 **Look up a radio button with text "Radio1"**
 ```java
-Button radioButton = new RadioButton("Radio1");
+RadioButton radioButton = new RadioButton("Radio1");
 ```
 **Check if radio button is selected**
 ```java
