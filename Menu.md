@@ -10,9 +10,9 @@
 ### ContextMenu
 [[img/ContextMenu.png]]
 
-**Open context menu New -> File**
+**Open context menu Open in New Window**
 ```java
-Menu contextMenu = new ContextMenu("New","File");
+Menu contextMenu = new ContextMenu("Open in New Window");
 contextMenu.select();
 ```
 ### ShellMenu
