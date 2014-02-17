@@ -9,7 +9,7 @@
 
 ## Usage
 ### PushButton
-[[img/swt-buttons.png]]
+[[img/PushButton.png]]
 
 **Look up a push button with text "Apply"**
 ```java
@@ -25,6 +25,8 @@ new PushButton("Apply").click();
 ```
 
 ### CheckBox
+[[img/CheckBox.png]]
+
 **Look up a check box with text "Confirm"**
 ```java
 CheckBox checkBox = new CheckBox("Confirm");
@@ -38,6 +40,7 @@ boolean isChecked = checkBox.isChecked();
 checkBox.toggle(true);
 ```
 ### RadioButton
+[[img/RadioButton.png]]
 
 **Look up a radio button with text "Radio1"**
 ```java
@@ -53,6 +56,7 @@ radioButton.toggle(true);
 ```
 
 ### ToggleButton
+[[img/ToggleButton.png]]
 
 **Look up a toggle button with text "ToggleButton"**
 ```java
