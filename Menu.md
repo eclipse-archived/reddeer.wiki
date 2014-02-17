@@ -18,7 +18,7 @@ contextMenu.select();
 ### ShellMenu
 **Open shell (or workbench) menu Window -> Preferences**
 ```java
-Menu shellMenu = new ShellMenu("Window", "Preferences);
+Menu shellMenu = new ShellMenu("Window", "Preferences");
 shellMenu.select();
 ```
 ### ToolbarMenu
