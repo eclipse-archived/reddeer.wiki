@@ -6,6 +6,7 @@
 
 ## Usage
 ### DefaultExpandBar
+[[img/ExpandBar.png]]
 
 **Look up a ExpandBar with index 0**
 ```java
