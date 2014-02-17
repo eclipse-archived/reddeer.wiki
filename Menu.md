@@ -8,18 +8,22 @@
 
 ## Usage
 ### ContextMenu
-**Open context menu New -> File**
+[[img/ContextMenu.png]]
+
+**Open context menu Open in New Window**
 ```java
-Menu contextMenu = new ContextMenu("New","File");
+Menu contextMenu = new ContextMenu("Open in New Window");
 contextMenu.select();
 ```
 ### ShellMenu
 **Open shell (or workbench) menu Window -> Preferences**
 ```java
-Menu shellMenu = new ShellMenu("Window", "Preferences);
+Menu shellMenu = new ShellMenu("Window", "Preferences");
 shellMenu.select();
 ```
 ### ToolbarMenu
+[[img/ShellMenu.png]]
+
 * Note: There is not support for nested toolbar menus yet 
 
 **Trigger Toolbar Search -> File Search**

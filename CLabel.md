@@ -9,6 +9,7 @@ CLabel is custom Eclipse label which supports alligned images and text.
 
 ## Usage
 ### DefaultCLabel
+[[img/CLabel.png]]
 
 **Look up a CLabel**
 ```java

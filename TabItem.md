@@ -5,9 +5,11 @@
 * DefaultTabItem
 
 ## Usage
-**Look up a tab item with title "Tab1"**
+[[img/Tab.png]]
+
+**Look up a tab item with title "Item 0"**
 ```java
-TabItem tabItem = new DefaultTabItem("Tab1");
+TabItem tabItem = new DefaultTabItem("Item 0");
 ```
 **Active the tab item**
 ```java

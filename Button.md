@@ -9,11 +9,11 @@
 
 ## Usage
 ### PushButton
-[[img/swt-buttons.png]]
+[[img/PushButton.png]]
 
-**Look up a push button with text "Apply"**
+**Look up a push button with text "Push Button 1"**
 ```java
-Button pushButton = new PushButton("Apply");
+Button pushButton = new PushButton("Push Button 1");
 ```
 **Click a button**
 ```java
@@ -21,13 +21,15 @@ pushButton.click();
 ```
 **Short notation**
 ```java
-new PushButton("Apply").click();
+new PushButton("Push Button 1").click();
 ```
 
 ### CheckBox
-**Look up a check box with text "Confirm"**
+[[img/CheckBox.png]]
+
+**Look up a check box with text "Checkbox 0"**
 ```java
-CheckBox checkBox = new CheckBox("Confirm");
+CheckBox checkBox = new CheckBox("Checkbox 0");
 ```
 **Check if check box is checked**
 ```java
@@ -38,10 +40,11 @@ boolean isChecked = checkBox.isChecked();
 checkBox.toggle(true);
 ```
 ### RadioButton
+[[img/RadioButton.png]]
 
-**Look up a radio button with text "Radio1"**
+**Look up a radio button with text "Radio Button 0"**
 ```java
-RadioButton radioButton = new RadioButton("Radio1");
+RadioButton radioButton = new RadioButton("Radio Button 0");
 ```
 **Check if radio button is selected**
 ```java
@@ -53,10 +56,11 @@ radioButton.toggle(true);
 ```
 
 ### ToggleButton
+[[img/ToggleButton.png]]
 
-**Look up a toggle button with text "ToggleButton"**
+**Look up a toggle button with text "Toggle Button1"**
 ```java
-ToggleButton toggleButton = new ToggleButton("ToggleButton");
+ToggleButton toggleButton = new ToggleButton("Toggle Button1");
 ```
 **Check if toggle button is checked**
 ```java

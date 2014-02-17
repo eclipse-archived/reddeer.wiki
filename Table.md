@@ -5,6 +5,8 @@
 * DefaultTable
 
 ## Usage
+[[img/Table.png]]
+
 **Look up a table**
 ```java
 Table table = new DefaultTable();
@@ -13,9 +15,9 @@ Table table = new DefaultTable();
 ```java
 table.select(0);
 ```
-**Select table items in rows 1, 3, 5**
+**Select table items in rows 1 and 3**
 ```java
-table.select(0,2,4);
+table.select(0,2);
 ```
 **Check if table contains item with text Item1**
 ```java

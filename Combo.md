@@ -6,6 +6,7 @@
 
 ## Usage
 ### DefaultCombo
+[[img/Combo.png]]
 
 **Look up a combo with label "Combo1"**
 ```java
