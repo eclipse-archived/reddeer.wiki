@@ -22,7 +22,7 @@ Menu shellMenu = new ShellMenu("Window", "Preferences");
 shellMenu.select();
 ```
 ### ToolbarMenu
-[[img/ToolbarMenu.png]]
+[[img/ShellMenu.png]]
 
 * Note: There is not support for nested toolbar menus yet 
 
