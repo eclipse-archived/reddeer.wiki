@@ -5,6 +5,8 @@
 * DefaultLink
 
 ## Usage
+[[img/Link.png]]
+
 **Look up a link with text "RedDeer link"**
 ```java
 Link link = new DefaultLink("RedDeer link");
