@@ -5,6 +5,8 @@
 * DefaultTabItem
 
 ## Usage
+[[img/Tab.png]]
+
 **Look up a tab item with title "Tab1"**
 ```java
 TabItem tabItem = new DefaultTabItem("Tab1");
