@@ -6,6 +6,8 @@
 
 ## Usage
 ### DefaultTree
+[[img/Tree.png]]
+
 **Look up a tree**
 ```java
 Tree tree = new DefaultTree();
