@@ -6,6 +6,7 @@
 
 ## Usage
 ### DefaultCTabItem
+[[img/CTab.png]]
 
 **Look up a cTab item with text "Tab1"**
 ```java
