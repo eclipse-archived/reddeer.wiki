@@ -13,6 +13,8 @@ There are 2 types of progress bar.
 
 ## Usage
 ### HorizontalProgressBar
+[[img/HorizontalProgressBar.png]]
+
 Horizontal progress bar is determined progress bar.
 
 **Look up a horizontal progress bar with index 0**
@@ -32,6 +34,8 @@ int maximum = horizontalBar.getMaximum();
 int currentValue = horizontalBar.getSelection();
 ```
 ### VerticalProgressBar
+[[img/VerticalProgressBar.png]]
+
 Vertical progress bar is determined progress bar.
 
 **Look up a vertical progress bar with index 0**
@@ -51,6 +55,8 @@ int maximum = verticalBar.getMaximum();
 int currentValue = verticalBar.getSelection();
 ```
 ### IndeterminateProgressBar
+[[img/IndeterminateProgressBar.png]]
+
 **Look up a indeterminate progress bar with index 0**
 ```java
 IndeterminateProgressBar indeterminateBar = new IndeterminateProgressBar(0); 
