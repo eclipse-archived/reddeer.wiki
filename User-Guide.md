@@ -47,6 +47,7 @@ This API is usable for building your own RedDeer API for 3rd party plugins or fo
 * [[Text]]
 * [[ToolBar]]
 * [[Tree]]
+* [[TreeItem]]
 
 ### JFace Abstracts
 This provides basic abstract for writing specific implementations of:
