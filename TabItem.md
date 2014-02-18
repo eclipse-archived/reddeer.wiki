@@ -5,6 +5,7 @@
 * DefaultTabItem
 
 ## Usage
+### DefaultTabItem
 [[img/Tab.png]]
 
 **Look up a tab item with title "Item 0"**
