@@ -31,7 +31,7 @@ Text labeledText = new LabeledText("Text label");
 ```java
 String text = defaultText.getText();
 ```
-**Get tool tip ext of the text**
+**Get tool tip text of the text**
 ```java
 String text = labeledText.getToolTipText();
 ```
