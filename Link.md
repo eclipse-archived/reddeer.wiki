@@ -5,6 +5,7 @@
 * DefaultLink
 
 ## Usage
+### DefaultLink
 [[img/Link.png]]
 
 **Look up a link with text "RedDeer link"**
