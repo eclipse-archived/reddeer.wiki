@@ -7,7 +7,7 @@
 
 ## Usage
 ### DefaultSpinner
-[[img/.png]]
+[[img/Spinner.png]]
 
 **Look up a spinner with index 0**
 ```java
