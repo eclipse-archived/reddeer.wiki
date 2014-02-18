@@ -5,6 +5,7 @@
 * DefaultTable
 
 ## Usage
+### DefaultTable
 [[img/Table.png]]
 
 **Look up a table**
