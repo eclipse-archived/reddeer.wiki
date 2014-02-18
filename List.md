@@ -6,7 +6,7 @@
 
 ## Usage
 ### DefaultList
-[[img/.png]]
+[[img/List.png]]
 
 **Look up a list with index 0**
 ```java
