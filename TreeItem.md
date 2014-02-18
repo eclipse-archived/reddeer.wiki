@@ -11,9 +11,9 @@
 ```java
 TreeItem defaultTreeItem = new DefaultTreeItem(2);
 ```
-**Look up a tree item with tree index 5 and path ParentItem -> ChildrenItem**
+**Look up a tree item with tree index 5 and path Parent -> Children**
 ```java
-TreeItem defaultTreeItem2 = new DefaultTreeItem(5, "ParentItem", "ChildrenItem");
+TreeItem defaultTreeItem2 = new DefaultTreeItem(5, "Parent", "Children");
 ```
 **Select tree item**
 ```java
