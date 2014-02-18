@@ -23,13 +23,13 @@ Red Deer is in the early stages of its development. The initial releases of Red 
 Usually there is support for last stable version and development version
 
 ### How is Red Deer Packaged?
-RedDeer is "packaged" as an eclipse update site, seem more [[ here |  https://github.com/jboss-reddeer/reddeer/wiki/Installation ]]
+RedDeer is "packaged" as an p2 eclipse update site, more details [[ here |  https://github.com/jboss-reddeer/reddeer/wiki/Installation ]]
 
 ### Can I access Multiple Versions of Red Deer?
 Yes, there are update sites for master branch (development), stable branch and releases version (git tags).
 
 ### Is RedDeer suitable for a production environment?
-Not fully until version 1.0. Currently RedDeer can be used partially based on current state of implementation. API changes must be expected. But feel free ty try it and see the advantages.
+Not fully until version 1.0. Currently RedDeer can be used partially based on current state of implementation. API changes must be expected. But feel free to try it and see the advantages.
 
 ### How do I provide any actions after workbench is created or before it is closed?
 Red Deer does not provide any special support except for what already provides JUnit itself - extend the RedDeerSuite and override its run method. There you can close usage dialogs, welcome screen or do any cleanup before shutdown.
