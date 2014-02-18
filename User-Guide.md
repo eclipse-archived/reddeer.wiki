@@ -38,6 +38,7 @@ This API is usable for building your own RedDeer API for 3rd party plugins or fo
 * [[List]]
 * [[Menu]]
 * [[ProgressBar]]
+* [[Scale]]
 * [[Shell]]
 * [[TabItem]]
 * [[Table]]
