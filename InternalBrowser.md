@@ -5,7 +5,7 @@
 * InternalBrowser
 
 ## Usage
-
+###InternalBrowser
 **Look up a InternalBrowser with label "internal"**
 ```java
 Browser internalBrowser = new InternalBrowser("internal");
