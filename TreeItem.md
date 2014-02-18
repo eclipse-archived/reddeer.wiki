@@ -43,9 +43,9 @@ defaultTreeItem.isExpanded();
 ```java
 defaultTreeItem.collapse();
 ```
-**Get direct descent of the given item with text "ChildrenItem"**
+**Get direct descent of the given item with text "Children"**
 ```java
-defaultTreeItem.getItem("ChildrenItem");
+defaultTreeItem.getItem("Children");
 ```
 **Double click on the tree item**
 ```java
