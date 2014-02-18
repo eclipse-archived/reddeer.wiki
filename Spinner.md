@@ -6,16 +6,21 @@
 * LabelledSpinner
 
 ## Usage
+### DefaultSpinner
 [[img/.png]]
 
 **Look up a spinner with index 0**
 ```java
 Spinner defaultSpinner = new DefaultSpinner(0);
 ```
+
+### LabeledSpinner
 **Look up a spinner with label "First spinner:"**
 ```java
-Spinner labelledSpinner = new LabelledSpinner("First spinner:");
+Spinner labeledSpinner = new LabeledSpinner("First spinner:");
 ```
+
+### Shared functionality
 **Get current value**
 ```java
 int value = defaultSpinner.getValue();
