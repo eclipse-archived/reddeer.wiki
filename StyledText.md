@@ -6,7 +6,7 @@
 
 ## Usage
 ### DefaultStyledText
-[[img/.png]]
+[[img/StyledText.png]]
 
 **Look up a styled text with index 0**
 ```java
