@@ -7,7 +7,7 @@
 
 ## Usage
 ### DefaultText
-[[img/.png]]
+[[img/DefaultText.png]]
 
 **Look up a text with index 0**
 ```java
@@ -19,7 +19,7 @@ Text defaultText2 = new DefaultText("text");
 ```
 
 ### LabeledText
-[[img/.png]]
+[[img/LabeledText.png]]
 
 **Look up a text with label "Text label"**
 ```java
