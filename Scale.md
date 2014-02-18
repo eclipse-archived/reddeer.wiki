@@ -5,6 +5,7 @@
 * DefaultScale
 
 ## Usage
+### DefaultScale
 [[img/.png]]
 
 **Look up a scale with index 0**
