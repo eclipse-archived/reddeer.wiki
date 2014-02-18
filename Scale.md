@@ -6,7 +6,7 @@
 
 ## Usage
 ### DefaultScale
-[[img/.png]]
+[[img/Scale.png]]
 
 **Look up a scale with index 0**
 ```java
