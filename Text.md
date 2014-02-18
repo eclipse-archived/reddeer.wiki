@@ -13,22 +13,9 @@
 ```java
 Text defaultText = new DefaultText(0);
 ```
-
 **Look up a text with text value "text"**
 ```java
 Text defaultText2 = new DefaultText("text");
-```
-**Get text of the default text**
-```java
-String text = defaultText.getText();
-```
-**Get tool tip ext of the default text**
-```java
-String text = defaultText2.getToolTipText();
-```
-**Set text to value "Some text"**
-```java
-defaultText.setText("Some text");
 ```
 
 ### LabeledText
@@ -37,4 +24,18 @@ defaultText.setText("Some text");
 **Look up a text with label "Text label"**
 ```java
 Text labeledText = new LabeledText("Text label");
+```
+
+### Shared functionality
+**Get text value of the text**
+```java
+String text = defaultText.getText();
+```
+**Get tool tip ext of the text**
+```java
+String text = labeledText.getToolTipText();
+```
+**Set text to value "Some text"**
+```java
+defaultText.setText("Some text");
 ```
