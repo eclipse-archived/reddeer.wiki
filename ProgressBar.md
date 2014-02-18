@@ -62,7 +62,7 @@ int currentValue = verticalBar.getSelection();
 IndeterminateProgressBar indeterminateBar = new IndeterminateProgressBar(0); 
 ```
 
-## Common behaviour
+## Shared functionality
 **On some platforms is possible to check state of progress bar. Not every platform has to support this feature. There are 3 states: SWT.NORMAL, SWT.ERROR, SWT.PAUSED. To check the state of progress bar use the following code:**
 ```java
 int state = bar.getState();
