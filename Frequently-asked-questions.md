@@ -23,7 +23,7 @@ Red Deer is in the early stages of its development. The initial releases of Red 
 Usually there is support for last stable version and development version
 
 ### How is Red Deer Packaged?
-RedDeer is "packaged" as an eclipse update site, seem more [[ https://github.com/jboss-reddeer/reddeer/wiki/Installation | here ]]
+RedDeer is "packaged" as an eclipse update site, seem more [[ here |  https://github.com/jboss-reddeer/reddeer/wiki/Installation ]]
 
 ### Can I access Multiple Versions of Red Deer?
 Yes, there are update sites for master branch (development), stable branch and releases version (git tags).
