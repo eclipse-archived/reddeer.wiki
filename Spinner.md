@@ -15,6 +15,7 @@ Spinner defaultSpinner = new DefaultSpinner(0);
 ```
 
 ### LabeledSpinner
+[[img/Spinner.png]]
 **Look up a spinner with label "First spinner:"**
 ```java
 Spinner labeledSpinner = new LabeledSpinner("First spinner:");
