@@ -9,15 +9,17 @@ Contribution into RedDeer are made as a standard Pull Requests (PR) which must p
 1. multiple commits in the PR
 1. not linked PR to the issues
 1. multi-purpose PR or PR with additional source code re-formatting
+1. commit is missing (fixes #ID) 
 
 #### Standard code contribution flow steps
 1. (D) issue is created and assigned to developer (https://github.com/jboss-reddeer/reddeer/issues/)
 1. (D) pull request is created/updated and linked to the issues (https://github.com/jboss-reddeer/reddeer/pulls)
 1. (A) verification job is triggered automatically (see machydra verification job)
   * if you need to execute it later again, just add "retest this please" as a pull request comment
-1. (GK) pull request is reviewed (gatekeeper_ prefix is added)
+1. (GK) pull request is reviewed (<gatekeeper>_ prefix is added)
 * if needed pull request goes back to developer (dev_ prefix is addded), back to step 2
 1. (GK) pull request is pushed to master and closed (https://github.com/jboss-reddeer/reddeer/commits/master)
+1. <gatekeeper>_ prefix is removed
 
 #### Standard doc contribution flow steps
 1. (D) doc issue is created and assigned to developer
