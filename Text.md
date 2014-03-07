@@ -3,7 +3,7 @@
 
 ## Implementation(s)
 * DefaultText
-* Labeled Text
+* LabeledText
 
 ## Usage
 ### DefaultText
