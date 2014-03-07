@@ -3,7 +3,7 @@
 
 ## Implementation(s)
 * DefaultSpinner
-* LabelledSpinner
+* LabeledSpinner
 
 ## Usage
 ### DefaultSpinner
