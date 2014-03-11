@@ -1,15 +1,15 @@
 Waits are used in case when tests have to wait for some time, event or condition to be passed. Best practice is to use conditional waiting so test continues only in case when specific condition passed so developer can be sure that test is in proper state. Unfortunately there are situation when such a condition doesn't exist. In that case it's fine to create your own Condition. You should not pause test for some fixed time period but this is *not recommended* because it is not reliable solution.
 
 ## Conditional waiting
-RedDeer imlements these two main wait classes to perform conditional waiting. Optionally timeout for waiting can be specified using [TimePeriod](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/wait/TimePeriod.java) enum.
+RedDeer imlements these two main wait classes to perform conditional waiting. Optionally timeout for waiting can be specified using [TimePeriod](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/wait/TimePeriod.java) enum.
 
 If timeout is not specified **TimePeriod.NORMAL** is used as default timeout value.
 
-Both methods throws [WaitTimeoutExpiredException](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/exception/WaitTimeoutExpiredException.java) when waiting expires for timeout
+Both methods throws [WaitTimeoutExpiredException](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/exception/WaitTimeoutExpiredException.java) when waiting expires for timeout
 
-[WaitUntil](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/wait/WaitUntil.java)([WaitCondition](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/condition/WaitCondition.java) condition); - waits until specified condition is fulfilled
+[WaitUntil](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/wait/WaitUntil.java)([WaitCondition](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/condition/WaitCondition.java) condition); - waits until specified condition is fulfilled
 
-[WaitWhile](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/wait/WaitWhile.java) ([WaitCondition](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/condition/WaitCondition.java) condition); - waits while specified condition is fulfilled
+[WaitWhile](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/wait/WaitWhile.java) ([WaitCondition](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/condition/WaitCondition.java) condition); - waits while specified condition is fulfilled
 
 ### Usage
 
