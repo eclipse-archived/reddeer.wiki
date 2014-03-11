@@ -26,7 +26,7 @@ Contribution into RedDeer are made as a standard Pull Requests (PR) which must p
 1. (D) once doc/wiki page is created rev_ prefix is added
 1. (GK) doc is reviewed reviewed (rev_ prefix is removed)
 * if needed it goes back to dev, back to step 2
-1. (GK) issues is closed
+1. (GK) issues is closed, comment "PTM" or "Pushed to master" is added
 
 ##### Legend
 * D - developer/contributor
