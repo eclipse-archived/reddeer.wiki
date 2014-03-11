@@ -23,6 +23,12 @@ Waits while there are running jobs with TimePeriod.LONG timeout
 new WaitWhile(new JobIsRunning(), TimePeriod.LONG);
 ```
 
+In case default behavior of waiting routines is not sufficient then these constructors with more parameters can be used
+
+[WaitWhile](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/wait/WaitWhile.java) ([WaitCondition](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/condition/WaitCondition.java) condition,[TimePeriod](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/wait/TimePeriod.java) timeout, boolean throwWaitTimeoutExpiredException); - waits while specified condition is fulfilled
+
+[WaitUntil](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/wait/WaitUntil.java) ([WaitCondition](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/condition/WaitCondition.java) condition,[TimePeriod](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/wait/TimePeriod.java) timeout, boolean throwWaitTimeoutExpiredException); - waits while specified condition is fulfilled
+
 ## Waiting for exact time period (not recommended)
 To pause test for exact time period use static method sleep(millis) of class [AbstractWait](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/wait/AbstractWait.java). It will put current thread to sleep state for specified time
 
