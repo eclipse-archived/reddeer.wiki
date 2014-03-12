@@ -23,7 +23,7 @@ catch (WaitTimeoutExpiredException cause) {
 }
 ```
  
-For cases when more descriptive exception text is needed [SWTLayerException ](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/exception/SWTLayerException.java) has possibility to define error message details using method [addMessageDetails](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/exception/SWTLayerException.java#L41-L50)(String messageDetail)
+For cases when more descriptive exception text is needed [SWTLayerException ](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/exception/SWTLayerException.java) has possibility to add error message details using method [addMessageDetails](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/exception/SWTLayerException.java#L41-L50)(String messageDetail)
 
 Example bellow shows use case when Tree doesn't contains requested TreeItem and therefore SWTLayerException will be thrown. All current TreeItems labels of the Tree are added as Exception message details so when exception is displayed all current TreeItems will be also displayed
 
