@@ -2,8 +2,8 @@ RedDeer is made of a bunch of plugins and each of them is designed for specific 
 
 You can see these unchecked exception mainly indicating that UI state of operation was not achieved on particular layer. 
 
-* SWTLayerException 
-* EclipseException 
+* [SWTLayerException ](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/exception/SWTLayerException.java)
+* [EclipseLayerException](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.eclipse/src/org/jboss/reddeer/eclipse/exception/EclipseLayerException.java) 
 
 Reason for this quite obvious. User writing some test and wanting handle unexpected state doesn't need to do comprehensive research what exception might be thrown and also it simplifies process of writing additional API. And by using unchecked exception you have a freedom to ignore errors. 
 
@@ -23,5 +23,16 @@ catch (WaitTimeoutExpiredException cause) {
 }
 ```
  
+For cases when more descriptive exception text is needed [SWTLayerException ](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/exception/SWTLayerException.java) has possibility to define error message details using method 
+public void [addMessageDetails](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/exception/SWTLayerException.java#L41-L50)(String messageDetail)
 
-For Eclipse layer call EclipseLayerException would be used.
+```java
+SWTLayerException exception = new SWTLayerException("Tree Item " + this 
+			    + " has no Tree Item with text " + text);
+exception.addMessageDetail("Tree Item " + this + " has these direct children:");
+for (TreeItem treeItem : getItems(getParent(swtTreeItem).getSWTWidget())){
+	exception.addMessageDetail("  " + treeItem.getText());
+}
+```
+
+For Eclipse layer [EclipseLayerException](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.eclipse/src/org/jboss/reddeer/eclipse/exception/EclipseLayerException.java) can be thrown but just rarely. We suggest to use mainly [SWTLayerException ](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/exception/SWTLayerException.java)
