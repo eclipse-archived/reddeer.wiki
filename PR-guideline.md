@@ -25,10 +25,10 @@ Contribution into RedDeer are made as a standard Pull Requests (PR) which must p
 1. (D) doc issue is created and assigned to developer
 1. (D) once doc/wiki page is created rev_ prefix is added
 1. (DR) doc is reviewed (rev_ prefix is removed)
-1. (DR) <docReviewer>_ prefix is added
+1. (DR) [docReviewer]_ prefix is added
 * if needed it goes back to dev, back to step 2
 1. (DR) issues is closed, comment "PTM" or "Pushed to master" is added
-1. (DR) <docReviewer>_ prefix is removed
+1. (DR) [docReviewer]_ prefix is removed
 
 ##### Legend
 * D - developer/contributor
