@@ -17,7 +17,7 @@ Contribution into RedDeer are made as a standard Pull Requests (PR) which must p
 1. (A) verification job is triggered automatically (see machydra verification job)
   * if you need to execute it later again, just add "retest this please" as a pull request comment
 1. (GK) pull request is reviewed (<gatekeeper>_ prefix is added)
-* if needed pull request goes back to developer (dev_ prefix is addded), back to step 2
+* If needed pull request goes back to developer (dev_ prefix is addded), back to step 2
 1. (GK) pull request is pushed to master and closed (https://github.com/jboss-reddeer/reddeer/commits/master)
 1. <gatekeeper>_ prefix is removed
 
