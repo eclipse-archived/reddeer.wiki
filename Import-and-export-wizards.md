@@ -1,13 +1,13 @@
 ## API / Abstract
-* [WizardDialog](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.jface/src/org/jboss/reddeer/eclipse/jface/wizard/WizardDialog.java) / [TopMenuWizardDialog](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.jface/src/org/jboss/reddeer/eclipse/jface/wizard/TopMenuWizardDialog.java)
+* [WizardDialog](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.jface/src/org/jboss/reddeer/eclipse/jface/wizard/WizardDialog.java) / [TopMenuWizardDialog](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.jface/src/org/jboss/reddeer/eclipse/jface/wizard/TopMenuWizardDialog.java)
 
 ## Implementation
-* [ImportWizardDialog](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.jface/src/org/jboss/reddeer/eclipse/jface/wizard/ImportWizardDialog.java)
-* [ExportWizardDialog](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.jface/src/org/jboss/reddeer/eclipse/jface/wizard/ExportWizardDialog.java)
+* [ImportWizardDialog](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.jface/src/org/jboss/reddeer/eclipse/jface/wizard/ImportWizardDialog.java)
+* [ExportWizardDialog](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.jface/src/org/jboss/reddeer/eclipse/jface/wizard/ExportWizardDialog.java)
 
 ## Test Implementation
-* [ImportWizardDialogTest](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.jface.test/src/org/jboss/reddeer/jface/test/wizard/ImportWizardDialogTest.java)
-* [ExportWizardDialogTest](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.jface.test/src/org/jboss/reddeer/jface/test/wizard/ExportWizardDialogTest.java)
+* [ImportWizardDialogTest](https://github.com/jboss-reddeer/reddeer/blob/master/tests/org.jboss.reddeer.jface.test/src/org/jboss/reddeer/jface/test/wizard/ImportWizardDialogTest.java)
+* [ExportWizardDialogTest](https://github.com/jboss-reddeer/reddeer/blob/master/tests/org.jboss.reddeer.jface.test/src/org/jboss/reddeer/jface/test/wizard/ExportWizardDialogTest.java)
 
 ## Usage
 **Implement Export\Import Wizard Dialog**
