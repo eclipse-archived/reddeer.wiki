@@ -30,7 +30,7 @@ In case default behavior of waiting routines is not sufficient then these constr
 [WaitUntil](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/wait/WaitUntil.java) ([WaitCondition](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/condition/WaitCondition.java) condition,[TimePeriod](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/wait/TimePeriod.java) timeout, boolean throwWaitTimeoutExpiredException); - waits until specified condition is fulfilled with specified timeout. If **throwWaitTimeoutExpiredException** is true and **timeout** expires [WaitTimeoutExpiredException](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/exception/WaitTimeoutExpiredException.java) will be thrown
 
 ## Waiting for exact time period (not recommended)
-To pause test for exact time period use static method sleep(millis) of class [AbstractWait](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/wait/AbstractWait.java). It will put current thread to sleep state for specified time
+To pause test for exact time period use static method sleep(millis) of class [AbstractWait](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/wait/AbstractWait.java). It will put current thread to sleep state for specified time
 
 ### Usage
 Pauses test for 5 seconds
@@ -38,7 +38,7 @@ Pauses test for 5 seconds
 AbstractWait.sleep(5000);
 ```
 ## TimePeriod
-[TimePeriod](https://github.com/jboss-reddeer/reddeer/blob/master/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/wait/TimePeriod.java) enum is used to specify common time periods. There are defined couple of enum values in seconds which should be sufficient enough for each purpose. In case that some special time period value is needed static method TimePeriod.getCustom(timeInSeconds) can be used to create TimePeriod.Custom enum with proper time period
+[TimePeriod](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/wait/TimePeriod.java) enum is used to specify common time periods. There are defined couple of enum values in seconds which should be sufficient enough for each purpose. In case that some special time period value is needed static method TimePeriod.getCustom(timeInSeconds) can be used to create TimePeriod.Custom enum with proper time period
 
 ### Usage
 Creates custom TimePeriod for 10 seconds long time period
