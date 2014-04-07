@@ -9,6 +9,8 @@
 * Implemented browser editor
 * Improved table support
 * Wizard for creating Annotation added 
+* JavaDoc online
+* Improved documentation
 * almost 150 issues/improvements available in total, see [[ more | https://github.com/jboss-reddeer/reddeer/issues?labels=&milestone=8&state=closed ]]
 
 ### 0.4.0 (2013-10-03)
