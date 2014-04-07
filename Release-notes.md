@@ -1,5 +1,16 @@
 # Release notes
 
+### 0.5.0 (2014-04-07)
+* Initial version of RedDeer recorder added
+* Predefined push buttons implementations 
+* Navigator View implemented
+* Editor significantly improved
+* Support for tool items located under editors
+* Implemented browser editor
+* Improved table support
+* Wizard for creating Annotation added 
+* almost 150 issues/improvements available in total, see [[ more | https://github.com/jboss-reddeer/reddeer/issues?labels=&milestone=8&state=closed ]]
+
 ### 0.4.0 (2013-10-03)
 * No SWTBot dependencies in RedDeer 
 * Reference composite API reimplemented
