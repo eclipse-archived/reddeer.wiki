@@ -8,6 +8,7 @@
 * Support for tool items located under editors
 * Implemented browser editor
 * Improved table support
+* Keyboard support implemented
 * Wizard for creating Annotation added 
 * Improved logging and lots of refactoring
 * JavaDoc online
