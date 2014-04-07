@@ -1,6 +1,6 @@
 # Release notes
 
-### 0.5.0 (2014-04-07)
+### 0.5.0 (2014-04-07) - Luna version
 * Initial version of RedDeer recorder added
 * Predefined push buttons implementations 
 * Navigator View implemented
