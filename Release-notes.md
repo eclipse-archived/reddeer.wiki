@@ -11,6 +11,7 @@
 * Keyboard support implemented
 * Wizard for creating Annotation added 
 * Improved logging and lots of refactoring
+* Screenshot and screencast recorder
 * JavaDoc online
 * Improved documentation
 * almost 150 issues/improvements available in total, see [[ more | https://github.com/jboss-reddeer/reddeer/issues?labels=&milestone=8&state=closed ]]
