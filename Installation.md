@@ -2,7 +2,7 @@
 
 In you Eclipse based IDE you can install RedDeer from one of these p2 update sites (Help->Install New Software):
 
-For for last stable version (0.5.0) - for [[Luna | http://www.eclipse.org/luna/ ]]
+For for last stable version (0.5.0) - for Luna
 ```
 http://download.jboss.org/jbosstools/updates/stable/luna/core/reddeer/0.5.0/
 ```
