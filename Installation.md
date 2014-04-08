@@ -2,6 +2,10 @@
 
 In you Eclipse based IDE you can install RedDeer from one of these p2 update sites (Help->Install New Software):
 
+For for last stable version (0.4.0) - for [[Luna | http://www.eclipse.org/luna/ ]]
+```
+http://download.jboss.org/jbosstools/updates/stable/luna/core/reddeer/0.5.0/
+```
 For for last stable version (0.4.0) - for [[Kepler | http://www.eclipse.org/kepler/ ]]
 ```
 http://download.jboss.org/jbosstools/updates/stable/kepler/core/reddeer/0.4.0/
