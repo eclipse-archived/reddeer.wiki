@@ -1,8 +1,8 @@
 2014-04-07 NEWS: RedDeer 0.5.0 (luna version) released!
 
-2013-12-19 NEWS: RedDeer 0.4.1 (kepler service version) released!
+2013-12-19 RedDeer 0.4.1 (kepler service version) released!
 
-2013-10-03 NEWS: RedDeer 0.4.0 (kepler version) released!
+2013-10-03 RedDeer 0.4.0 (kepler version) released!
 
 Red Deer project is extensible framework supporting building automated Eclipse tests. Red Deer provides high level API for comfortable testing of standard Eclipse components and also allows creating and extending own product API to be used in your specific tests either build on RedDeer abstract classes or just only API provided for SWT. For more information see [[User Guide | User-Guide ]] or [[Frequently asked questions | frequently-asked-questions]]
 
