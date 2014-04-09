@@ -1,4 +1,4 @@
-2013-12-07 NEWS: RedDeer 0.5.0 (luna version) released!
+2014-04-07 NEWS: RedDeer 0.5.0 (luna version) released!
 
 2013-12-19 NEWS: RedDeer 0.4.1 (kepler service version) released!
 
