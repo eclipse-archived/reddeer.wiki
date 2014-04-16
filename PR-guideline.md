@@ -9,7 +9,7 @@ Contribution into RedDeer are made as a standard Pull Requests (PR) which must p
 1. Multiple commits in the PR
 1. Not linked PR to the issues
 1. Multi-purpose PR or PR with additional source code re-formatting
-1. commit is missing (fixes #ID) 
+1. Commit message is missing "(fixes #ID)" or similar accepted construction
 
 #### Standard code contribution flow steps
 1. (D) issue is created and assigned to developer (https://github.com/jboss-reddeer/reddeer/issues/)
