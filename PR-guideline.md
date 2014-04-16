@@ -18,7 +18,8 @@ Contribution into RedDeer are made as a standard Pull Requests (PR) which must p
   * if you need to execute it later again, just add "retest this please" as a pull request comment
 1. (GK) pull request is reviewed ([gatekeeper]_ prefix is added)
 * If needed pull request goes back to developer (dev_ prefix is addded), back to step 2
-1. (GK) pull request is pushed to master and closed (https://github.com/jboss-reddeer/reddeer/commits/master)
+1. (GK) pull request is pushed to master (https://github.com/jboss-reddeer/reddeer/commits/master)
+1. (GK) issue is closed, comment "PTM" or "Pushed to master" is added
 1. (GK) [gatekeeper]_ prefix is removed
 
 #### Standard doc contribution flow steps
@@ -27,7 +28,6 @@ Contribution into RedDeer are made as a standard Pull Requests (PR) which must p
 1. (DR) doc is reviewed (rev_ prefix is removed)
 1. (DR) [docReviewer]_ prefix is added
 * if needed it goes back to dev, back to step 2
-1. (DR) issues is closed, comment "PTM" or "Pushed to master" is added
 1. (DR) [docReviewer]_ prefix is removed
 
 ##### Legend
