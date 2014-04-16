@@ -6,6 +6,7 @@
 
 ## Tycho
 | Parameter | Default value | Description | source |
+| ------ | ----------- | ----------- | ----------- |
 | debugPort | disabled | Allows remote debugging on given port | Tycho |
 
 ## JUnit extensions
