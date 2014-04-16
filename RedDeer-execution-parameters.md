@@ -8,7 +8,7 @@
 ### JUnit extensions
 | Parameter | Default value | Type | Description | Source |
 | ------ | ----------- | ----------- | ----------- | ----------- |
-| reddeer.close.shells | true | Closes all shells, if not successful test fails | CloseAllShellsExt |
+| reddeer.close.shells | true | boolean | Closes all shells, if not successful test fails | CloseAllShellsExt |
 
 ### Tycho
 | Parameter | Default value | Type | Description | Source |
