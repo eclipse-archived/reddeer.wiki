@@ -4,7 +4,7 @@
 | logDebug | true | boolean | If true log contains debug and trace messages | ExecutionSettings |
 | pauseFailedTest | true | boolean | When test fails it pauses next execution until return is pressed | ExecutionSettings |
 | recordScreenCast | false | boolean | Record screencast of test execution when true  | RequirementsRunner |
-| relativeScreenshotDirectory | not set | string | Captures screenshot of failed jobs into given directory | 
+| relativeScreenshotDirectory | not set | string | Captures screenshot of failed jobs into given directory | CaptureScreenshot | 
 
 
 ### JUnit extensions
