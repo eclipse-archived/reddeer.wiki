@@ -5,6 +5,7 @@
 | pauseFailedTest | true | When test fails it pauses next execution until return is pressed | ExecutionSettings | recordScreenCast | false | Record screencast of test execution when true  | RequirementsRunner |
 
 ## Tycho
+| Parameter | Default value | Description | source |
 | debugPort | disabled | Allows remote debugging on given port | Tycho |
 
 ## JUnit extensions
