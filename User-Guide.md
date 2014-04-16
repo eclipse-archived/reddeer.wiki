@@ -8,7 +8,7 @@ RedDeer User Guide is under construction now!
 * [[Write minimal requirement extension | Write-minimal-requirement ]]
 * [[Write complex requirement with own schema| Write-complex-requirement-with-own-schema]]
 * [[How to run Red Deer tests in a Jenkins Environment| How-to-run-Red-Deer-tests-in-a-Jenkins-Environment]]
-* [[RedDeer Execution paramters | RedDeer-execution-parameters ]]
+* [[RedDeer Execution parameters | RedDeer-execution-parameters ]]
 
 ## Simplified reference guide
 ### JUnit
