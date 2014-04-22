@@ -2,7 +2,7 @@
 | Parameter | Default value | Type | Description | Source |
 | ------ | ----------- | ----------- | ----------- | ----------- |
 | logDebug | true | boolean | If true log contains debug and trace messages | ExecutionSettings |
-| logMessageFilter | ALL | pipe separated string | filters log messages according to settings. Possible values are debug,dump,error,warn,info,trace,none,all | ExecutionSettings |
+| logMessageFilter | ALL | pipe separated string | filters log messages according to settings. Possible values are ``` debug,dump,error,warn,info,trace,none,all ``` | ExecutionSettings |
 | pauseFailedTest | true | boolean | When test fails it pauses next execution until return is pressed | ExecutionSettings |
 | recordScreenCast | false | boolean | Record screencast of test execution when true  | RequirementsRunner |
 | relativeScreenshotDirectory | not set | string | Captures screenshot of failed jobs into given directory | CaptureScreenshot | 
