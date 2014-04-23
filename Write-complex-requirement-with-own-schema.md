@@ -46,7 +46,7 @@ Let's say you have many configuration options or you want to use the same user r
         xmlns:rd="http://www.jboss.org/NS/Req">
 
         <!-- Import basic RedDeer requirements -->
-        <xs:import namespace="http://www.jboss.org/NS/Req" schemaLocation="RedDeerSchema.xsd" />
+        <xs:import namespace="http://www.jboss.org/NS/Req" schemaLocation="http://cloud.github.com/downloads/jboss-reddeer/reddeer/RedDeerSchema.xsd" />
 
         <!-- Specify user-requirement -->
         <xs:element name="user-requirement" type="user:userRequirementType" substitutionGroup="rd:abstractRequirement">
