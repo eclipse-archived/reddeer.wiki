@@ -80,6 +80,8 @@ This is key API for building functional tests by using RedDeer
 
 ### Test Requirement extensions
 * [Clean Workspace](Test-requirement-Extensions-%28Clean-Workspace%29)
+* Server Requirement extension 
+* Database Requirement extension 
 
 ### RedDeer UI Tooling
 RedDeer provides UI tooling for more comfortable running and generating RedDeer tests and projects
