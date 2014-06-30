@@ -45,4 +45,4 @@ xsi:schemaLocation="http://www.jboss.org/NS/Req http://www.jboss.org/schema/redd
 -Dreddeer.config=/opt/rd-conf/
 ```
 
-For more details you can follow more detailed [[ tutorial article | https://community.jboss.org/wiki/DatabaseSupportInJBossRedDeer ]]
+For more details you can follow more comprehensive tutorial  [[ tutorial article | https://community.jboss.org/wiki/DatabaseSupportInJBossRedDeer ]]
