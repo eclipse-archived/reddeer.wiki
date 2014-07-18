@@ -1,8 +1,8 @@
-Database requirement can help you to utilize external database configuration (like JDBC string, driver location) in your tests. Steps are similar as for general custom requirement extension:
+Database requirement can help you utilize external database configuration (like JDBC string, driver location) in your tests. Steps are similar to the general custom requirement extension:
 
 * annotate tests and utilize requirement and it's configuration
-* create configuration xml file following to xsd template
-* run test with with given reddeer config file
+* create configuration xml file following xsd template
+* run test with given RedDeer configuration file
 
 ## Test class annotation
 ```java
@@ -19,7 +19,7 @@ DatabaseConfiguration cfg = dbRequirement.getConfiguration();
 String jdbc = cfg.getJDBCString();
 ```
 
-## Example of Database configuration config file
+## Example of Database configuration file
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <testrun xmlns="http://www.jboss.org/NS/Req" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -40,9 +40,9 @@ xsi:schemaLocation="http://www.jboss.org/NS/Req http://www.jboss.org/schema/redd
     </requirements>
 </testrun>
 ```
-## Set reddeer configuration location
+## Set location of RedDeer configuration
 ```
 -Dreddeer.config=/opt/rd-conf/
 ```
 
-For more details you can follow more comprehensive tutorial  [[ tutorial article | https://community.jboss.org/wiki/DatabaseSupportInJBossRedDeer ]]
+For more details you can follow more comprehensive [[ tutorial article | https://community.jboss.org/wiki/DatabaseSupportInJBossRedDeer ]]
