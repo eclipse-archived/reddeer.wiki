@@ -26,7 +26,7 @@ Contribution into RedDeer are made as a standard Pull Requests (PR) which must p
 #### Standard doc contribution flow steps
 1. (D) Doc issue is created and assigned to developer
 1. (D) Once doc/wiki page is created/modified rev_ prefix is added. Doc/wiki page is waiting for a review.
-1. (DR) Doc is reviewed (rev_ prefix is replaced by [docReviewer]_ prefix).
+1. (DR) Doc/wiki page is reviewed (rev_ prefix is replaced by [docReviewer]_ prefix).
 1. (DR) If there is still some work to do, [docReviewer]_ prefix is replaced by dev_ prefix. Go back to step 2.
 1. (DR) [docReviewer]_ prefix is removed and issue is closed.
 
