@@ -24,12 +24,11 @@ Contribution into RedDeer are made as a standard Pull Requests (PR) which must p
 1. (GK) [gatekeeper]_ prefix is removed
 
 #### Standard doc contribution flow steps
-1. (D) doc issue is created and assigned to developer
-1. (D) once doc/wiki page is created rev_ prefix is added
-1. (DR) doc is reviewed (rev_ prefix is removed)
-1. (DR) [docReviewer]_ prefix is added
-* if needed it goes back to dev, back to step 2
-1. (DR) [docReviewer]_ prefix is removed
+1. (D) Doc issue is created and assigned to developer
+1. (D) Once doc/wiki page is created/modified rev_ prefix is added. Doc/wiki page is waiting for a review.
+1. (DR) Doc is reviewed (rev_ prefix is replaced by [docReviewer]_ prefix).
+1. (DR) If there is still some work to do, [docReviewer]_ prefix is replaced by dev_ prefix. Go back to step 2.
+1. (DR) [docReviewer]_ prefix is removed and issue is closed.
 
 ##### Legend
 * D - developer/contributor
