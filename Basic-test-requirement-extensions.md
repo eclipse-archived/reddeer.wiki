@@ -29,10 +29,10 @@ public class Tests {
 ```
 This simple example demonstrates cleaning workspace before test cases are executed.
 
-- CleanWorkspaceRequirement
+- OpenPerspectiveRequirement
 
-Similar applies to OpenPerspectiveRequirement. Annotate test class with @OpenPerspective(<perspective-class>) annotation and specified perspective will be opened prior to test case execution.
-By default also Reset perspective command will be called for opened perspective. This can be disabled by setting reset parameter of the @OpenPerspective annotation to false. 
+Similar applies to OpenPerspectiveRequirement. Annotate test class with @OpenPerspective(JavaPerspective.class) annotation and Java perspective will be opened prior to test case execution.
+
 ```java
 package reddeertest;
 		
@@ -50,6 +50,10 @@ public class Tests {
 		//testCase logic
 	}
 }
+```
+By default also Reset perspective command will be called for opened perspective. This can be disabled by setting reset parameter of the @OpenPerspective annotation to false. 
+```java
+@OpenPerspective(value=JavaPerspective.class , reset=false)
 ```
 
 See also [Writing minimal requirement](https://github.com/jboss-reddeer/reddeer/wiki/Write-minimal-requirement), [Requirements page](https://github.com/jboss-reddeer/reddeer/wiki/Requirements) and [Test configuration page](https://github.com/jboss-reddeer/reddeer/wiki/Tests-configuration)
