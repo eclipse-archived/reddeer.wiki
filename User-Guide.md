@@ -17,6 +17,7 @@ This provides runners and configuration support for your functional tests
 * [[Suite | RedDeerSuite]]
 * [[Configurations | Tests-configuration]]
 * [[Running tests | Running-RedDeer-tests]]
+* [[JUnit test extensions | JUnit-test-extensions]]
 
 ### Fundamentals
 This section provides basic understanding of basic building stones of lo-level RedDeer
