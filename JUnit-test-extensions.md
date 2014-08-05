@@ -29,6 +29,6 @@ Disables downloading maven repository indexes at Eclipse startup prior test is r
 `reddeer.disable.maven.download.repo.index.on.startup=false`
 
 ## CloseAllShellsExt
-Closes all opened shells except workbench shell when test is finished. If such a shell is closed finished test will fail but next test will run only workbench shell opened. It's supposed that when test is finished no additional shells should be opened. Can be disabled via setting this system property to false
+Closes all opened shells except workbench shell when test is finished. If such a shell is closed finished test will fail but next test will run with only workbench shell opened. It's supposed that when test is finished no additional shells should be opened. Can be disabled via setting this system property to false
 
 `reddeer.close.shells=false`
