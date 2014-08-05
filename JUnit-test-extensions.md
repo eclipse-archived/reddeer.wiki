@@ -11,5 +11,7 @@
 
 # Usage
 JUnit test extensions are actions automatically invoked before or after each and every test is run. They should replace using JUnit annotations @After and @Before for actions invoked for every test so there is no need to copy these action to every test source code.
+
 JUnit extensions are implemented via [IBeforeTest](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.junit/src/org/jboss/reddeer/junit/extensionpoint/IBeforeTest.java) and [IAfterTest](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.junit/src/org/jboss/reddeer/junit/extensionpoint/IAfterTest.java) extension points defined within [org.jboss.reddeer.junit](https://github.com/jboss-reddeer/reddeer/tree/master/plugins/org.jboss.reddeer.junit) plugin.
-These extension points are implemented within [org.jboss.reddeer.junit.extension](https://github.com/jboss-reddeer/reddeer/tree/master/plugins/org.jboss.reddeer.junit.extension) plugin which is installed by [org.jboss.reddeer.junit.extension.feature](https://github.com/jboss-reddeer/reddeer/tree/master/features/org.jboss.reddeer.junit.extension.feature) feature. This feature is mandatory and has to be installed in order to be able to use JUnit extensions defined in RedDeer
+
+These extension points are implemented within [org.jboss.reddeer.junit.extension](https://github.com/jboss-reddeer/reddeer/tree/master/plugins/org.jboss.reddeer.junit.extension) plugin which is installed by [org.jboss.reddeer.junit.extension.feature](https://github.com/jboss-reddeer/reddeer/tree/master/features/org.jboss.reddeer.junit.extension.feature) feature. This feature is mandatory and has to be installed in order to be able to use JUnit extensions defined in RedDeer.
