@@ -15,3 +15,9 @@ JUnit test extensions are actions automatically invoked before or after each and
 JUnit extensions are implemented via [IBeforeTest](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.junit/src/org/jboss/reddeer/junit/extensionpoint/IBeforeTest.java) and [IAfterTest](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.junit/src/org/jboss/reddeer/junit/extensionpoint/IAfterTest.java) extension points defined within [org.jboss.reddeer.junit](https://github.com/jboss-reddeer/reddeer/tree/master/plugins/org.jboss.reddeer.junit) plugin.
 
 These extension points are implemented within [org.jboss.reddeer.junit.extension](https://github.com/jboss-reddeer/reddeer/tree/master/plugins/org.jboss.reddeer.junit.extension) plugin which is installed by [org.jboss.reddeer.junit.extension.feature](https://github.com/jboss-reddeer/reddeer/tree/master/features/org.jboss.reddeer.junit.extension.feature) feature. This feature is mandatory and has to be installed in order to be able to use JUnit extensions defined in RedDeer.
+
+Each JUnit Extension can be disabled via setting respective system property
+
+## CloseWelcomeScreenExt
+Closes Welcome Screen if opened prior test is run. Can be disabled via setting system property to false
+`reddeer.close.welcome.screen=false`
