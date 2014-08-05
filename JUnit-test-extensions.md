@@ -19,6 +19,16 @@ These extension points are implemented within [org.jboss.reddeer.junit.extension
 Each JUnit Extension can be disabled via setting respective system property
 
 ## CloseWelcomeScreenExt
-Closes Welcome Screen if opened prior test is run. Can be disabled via setting system property to false
+Closes Welcome Screen if opened prior test is run. Can be disabled via setting this system property to false
 
 `reddeer.close.welcome.screen=false`
+
+## DoNotDownloadMavenIndexesExt
+Disables downloading maven repository indexes at Eclipse startup prior test is run. Can be disabled via setting this system property to false
+
+`reddeer.disable.maven.download.repo.index.on.startup=false`
+
+## CloseAllShellsExt
+Closes all opened shells except workbench shell when test is finished. If such a shell is closed finished test will fail but next test will run only workbench shell opened. It's supposed that when test is finished no additional shells should be opened. Can be disabled via setting this system property to false
+
+`reddeer.close.shells=false`
