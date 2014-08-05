@@ -5,9 +5,9 @@
 * [After Test extension point schema definition](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.junit/schema/org.jboss.reddeer.junit.after.test.exsd)
 
 # Implementation(s)
-* [CloseWelcomeScreenExt - Before Test Extension](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.junit.extension/src/org/jboss/reddeer/junit/extension/before/test/impl/CloseWelcomeScreenExt.java)
-* [DoNotDownloadMavenIndexesExt - Before Test Extension](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.junit.extension/src/org/jboss/reddeer/junit/extension/before/test/impl/DoNotDownloadMavenIndexesExt.java)
-* [CloseAllShellsExt - After Test Extension](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.junit.extension/src/org/jboss/reddeer/junit/extension/after/test/impl/CloseAllShellsExt.java)
+* [CloseWelcomeScreenExt](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.junit.extension/src/org/jboss/reddeer/junit/extension/before/test/impl/CloseWelcomeScreenExt.java) - Before Test Extension
+* [DoNotDownloadMavenIndexesExt](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.junit.extension/src/org/jboss/reddeer/junit/extension/before/test/impl/DoNotDownloadMavenIndexesExt.java) - Before Test Extension
+* [CloseAllShellsExt](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.junit.extension/src/org/jboss/reddeer/junit/extension/after/test/impl/CloseAllShellsExt.java) - After Test Extension
 
 # Usage
 JUnit test extensions are actions automatically invoked before or after each and every test is run. They should replace using JUnit annotations @After and @Before for actions invoked for every test so there is no need to copy these action to every test source code.
