@@ -20,4 +20,5 @@ Each JUnit Extension can be disabled via setting respective system property
 
 ## CloseWelcomeScreenExt
 Closes Welcome Screen if opened prior test is run. Can be disabled via setting system property to false
+
 `reddeer.close.welcome.screen=false`
