@@ -1,30 +1,30 @@
-Contribution into RedDeer are made as a standard Pull Requests (PR) which must pass automated verification job and after that is reviewed by one or more RedDeer gatekeepers.
+Contribution into RedDeer is welcomed. Process of merging your changes into RedDeer is done via Pull Requests (PR). Criteria of pushing PR to master consist of passed verification job and reviewing by our gate keepers.
 
 #### Most often issues preventing code from being accepted
-1. Code doesn't fix the problem
-1. Missing tests
-1. Missing javadoc for all public members (except tests)
-1. Duplicate code
-1. Missing issue for the pull request
-1. Multiple commits in the PR
-1. Not linked PR to the issues
-1. Multi-purpose PR or PR with additional source code re-formatting
-1. Commit message is missing "(fixes #ID)" or similar accepted construction
-1. Code doesn't comply with [[ RedDeer Checkstyle settings | https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.common/resources/reddeer_checkstyle.xml ]]
+1. Code doesn't fix the problem.
+1. Missing tests.
+1. Missing javadoc for all public members (except tests).
+1. Duplicate code.
+1. Missing issue for the pull request.
+1. Multiple commits in the PR.
+1. Not linked PR to the issues.
+1. Multi-purpose PR or PR with additional source code re-formatting.
+1. Commit message is missing "(fixes #ID)" or similar accepted construction.
+1. Code doesn't comply with [[ RedDeer Checkstyle settings | https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.common/resources/reddeer_checkstyle.xml ]].
 
 #### Standard code contribution flow steps
-1. (D) issue is created and assigned to developer (https://github.com/jboss-reddeer/reddeer/issues/)
-1. (D) pull request is created/updated and linked to the issues (https://github.com/jboss-reddeer/reddeer/pulls)
-1. (A) verification job is triggered automatically (see machydra verification job)
+1. (D) issue is created and assigned to developer (https://github.com/jboss-reddeer/reddeer/issues/).
+1. (D) pull request is created/updated and linked to the issues (https://github.com/jboss-reddeer/reddeer/pulls).
+1. (A) verification job is triggered automatically (see machydra verification job).
   * if you need to execute it later again, just add "retest this please" as a pull request comment
-1. (GK) pull request is reviewed ([gatekeeper]_ prefix is added)
+1. (GK) pull request is reviewed ([gatekeeper]_ prefix is added).
 * If needed pull request goes back to developer (dev_ prefix is addded), back to step 2
-1. (GK) pull request is pushed to master (https://github.com/jboss-reddeer/reddeer/commits/master)
-1. (GK) issue is closed, comment "PTM" or "Pushed to master" is added
-1. (GK) [gatekeeper]_ prefix is removed
+1. (GK) pull request is pushed to master (https://github.com/jboss-reddeer/reddeer/commits/master).
+1. (GK) issue is closed, comment "PTM" or "Pushed to master" is added.
+1. (GK) [gatekeeper]_ prefix is removed.
 
 #### Standard doc contribution flow steps
-1. (D) Doc issue is created and assigned to developer
+1. (D) Doc issue is created and assigned to developer.
 1. (D) Once doc/wiki page is created/modified rev_ prefix is added. Doc/wiki page is waiting for a review.
 1. (DR) Doc/wiki page is reviewed (rev_ prefix is replaced by [docReviewer]_ prefix).
 1. (DR) If there is still some work to do, [docReviewer]_ prefix is replaced by dev_ prefix. Go back to step 2.
