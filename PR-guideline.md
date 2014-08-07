@@ -1,4 +1,4 @@
-Contribution into RedDeer is welcomed. Process of merging your changes into RedDeer is done via Pull Requests (PR). Criteria of pushing PR to master consist of passed verification job and reviewing by our gate keepers.
+Contributions to RedDeer are welcomed. Submit your changes via a Pull Request (PR). All submitted PRs are automatically tested for verification and passed PRs are then reviewed by our gate keepers before merging.
 
 #### Most often issues preventing code from being accepted
 1. Code doesn't fix the problem.
