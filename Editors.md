@@ -94,7 +94,8 @@ public class TestClass {
     ContentAssistant ca = textEditor.openOpenOnAssistant();
     // choose some proposal
     ca.chooseProposal("Open Declaration");
-    // for selected println, Open Declaration choice opens PrintStream.class class
+    // for selected println, Open Declaration choice opens 
+    // PrintStream.class class
     new TextEditor("PrintStream.class");
   }
 
@@ -116,13 +117,14 @@ public class TestClass {
   public void test(){
     //lets say that MyClass.java contains basic priltln hello world code
     TextEditor textEditor = new TextEditor(MyClass.java);
-    //Change System to Systemx - we will artificially create some validation marker
-    //sice Systemx cannot be resolved
+    //Change System to Systemx - we will artificially create some validation
+    //marker sice Systemx cannot be resolved
     textEditor.setText(textEditor.getText().replace("System", "Systemx"));
     textEditor.save();
     //wait for validation
     AbstractWait.sleep(TimePeriod.SHORT);
-    assertEquals("Systemx cannot be resolved", textEditor.getMarkers().get(0).getText());
+    assertEquals("Systemx cannot be resolved", 
+       textEditor.getMarkers().get(0).getText());
   }
 
 }
