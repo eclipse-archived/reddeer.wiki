@@ -27,7 +27,103 @@ public class TestClass {
 This is the most basic test scenario. This test focuses currently active editor (editor which is currently visible), execute some desired actions and save&close the editor - `close(boolean save)`.
 
 ## QuickFix
-Sorry. Editor capability for quickFix is not yet implemented. As a workaround you can invoke QuickFix shell from Problems View and then use `org.jboss.reddeer.eclipse.ui.ide.QuickFixDialog`.
+All editors extending AbstractEditor can use QuickFix assistant. QuickFix is always invokend using proper key combination. If none is found, QuickFix assistant will fail.
+
+## Usage
+```java
+package test;
+//skipped imports
+@RunWith(RedDeerSuite.class)
+@SuiteClasses(TestClass.class)
+public class TestClass {
+
+	@Test
+	public void test(){
+                TextEditor textEditor = new TextEditor();
+                //lets say that our editor contains JavaClass text
+		textEditor.selectText("JavaClass");
+		ContentAssistant ca = textEditor.openQuickFixContentAssistant();
+		ca.chooseProposal("Rename in file"));
+		....
+	}
+
+}
+```
 
 ## CodeCompletion
-This feature will be introduced in RedDeer 0.5 
+All editors extending AbstractEditor can use code assistant. Code Assist is always invokend using proper key combination. If none is found, code assist will fail.
+
+## Usage
+```java
+package test;
+//skipped imports
+@RunWith(RedDeerSuite.class)
+@SuiteClasses(TestClass.class)
+public class TestClass {
+
+	@Test
+	public void test(){
+                TextEditor textEditor = new TextEditor();
+                //open ContentAssistant
+                ContentAssistant ca = textEditor.openContentAssistant();
+		//choose some proposal
+		ca.chooseProposal("enum");
+	}
+
+}
+```
+
+## OpenOn
+All editors extending AbstractEditor can use OpenOn assistant. OpenOn is always invokend using proper key combination. If none is found, OpenOn assist will fail.
+
+## Usage
+```java
+package test;
+//skipped imports
+@RunWith(RedDeerSuite.class)
+@SuiteClasses(TestClass.class)
+public class TestClass {
+
+	@Test
+	public void test(){
+                //lets say that MyClass.java contains basic priltln hello world code
+                TextEditor textEditor = new TextEditor(MyClass.java);
+                //select println in editor
+		textEditor.selectText("println"); 
+                // open OpenOn assistant
+		ContentAssistant ca = textEditor.openOpenOnAssistant();
+                // choose some proposal
+		ca.chooseProposal("Open Declaration");
+                // for selected println, Open Declaration choice opens PrintStream.class class
+		new TextEditor("PrintStream.class");
+	}
+
+}
+```
+
+## Validation markers
+It's also possible to check validation markers. Also As-You-Type markers are supported.
+
+## Usage
+```java
+package test;
+//skipped imports
+@RunWith(RedDeerSuite.class)
+@SuiteClasses(TestClass.class)
+public class TestClass {
+
+	@Test
+	public void test(){
+                //lets say that MyClass.java contains basic priltln hello world code
+                TextEditor textEditor = new TextEditor(MyClass.java);
+                //Change System to Systemx - we will artificially create some validation marker
+                //sice Systemx cannot be resolved
+		textEditor.setText(textEditor.getText().replace("System", "Systemx"));
+		textEditor.save();
+                //wait for validation
+		AbstractWait.sleep(TimePeriod.SHORT);
+		assertEquals("Systemx cannot be resolved", textEditor.getMarkers().get(0).getText());
+	}
+
+}
+```
