@@ -13,14 +13,14 @@ package test;
 @SuiteClasses(TestClass.class)
 public class TestClass {
 
-	@Test
-	public void test(){
-                //Currently active editor will gain focus
-		new DefaultEditor(); 
-		//some logic here
-                //This will save&close currently active editor
-		new DefaultEditor().close(true); 
-	}
+  @Test
+  public void test(){
+    //Currently active editor will gain focus
+    new DefaultEditor(); 
+    //some logic here
+    //This will save&close currently active editor
+    new DefaultEditor().close(true); 
+  }
 
 }
 ```
@@ -37,15 +37,15 @@ package test;
 @SuiteClasses(TestClass.class)
 public class TestClass {
 
-	@Test
-	public void test(){
-                TextEditor textEditor = new TextEditor();
-                //lets say that our editor contains JavaClass text
-		textEditor.selectText("JavaClass");
-		ContentAssistant ca = textEditor.openQuickFixContentAssistant();
-		ca.chooseProposal("Rename in file"));
-		....
-	}
+  @Test
+  public void test(){
+    TextEditor textEditor = new TextEditor();
+    //lets say that our editor contains JavaClass text
+    textEditor.selectText("JavaClass");
+    ContentAssistant ca = textEditor.openQuickFixContentAssistant();
+    ca.chooseProposal("Rename in file"));
+    ....
+  }
 
 }
 ```
@@ -61,14 +61,14 @@ package test;
 @SuiteClasses(TestClass.class)
 public class TestClass {
 
-	@Test
-	public void test(){
-                TextEditor textEditor = new TextEditor();
-                //open ContentAssistant
-                ContentAssistant ca = textEditor.openContentAssistant();
-		//choose some proposal
-		ca.chooseProposal("enum");
-	}
+  @Test
+  public void test(){
+    TextEditor textEditor = new TextEditor();
+    //open ContentAssistant
+    ContentAssistant ca = textEditor.openContentAssistant();
+    //choose some proposal
+    ca.chooseProposal("enum");
+  }
 
 }
 ```
@@ -84,19 +84,19 @@ package test;
 @SuiteClasses(TestClass.class)
 public class TestClass {
 
-	@Test
-	public void test(){
-                //lets say that MyClass.java contains basic priltln hello world code
-                TextEditor textEditor = new TextEditor(MyClass.java);
-                //select println in editor
-		textEditor.selectText("println"); 
-                // open OpenOn assistant
-		ContentAssistant ca = textEditor.openOpenOnAssistant();
-                // choose some proposal
-		ca.chooseProposal("Open Declaration");
-                // for selected println, Open Declaration choice opens PrintStream.class class
-		new TextEditor("PrintStream.class");
-	}
+  @Test
+  public void test(){
+    //lets say that MyClass.java contains basic priltln hello world code
+    TextEditor textEditor = new TextEditor(MyClass.java);
+    //select println in editor
+    textEditor.selectText("println"); 
+    // open OpenOn assistant
+    ContentAssistant ca = textEditor.openOpenOnAssistant();
+    // choose some proposal
+    ca.chooseProposal("Open Declaration");
+    // for selected println, Open Declaration choice opens PrintStream.class class
+    new TextEditor("PrintStream.class");
+  }
 
 }
 ```
@@ -112,18 +112,18 @@ package test;
 @SuiteClasses(TestClass.class)
 public class TestClass {
 
-	@Test
-	public void test(){
-                //lets say that MyClass.java contains basic priltln hello world code
-                TextEditor textEditor = new TextEditor(MyClass.java);
-                //Change System to Systemx - we will artificially create some validation marker
-                //sice Systemx cannot be resolved
-		textEditor.setText(textEditor.getText().replace("System", "Systemx"));
-		textEditor.save();
-                //wait for validation
-		AbstractWait.sleep(TimePeriod.SHORT);
-		assertEquals("Systemx cannot be resolved", textEditor.getMarkers().get(0).getText());
-	}
+  @Test
+  public void test(){
+    //lets say that MyClass.java contains basic priltln hello world code
+    TextEditor textEditor = new TextEditor(MyClass.java);
+    //Change System to Systemx - we will artificially create some validation marker
+    //sice Systemx cannot be resolved
+    textEditor.setText(textEditor.getText().replace("System", "Systemx"));
+    textEditor.save();
+    //wait for validation
+    AbstractWait.sleep(TimePeriod.SHORT);
+    assertEquals("Systemx cannot be resolved", textEditor.getMarkers().get(0).getText());
+  }
 
 }
 ```
