@@ -1,6 +1,6 @@
 This component represents one ToolBar. Due to some restrictions, implementation is separated to two classes: DefaultToolBar and ViewToolBar.
 
-Note, that there is basically nothing to do with ToolBars except using it as ReferencedComposite for searching for ToolItems inside desired ToolBar.
+Note, that there is basically nothing to do with ToolBars except using it as ReferencedComposite for searching for [ToolItems](ToolItem) inside desired ToolBar.
 
 ## API / Abstract
 * ToolBar / AbstractToolBar
