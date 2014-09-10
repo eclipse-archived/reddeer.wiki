@@ -1,4 +1,4 @@
-2014-09-07 RedDeer 0.6.0 (luna version) released!
+2014-09-10 RedDeer 0.6.0 (luna version) released!
 
 2014-04-07 RedDeer 0.5.0 (luna version) released!
 
