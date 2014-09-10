@@ -1,0 +1,107 @@
+# Release notes
+
+### 0.6.0 (2014-09-10) - version for Luna
+* Added filter possibilities to ProblemsView
+* EJB Wizard support added
+* Quickfix, OpenOn and validation markers support for editor
+* Ability to select text in styled text
+* Support for Content Assist
+* Server requirement extension support
+* Drop Down Toolbar Item click support
+* Refactored Graphiti EditPart Implementation
+* Improved Preference Dialog and Pages API
+* Implemented support for ExpandableComposite
+* Connection profiles support for generic JDBC type implemented
+* Added support for submenu in graphiti context menu
+* many others https://github.com/jboss-reddeer/reddeer/issues?q=milestone%3A0.6.0 
+
+### 0.5.0 (2014-04-07) - version for Luna
+* Initial version of RedDeer recorder added
+* Predefined push buttons implementations 
+* Navigator View implemented
+* Editor significantly improved
+* Support for tool items located under editors
+* Implemented browser editor
+* Improved table support
+* Keyboard support implemented
+* Wizard for creating Annotation added 
+* Improved logging and lots of refactoring
+* Screenshot and screencast recorder
+* JavaDoc online
+* Improved documentation
+* almost 150 issues/improvements available in total, see [[ more | https://github.com/jboss-reddeer/reddeer/issues?labels=&milestone=8&state=closed ]]
+
+### 0.4.0 (2013-10-03)
+* No SWTBot dependencies in RedDeer 
+* Reference composite API reimplemented
+* Table implementation
+* UIForms support added
+* Almost Widgets reimplemented/improved
+* UI Wizards icons update
+* Optional Waits support
+* No log4j dependencies in RedDeer
+* Userguide improvements
+* Codebase tree structure 
+* more than 100 issues/improvements available, see [[ more | https://github.com/jboss-reddeer/reddeer/issues?labels=&milestone=5&page=1&state=closed ]]
+
+### 0.3.1 (Service version for Kepler, 2013-05-07 )
+* Unable to locate LabeledText when an icon is present bug
+* Set focus to view when instantiated if it's open enhancement
+* Opening preference dialog takes more time than expected bug
+* Implicit focus is set and error logged when no control in opened view has a focus enhancement blocker
+
+### 0.3 (2013-05-07) - version for Kepler
+* Migration to Kepler
+* Remove SWTBot Dependency from Views enhancement
+* Improved logging without multiple log4jxml and ability to enable debug messages added enhancement
+
+### 0.2 (2013-05-07) - version for Juno
+* Added support for composite widget approach 
+* Create new plugin with basic requirements (clean workspace, open perspective, ...) 
+* RedDeer Project wizard is available 
+* Added possibility to check table item 
+* Added TableHasRows condition 
+* Added possibility to choose table row according to column index and name 
+* Added constructor for LabeledText within group 
+* Added DefaultTree/DefaultTreeItem. Previous implementations: ShellTree(Item)/ViewTree(Item) are now deprecated 
+* RedDeer source feature is available on update site 
+* Added support for List widget in SWT layer 
+* BrowserView implementation 
+* StyledText widget implementation without SWTBot dependencies 
+* Abstract Editor implementation without SWTBot dependencies 
+* Text reimplementation without SWTBot dependencies 
+* Project Explorer View implementation 
+* Wizard API supporting dynamic pages reimplementation 
+* Added implicit conditions on Workbench layer 
+* Added implicit conditions on SWT layer 
+* Added implicit conditions on Eclipse layer 
+* Added possibility to select Tool item in any shell 
+* Support for Eclipse Forms 
+* [[ Many bug fixes | https://github.com/jboss-reddeer/reddeer/issues?labels=bug&milestone=4&page=1&state=closed ]]
+
+For complete list of resolved issues click [[ here | https://github.com/jboss-reddeer/reddeer/issues?labels=&milestone=4&page=1&state=closed ]]
+
+### Released versions
+### 0.1 (2012-12-03)
+* Command menus support added
+* Table implementation added
+* ViewToolBar, WorkbenchToolbar and ToolItem support added
+* OutlineView added
+* JavaPerspective added
+* DataTools Connection profiles support added
+* Target platform changed to 4.2.1
+* many others https://github.com/jboss-reddeer/reddeer/commits/stable
+
+### 0.0.2 (2012-10-04)
+* ImportWizardDialog implemented
+* ConsoleView implemented
+* ErrorLog implemented
+
+### 0.0.1 (2012-09-27)
+* Initial wait conditions added
+* Initial JUnit layer with XML configuration added
+* SWTLayer - Browser, Button, CLabel, Combo, Label, Menu, Shell, Text, Tree implementation addd
+* JFACE - Basic Wizard and Preference page implementation added
+* Workbench - Basic View implementation added
+* Basic regex lookup implementation added
+* Eclipse - NewJavaProjectWizard, PackageExplorer,ProblemsView, LogView,ServersView,NewRuntimeWizard added
