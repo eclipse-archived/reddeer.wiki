@@ -13,7 +13,7 @@
 * Implemented support for ExpandableComposite
 * Connection profiles support for generic JDBC type implemented
 * Added support for submenu in graphiti context menu
-* over 200 issues resolved, see [ here | https://github.com/jboss-reddeer/reddeer/issues?q=milestone%3A0.6.0 ]
+* over 200 issues resolved, see [[ here | https://github.com/jboss-reddeer/reddeer/issues?q=milestone%3A0.6.0 ]]
 
 ### 0.5.0 (2014-04-07) - version for Luna
 * Initial version of RedDeer recorder added
