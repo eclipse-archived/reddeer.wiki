@@ -6,6 +6,12 @@ For for last stable version (0.6.0) - for Luna
 ```
 http://download.jboss.org/jbosstools/updates/stable/luna/core/reddeer/0.6.0/
 ```
+http://download.jboss.org/jbosstools/updates/stable/juno/core/reddeer/0.2.0/
+```
+For last nightly development version built from master (0.6.0-SNAPSHOT) - for Luna
+```
+
+## Older versions
 
 For for last stable version (0.5.0) - for Luna
 ```
@@ -16,10 +22,6 @@ For for last stable version (0.4.0) - for [[Kepler | http://www.eclipse.org/kepl
 http://download.jboss.org/jbosstools/updates/stable/kepler/core/reddeer/0.4.0/
 ```
 For for last stable version (0.2.0) - for [[Juno | http://www.eclipse.org/juno/ ]] 
-```
-http://download.jboss.org/jbosstools/updates/stable/juno/core/reddeer/0.2.0/
-```
-For last nightly development version built from master (0.6.0-SNAPSHOT) - for Luna
 ```
 http://download.jboss.org/jbosstools/builds/staging/RedDeer_master/all/repo/
 ```
