@@ -6,7 +6,7 @@ For for last stable version (0.6.0) - for Luna
 ```
 http://download.jboss.org/jbosstools/updates/stable/luna/core/reddeer/0.6.0/
 ```
-For last nightly development version built from master (0.6.0-SNAPSHOT) - for Luna
+For last nightly development version built from master (0.7.0-SNAPSHOT) - for Luna
 ```
 http://download.jboss.org/jbosstools/builds/staging/RedDeer_master/all/repo/
 ```
