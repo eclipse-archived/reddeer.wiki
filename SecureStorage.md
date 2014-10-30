@@ -4,7 +4,7 @@ Red Deer supports handling Secure Storage dialogs. Current implementation allow 
 
 If you want to disable secure storage dialog, use _StoragePreferencePage_ to do it. It requires opening a Workbench preference dialog first to handle storage preferences. To disable secure storage use following chunk of code:
 
-`WorkbenchPreferenceDialog preferenceDialog = new WorkbenchPreferenceDialog();
+{WorkbenchPreferenceDialog preferenceDialog = new WorkbenchPreferenceDialog();
 
 StoragePreferencePage storagePage = new StoragePreferencePage();
 
@@ -20,4 +20,4 @@ for (TableItem item: storagePage.getMasterPasswordProviders()) {
 
 storagePage.apply();
 
-preferenceDialog.ok();`
+preferenceDialog.ok();}
