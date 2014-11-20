@@ -7,6 +7,7 @@
 # Implementation(s)
 * [CloseWelcomeScreenExt](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.junit.extension/src/org/jboss/reddeer/junit/extension/before/test/impl/CloseWelcomeScreenExt.java) - Before Test Extension
 * [DoNotDownloadMavenIndexesExt](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.junit.extension/src/org/jboss/reddeer/junit/extension/before/test/impl/DoNotDownloadMavenIndexesExt.java) - Before Test Extension
+* [SetOpenAssociatedPerspectiveExt](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.junit.extension/src/org/jboss/reddeer/junit/extension/before/test/impl/SetOpenAssociatedPerspectiveExt.java) - Before Test Extension
 * [CloseAllShellsExt](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.junit.extension/src/org/jboss/reddeer/junit/extension/after/test/impl/CloseAllShellsExt.java) - After Test Extension
 
 # Usage
@@ -28,6 +29,10 @@ Disables downloading maven repository indexes at Eclipse startup prior test is r
 
 `reddeer.disable.maven.download.repo.index.on.startup=false`
 
+## SetOpenAssociatedPerspectiveExt
+Sets Open Associated Perspective behavior. By default it disables opening of associated perspective when project is created
+
+`reddeer.set.open.associated.perspective=[prompt|always|never]`
 ## CloseAllShellsExt
 Closes all opened shells except workbench shell when test is finished. If such a shell is closed finished test will fail but next test will run with only workbench shell opened. It's supposed that when test is finished no additional shells should be opened. Can be disabled via setting this system property to false
 
