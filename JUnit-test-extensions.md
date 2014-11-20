@@ -30,9 +30,10 @@ Disables downloading maven repository indexes at Eclipse startup prior test is r
 `reddeer.disable.maven.download.repo.index.on.startup=false`
 
 ## SetOpenAssociatedPerspectiveExt
-Sets Open Associated Perspective behavior. By default it disables opening of associated perspective when project is created
+Sets Open Associated Perspective behavior. By default it disables opening of associated perspective when project is created. Requested behavior can be accomplished by setting this system property to appropriate value
 
 `reddeer.set.open.associated.perspective=[prompt|always|never]`
+
 ## CloseAllShellsExt
 Closes all opened shells except workbench shell when test is finished. If such a shell is closed finished test will fail but next test will run with only workbench shell opened. It's supposed that when test is finished no additional shells should be opened. Can be disabled via setting this system property to false
 
