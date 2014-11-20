@@ -11,11 +11,11 @@
 ### JUnit extensions
 | Parameter | Default value | Type | Description | Source |
 | ------ | ----------- | ----------- | ----------- | ----------- |
-| reddeer.config | undefined | String | Sets directory containing RedDeer requirement configuration(s) |
+| reddeer.config | undefined | string | Sets directory containing RedDeer requirement configuration(s) |
 | reddeer.close.shells | true | boolean | Closes all shells, if not successful test fails | CloseAllShellsExt |
 | reddeer.close.welcome.screen | true | boolean | Closes welcome screen if true | CloseWelcomeScreenExt |
 | reddeer.disable.maven.download.repo.index.on.startup | true | boolean | Disables downloading maven repository when set to true | DoNotDownloadMavenIndexesExt |
-| reddeer.set.open.associated.perspective | never | String | Controls behavior of opening of associated perspective when project is created | SetOpenAssociatedPerspectiveExt |
+| reddeer.set.open.associated.perspective | never | string | Controls behavior of opening of associated perspective when project is created | SetOpenAssociatedPerspectiveExt |
 
 ### Tycho
 | Parameter | Default value | Type | Description | Source |
