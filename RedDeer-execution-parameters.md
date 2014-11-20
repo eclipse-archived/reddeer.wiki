@@ -11,7 +11,7 @@
 ### JUnit extensions
 | Parameter | Default value | Type | Description | Source |
 | ------ | ----------- | ----------- | ----------- | ----------- |
-| reddeer.config | undefined | string | Sets directory containing RedDeer requirement configuration(s) |
+| reddeer.config | undefined | String | Sets directory containing RedDeer requirement configuration(s) |
 | reddeer.close.shells | true | boolean | Closes all shells, if not successful test fails | CloseAllShellsExt |
 | reddeer.close.welcome.screen | true | boolean | Closes welcome screen if true | CloseWelcomeScreenExt |
 | reddeer.disable.maven.download.repo.index.on.startup | true | boolean | Disables downloading maven repository when set to true | DoNotDownloadMavenIndexesExt |
