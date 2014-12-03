@@ -15,7 +15,7 @@ It will disable Eclipse to check for updates after Eclipse start up and therefor
 
 #### Usage with Maven Tycho
 
-Just set Tycho parameter ```appArgLine``` accordingly:
+Just set Tycho parameter ```appArgLine``` accordingly to supply -pluginCustomization command line argument properly set:
 ```xml
 <build>
     <plugins>
@@ -25,7 +25,7 @@ Just set Tycho parameter ```appArgLine``` accordingly:
              <artifactId>tycho-surefire-plugin</artifactId>
              <configuration>
                  ...
-                 <appArgLine>-pluginCustomization ${basedir}/../pluginCustomization.ini</appArgLine>
+                 <appArgLine>-pluginCustomization ${basedir}/pluginCustomization.ini</appArgLine>
                  ...
              </configuration>
              ...
