@@ -14,3 +14,23 @@ org.eclipse.ui.workbench/PLUGINS_NOT_ACTIVATED_ON_STARTUP=org.eclipse.equinox.p2
 It will disable Eclipse to check for updates after Eclipse start up and therefore Updates available shell will not be displayed and will not steal focus from workbench shell
 
 #### Usage with Maven Tycho
+
+Just set Tycho parameter ```appArgLine``` accordingly:
+```xml
+<build>
+    <plugins>
+        ...
+        <plugin>
+            <groupId>org.eclipse.tycho</groupId>
+             <artifactId>tycho-surefire-plugin</artifactId>
+             <configuration>
+                 ...
+                 <appArgLine>-pluginCustomization ${basedir}/../pluginCustomization.ini</appArgLine>
+                 ...
+             </configuration>
+             ...
+        </plugin>
+        ...
+    </plugins>
+</build>
+```
