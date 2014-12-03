@@ -1,2 +1,0 @@
-**Installing Red Deer**
-
