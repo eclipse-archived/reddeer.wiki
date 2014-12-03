@@ -1,6 +1,6 @@
 **Installing Red Deer**
 
-_Note that the URLs and version numbers included in these instructions will change as bew versions of Red Deer become available._
+_Note that the URLs and version numbers included in these instructions will change as new versions of Red Deer become available._
 
 Prerequisites: 
 * You will need git (http://git-scm.com) and maven (http://maven.apache.org/) (and Java) to be installed before you install Red Deer.
