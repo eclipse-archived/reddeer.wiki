@@ -94,3 +94,4 @@ RedDeer provides UI tooling for more comfortable running and generating RedDeer 
 ### Other topics
 * [[Howto build RedDeer  | Building-RedDeer]]
 * [[Debugging RedDeer | Debugging-RedDeer ]]
+* [[Set plugin property prior Eclipse start | Set-plugin-property-prior-Eclipse start]]
