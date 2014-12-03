@@ -92,5 +92,5 @@ RedDeer provides UI tooling for more comfortable running and generating RedDeer 
 * [[RedDeer Runner | RedDeer-Runner]]
 
 ### Other topics
-* [[Howto build RedDeer  | Building]]
+* [[Howto build RedDeer  | Building-RedDeer]]
 * [[Debugging RedDeer | Debugging-RedDeer ]]
