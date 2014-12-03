@@ -1,4 +1,4 @@
-Sometimes it's useful to set Eclipse plugin preference prior Eclipse start. For this purpose Eclipse command line argument **-pluginCustomization** can be used. This command line argument has to point to properties file within file system where are specified all Eclipse plugin preference to be set for started Eclipse instance.
+Sometimes it's useful to set Eclipse plugin preference prior Eclipse start. For this purpose Eclipse command line argument **-pluginCustomization** can be used. This command line argument has to point to properties file within file system where are specified all Eclipse plugin preferences to be set for started Eclipse instance.
 
 Usage:```-pluginCustomization <properties file location>```
 
