@@ -15,7 +15,7 @@ It will disable Eclipse to check for updates after Eclipse start up and therefor
 
 #### Usage with Maven Tycho
 
-Just set Tycho parameter ```appArgLine``` accordingly to supply -pluginCustomization command line argument properly set:
+Just set Tycho parameter ```appArgLine``` accordingly to provide ```-pluginCustomization``` command line argument properly set:
 ```xml
 <build>
     <plugins>
