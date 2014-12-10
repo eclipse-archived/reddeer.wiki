@@ -20,8 +20,9 @@ Contributions to RedDeer are welcomed. Submit your changes via a Pull Request (P
 1. (GK) pull request is reviewed ([gatekeeper]_ prefix is added).
 * If needed pull request goes back to developer (dev_ prefix is addded), back to step 2
 1. (GK) pull request is pushed to master (https://github.com/jboss-reddeer/reddeer/commits/master).
-1. (GK) issue is closed, comment "PTM" or "Pushed to master" is added.
+1. (GK) if issue iissue is closed but not , comment "PTM" or "Pushed to master" is added.
 1. (GK) [gatekeeper]_ prefix is removed.
+1. (D|GK) Whoever closes issue without applying PR must add clarification comment why closing
 
 #### Standard doc contribution flow steps
 1. (D) Doc issue is created and assigned to developer.
