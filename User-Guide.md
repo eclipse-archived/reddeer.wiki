@@ -88,6 +88,7 @@ This is key API for building functional tests by using RedDeer
 
 ### RedDeer UI Tooling
 RedDeer provides UI tooling for more comfortable running and generating RedDeer tests and projects
+* [[Extension of Project | Extension-of-Project]]
 * [[RedDeer Project Wizard | RedDeer-Project-Wizard]]
 * [[RedDeer Runner | RedDeer-Runner]]
 
