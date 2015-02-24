@@ -80,6 +80,7 @@ This is key API for building functional tests by using RedDeer
 * [[SecureStorage]]
 
 * [[Editors]]
+* [[Extension of Project | Extension-of-Project]]
 
 ### Test Requirement extensions
 * [Basic-test-requirement-extensions](Basic-test-requirement-extensions) (Clean workspace, Open perspective)
@@ -93,6 +94,5 @@ RedDeer provides UI tooling for more comfortable running and generating RedDeer 
 
 ### Other topics
 * [[Debugging RedDeer | Debugging-RedDeer ]]
-* [[Extension of Project | Extension-of-Project]]
 * [[Howto build RedDeer  | Building-RedDeer]]
 * [[Set plugin preference prior Eclipse start | Set-plugin-preference-prior-Eclipse-start]]
