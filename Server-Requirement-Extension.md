@@ -7,9 +7,13 @@ class MyServerTest {
      ServerRequirement requirement;
 
      @Test
-     public void testServerDeploy {
-         //todo
-     }
+     protected String testServerAdapter() {
+          //e.g. you can get the name of the server as follows             
+          requirement.getServerNameLabelText(requirement.getConfig());
+
+          ... 
+          //perform tests
+     } 
 }
 ```
 
