@@ -17,7 +17,7 @@ class MyServerTest {
 }
 ```
 
-## Example of Database configuration file
+## Example of Server configuration file
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <testrun 
