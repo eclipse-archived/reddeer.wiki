@@ -84,7 +84,7 @@ This is key API for building functional tests by using RedDeer
 
 ### Test Requirement extensions
 * [Basic-test-requirement-extensions](Basic-test-requirement-extensions) (Clean workspace, Open perspective)
-* Server Requirement extension 
+* [[ Server Requirement extension | https://github.com/jboss-reddeer/reddeer/wiki/Server-Requirement-Extension ]]
 * [[ Database Requirement extension | https://github.com/jboss-reddeer/reddeer/wiki/Database-Requirement-Extension ]]
 
 ### RedDeer UI Tooling
