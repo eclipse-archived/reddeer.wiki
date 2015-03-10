@@ -6,9 +6,11 @@ class MyServerTest {
      @InjectRequirement
      ServerRequirement dbRequirement;
 
-@Test
-public void testServerDeploy {
-//todo
+     @Test
+     public void testServerDeploy {
+         //todo
+     }
+}
 ```
 
 ## Set location of RedDeer configuration
