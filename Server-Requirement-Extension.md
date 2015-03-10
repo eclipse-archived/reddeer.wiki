@@ -4,7 +4,7 @@
 @RunWith(RedDeerSuite.class)
 class MyServerTest {
      @InjectRequirement
-     ServerRequirement dbRequirement;
+     ServerRequirement requirement;
 
      @Test
      public void testServerDeploy {
