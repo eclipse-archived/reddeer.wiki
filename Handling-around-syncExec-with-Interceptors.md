@@ -9,7 +9,7 @@ Possible usage might be:
 Implementing own interceptor is easy as implementing single interface ISyncInterceptor in this case
 ```java
 
-	class TestInterceptor implements ISyncInterceptor {
+	class MyInterceptor implements ISyncInterceptor {
 
 		@Override
 		public void beforeSyncOp() {
@@ -24,6 +24,33 @@ Implementing own interceptor is easy as implementing single interface ISyncInter
 
 Code in beforeSyncOp is by default in you curren (working) thread. But you can call also code in UI thread by calling Display.syncExec(). You don't have to be worry about infinite loop there as interceptors are not called from interceptors itself. If you need to analyze your interceptor code by another interceptor you just need to execute it outside interceptor and use proper interceptor to analyze it or multiple of them. 
 
+Once you have implemented your interceptor you just need to register it by SyncInterceptorManager()
 
+```java
+SyncInterceptorManager sim = SyncInterceptorManager.getInstance();
+sim.register("myInterceptor", new MyInterceptor());
+```
 
+That's it.
 
+Anytime you want you can unregistr it by calling unregister method();
+```java
+sim.unregister("myInterceptor");
+```
+
+You can also register multiple interceptors if you want by calling register method multiple times
+```java
+sim.register("myInterceptor1", new MyInterceptor1());
+sim.register("myInterceptor2", new MyInterceptor2());
+```
+
+You can also unregister all registered interceptors (even those you didn't register) by calling unregisterAll() method
+```
+sim.unregisterAll();
+```
+
+You might want to handle your interceptor from commandline for purpose of configuration or disabling/enabling from outer environment. In that case I suggest to implement your own property that can be read by return System.getProperty();
+```
+boolean enabled = System.getProperty("myInterceptorEnabled", true);
+if (enabled) sim.register("myInterceptor", new MyInterceptor());
+```
