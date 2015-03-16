@@ -1,5 +1,59 @@
 # Release notes
 
+### 0.7.0 (2015-03-16) - version for Luna
+* Add isActive method for View  
+* Create WorkbenchHandler (View + Editor handler) 
+* Get Tree header text  
+* Use wait condition also when getting warnings  
+* Add debug information in case view is not found  
+* Fix warnings during building reddeer project  
+* AbstractExplorerItem doesnt provide diagnostic info when exception is thrown  
+* Project Facets property page  
+* Allow custom wait time on wizard finish  
+* Extend RedDeer launcher so that setting of RD properties is easier  
+* Create File Association preferences page  
+* Modify AbstractExplorerItem to allow implement its own descendant  
+* Add condition to check if project exists  
+* Capture screenshot when requirement fails  
+* Create annotation @RunIf for conditional test execution  
+* Add logging to content assist  
+* Close all editors fails when there's no editor 
+* Improve waiting when deleting projects  
+* Create extension to disable automatic updates  
+* Refactor usage of deprecated constructors. 
+* Log thrown exception from test immediately  
+* Enhance Table API and implementation  
+* Enhance problem view  
+* Add possibility to disable automatic updates shell 
+* Add possibility to delete with custom timeout  
+* Add condition waiting for constructor to finish successfully  
+* Improve logging in Servers view  
+* Add logging to workbench plugin  
+* Add ToolItem to WidgetResolver  
+* Fix screenshot file naming and location  bug 
+* Refactor packages for WorkbenchPreferenceDialog and PreferencePages  
+* Improve TreeItemNotFound exception logging  
+* Add condition to check if project contains project item  
+* Extension to set Opening associated perspective behavior  
+* Add constructor to AbstractEditor to allow locate editor by class  
+* Add possibility to manage view containing project from project itself  
+* Implement AbstractExplorerItem containing logic common for Project and ProjectItem  
+* Refactor DefaulttreeItem to comply to default constructors  
+* Add method getTitle() to workbench part  
+* Secure Storage support implemented  
+* Possibility to filter validation markers  
+* PreferencePage should make sure that shell is opened  
+* Created wait condition for validation markers  
+* AnnotationsFinder should also find annotations of super classes  
+* Implement not implemented methods in ServerModule   
+* Add method setCursorPosition to TextEditor  
+* View methods should expect the same prerequisites  
+* Initial Red Deer product  
+* Maximize and restore logs added to WorkbenchShell 
+* AbstractWidget provided and Widget implementations updated  
+* Widget constructors reduced only to the necessary constructors 
+* Support for STEP type log message  
+
 ### 0.6.0 (2014-09-10) - version for Luna
 * Added filter possibilities to ProblemsView
 * EJB Wizard support added
