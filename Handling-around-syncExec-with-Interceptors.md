@@ -6,19 +6,24 @@ Possible usage might be:
 * additional
 * etc. 
 
-Implementing own interceptor is easy as implementing single interface ISyncInterceptor in this case
+Implementing own interceptor is easy as implementing single interface ISyncInterceptor in this case. Let's implement simple interceptor for performance and ui responsiveness diagnostic. 
 ```java
 
 class MyInterceptor implements ISyncInterceptor {
 
+  long start = 0;
+  long opTime = 0;
+
   @Override
   public void beforeSyncOp() {
-    log.info("Test interceptor before code performed");
+   begin = System.currentTimeMillis();
   }
 
   @Override
   public void afterSyncOp() {
-    log.info("Test interceptor after code performed");
+    opTime = System.currentTimeMillis() - start;
+    log.debug("Operation took " + end - begin + "ms");
+    Math.max(maxOpTime,opTime); // maxTime can be somewhere in testClass
   }
 }
 ```
