@@ -53,6 +53,7 @@
 * AbstractWidget provided and Widget implementations updated  
 * Widget constructors reduced only to the necessary constructors 
 * Support for STEP type log message  
+* over 140 issues resolved, see [[ here | https://github.com/jboss-reddeer/reddeer/issues?q=milestone%3A0.7.0 ]]
 
 ### 0.6.0 (2014-09-10) - version for Luna
 * Added filter possibilities to ProblemsView
