@@ -1,6 +1,6 @@
 # Release notes
 
-### 0.7.0 (2015-03-16) - version for Luna
+### 0.7.0 (2015-03-17) - version for Luna
 * Add isActive method for View  
 * Create WorkbenchHandler (View + Editor handler) 
 * Get Tree header text  
