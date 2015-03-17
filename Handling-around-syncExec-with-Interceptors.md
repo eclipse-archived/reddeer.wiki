@@ -3,7 +3,7 @@ There might be various reasons why you would like to be able to inject some code
 Possible usage might be:
 * bug diagnostic
 * performance diagnostic
-* additional
+* additional logging
 * etc. 
 
 Implementing own interceptor is easy as implementing single interface ISyncInterceptor in this case. Let's implement simple interceptor for performance and ui responsiveness diagnostic. 
