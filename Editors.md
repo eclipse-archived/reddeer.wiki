@@ -1,9 +1,10 @@
 ## Api/Abstract
-The main interface to interact with editors in RedDeer is `Editor` from `org.jboss.reddeer.workbench.editor` plugin. Whenever you implement new editor, this is the interface to begin with.
+The main interface to interact with editors in RedDeer is `Editor` from `org.jboss.reddeer.workbench.api` plugin. Whenever you implement new editor, this is the interface to begin with.
 
 ## Implementation
-* `DefaultEditor` is the most basic implementation of editors in RedDeer is `DefaultEditor`. This class should be used, whenever you need nothing more than basic operations (open, close, save, check whether is editor dirty, ...)
-* `TextEditor` is extension of `DefaultEditor` and on top of it provides basic text operations (for version 0.4 there are just few methods to operate with text, but this will improve with RedDeer 0.5). This class should in general be used with eclipse editors implementing `ITextEditor`.
+* `DefaultEditor` is the most basic implementation of editors in RedDeer. This class should be used, whenever you need nothing more than basic operations (open, close, save, check whether is editor dirty, content assist, ...)
+* `TextEditor` is extension of `DefaultEditor` and on top of it provides text operations for searching, selecting and altering text within this editor. This class should in general be used with eclipse editors implementing `ITextEditor`.
+* `BrowserEditor`, from plugin `org.jboss.reddeer.eclipse` is extension of AbstractEditor and is used for instances of `org.eclipse.ui.internal.browser.WebBrowserEditor`. It provides standard browser operations as forward, reload, change url, ...
 
 ## Usage
 ```java
