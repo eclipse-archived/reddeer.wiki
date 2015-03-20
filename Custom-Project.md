@@ -32,4 +32,4 @@ MavenProject mavenProject = new ProjectExplorer().getProject(projectName, MavenP
 maven.updateDependencies();
 ```
 
-Advantage of this approach is that if the project you are trying to get does not contain required nature, you will not be able to get such project and EclipseLayerException is going to be thrown with message to warn you that project does not contain required nature. It makes it easier to find issues with project natures much sooner.
+Advantage of this approach is that if the project you are trying to get does not contain required nature, you will not be able to get such project. EclipseLayerException is going to be thrown with message to warn you that project does not contain required nature. It makes it easier to find issues with project natures much sooner and you can be fully sure that the project has a specific nature.
