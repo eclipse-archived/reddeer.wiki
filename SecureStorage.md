@@ -5,7 +5,8 @@ Red Deer supports handling Secure Storage dialogs. Current implementation allow 
 
 To disable secure storage use following chunk of code:
 ```java
-    WorkbenchPreferenceDialog preferenceDialog = new WorkbenchPreferenceDialog();
+    WorkbenchPreferenceDialog preferenceDialog = 
+      new WorkbenchPreferenceDialog();
     StoragePreferencePage storagePage = new StoragePreferencePage();
     preferenceDialog.open();
     preferenceDialog.select(storagePage);
