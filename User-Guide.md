@@ -79,8 +79,8 @@ This is key API for building functional tests by using RedDeer
 * [[Database Connection Profiles]]
 * [[SecureStorage]]
 
+* [[Custom Project | Custom-Project]]
 * [[Editors]]
-* [[Extension of Project | Extension-of-Project]]
 
 ### Test Requirement extensions
 * [Basic-test-requirement-extensions](Basic-test-requirement-extensions) (Clean workspace, Open perspective)
