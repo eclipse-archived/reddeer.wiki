@@ -8,11 +8,14 @@ To disable secure storage use following chunk of code:
     WorkbenchPreferenceDialog preferenceDialog = 
       new WorkbenchPreferenceDialog();
     StoragePreferencePage storagePage = new StoragePreferencePage();
+
     preferenceDialog.open();
+
     preferenceDialog.select(storagePage);
     for (TableItem item: storagePage.getMasterPasswordProviders()) {
         item.setChecked(enabled);
     }
+
     storagePage.apply();
     preferenceDialog.ok();
 ```
