@@ -26,7 +26,7 @@ public class MavenProject extends AbstractProject {
 }
 ```
 
-Once MavenProject class exists, it is possible to get such projects via Project explorer view:
+Once MavenProject class exists, it is possible to get such projects via Project explorer view and update its dependencies as needed:
 ```java
 MavenProject mavenProject = new ProjectExplorer().getProject(projectName, MavenProject.class);
 maven.updateDependencies();
