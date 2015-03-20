@@ -23,8 +23,6 @@ public class MavenProject extends AbstractProject {
 	public void updateDependencies() {
 		...
 	}
-	
-	...
 }
 ```
 
