@@ -7,7 +7,7 @@ Project generalProject = new ProjectExplorer().getProject(projectName);
 In some occasions it's desired to add additional functionality to a specific project. One of those cases could be having a maven project where user wants to update dependencies of a project. To accomplish this it is required to extend _AbstractProject_ class containing abstract method _getNatureIds()_. General project does not have any nature, but specific projects (Java, Maven etc.) contains specific natures. 
 
 ### Create Maven project
-To create Maven project containing additional function to update project dependencies and to update maven dependencies for a specific project it's required to create MavenProject at first:
+To create Maven project containing additional feature to update project dependencies for a specific project it's required to create MavenProject at first:
 ```java
 public class MavenProject extends AbstractProject {
 
