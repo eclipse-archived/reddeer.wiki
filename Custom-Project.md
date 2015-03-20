@@ -4,7 +4,15 @@ RedDeer allows you to get and work with a new Project, which is accessible via P
 Project generalProject = new ProjectExplorer().getProject(projectName);
 ```
 
-In some occasions it's desired to add additional functionality to general project. One of those cases could be having a maven project where user wants to update dependencies of a project. To accomplish this it is required to extend _org.jboss.reddeer.eclipse.core.resources.AbstractProject_ class containing abstract method getNatureIds. General project does not have any nature, but specific projects (Java, Maven etc.) contains specific natures. Once you implement your own specific project class and add methods which are available only for such project containing the nature, you can be sure that once you get such project via API, it's correct. Imagine, we have implemented _MavenProject_ class and now we want to update dependencies for a specific project:
+In some occasions it's desired to add additional functionality to general project. One of those cases could be having a maven project where user wants to update dependencies of a project. To accomplish this it is required to extend _org.jboss.reddeer.eclipse.core.resources.AbstractProject_ class containing abstract method _getNatureIds()_. General project does not have any nature, but specific projects (Java, Maven etc.) contains specific natures. 
+
+### Create Maven project
+To create Maven project containing additional function to update project dependencies and to update maven dependencies for a specific project it's required to create MavenProject at first:
+```java
+
+```
+
+Once MavenProject class exists, it is possible to get such projects via Project explorer view:
 ```java
 MavenProject mavenProject = new ProjectExplorer().getProject(projectName, MavenProject.class);
 maven.updateDependencies();
