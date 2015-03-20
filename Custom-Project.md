@@ -9,7 +9,6 @@ In some occasions it's desired to add additional functionality to general projec
 ### Create Maven project
 To create Maven project containing additional function to update project dependencies and to update maven dependencies for a specific project it's required to create MavenProject at first:
 ```java
-...
 public class MavenProject extends AbstractProject {
 
 	public MavenProject(TreeItem item) {
