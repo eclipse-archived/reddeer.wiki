@@ -7,7 +7,7 @@ Note, that there is basically nothing to do with ToolBars except using it as Ref
 
 ## Implementations
 ### DefaultToolBar
-This class should be used for  all tool bars except View tool bars. It contains set of all constructors including ```public DefaultToolBar(ReferencedComposite rc, int index)``` for searching inside of some composite (for example Editor or whole WorkbenchShell).
+This class should be used for  all toolbars except View toolbars. It contains set of all constructors including ```public DefaultToolBar(ReferencedComposite rc, int index)``` for searching inside of some composite (for example Editor or whole WorkbenchShell).
 
 ### ViewToolBar
 This class should be used if you want to access ViewToolBar ([eclipse documentation](http://help.eclipse.org/luna/index.jsp?topic=%2Forg.eclipse.platform.doc.user%2Freference%2Fref-4.htm)).
