@@ -3,24 +3,20 @@
 
 ## Implementations
 ### DefaultToolItem
-This class could be used for any ToolItem. It contains whole set of constructors to provide enough power to find any ToolItem you need. For more info see [Usage](##Usage).
+This class could be used for any ToolItem. It contains whole set of constructors to provide enough power to find any ToolItem you need. For more info see [Usage](##Usage). Constructors without `ReferencedComposite` parameter are looking for ToolItem inside currently active View, Editor or Shell (when there is other `Shell` than `WorkbenchShell` active).
+
+Note, that for accessing ToolItems located in main toolbar, one must use constructor with `ReferencedComposite` parameter and use `WorkbenchShell` for it as it's shown in [Usage](##Usage)
 ### ViewToolItem
-This class is specialization of DefaultToolItem. This class is searching for ToolItem inside currently active and focused [ViewToolBar](ToolBar). If there is no active View, exception is thrown.
+This class is deprecated in RedDeer version 0.7. Now, for accessing view's items, it's enough to use `DefaultToolItem` and it looks in currently active View.
 ## Usage
 ### DefaultToolItem
-**Look up ToolItem with tooltip "New" inside Workbench**
+**Look up ToolItem with tooltip "Open Console" in Console View**
 ```java
-ToolItem toolItem = new DefaultToolItem(new WorkbenchShell(), "New");
+new ConsoleView().open();
+ToolItem toolItem = new DefaultToolItem("Open Console");
 ```
 **Look up second ToolItem inside Workbench matching regular expression "Run.*"**
 ```
 ToolItem toolItem = new DefaultToolItem(new WorkbenchShell(), 1,
 				new WithTooltipTextMatcher(new RegexMatcher("Run.*")));
-```
-### ViewToolItem
-**Look up tool item with tooltip "Sort" in Outline view**
-```java
-View outlineView = new OutlineView();
-outlineView.open();
-ToolItem toolItem = new ViewToolItem("Sort");
 ```
