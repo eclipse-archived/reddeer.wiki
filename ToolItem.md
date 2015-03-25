@@ -5,7 +5,7 @@
 ### DefaultToolItem
 This class could be used for any ToolItem. It contains whole set of constructors to provide enough power to find any ToolItem you need. For more info see [Usage](##Usage).
 ### ViewToolItem
-This class is specialization of DefaultToolItem. This class is searching for ToolItem inside currently active and focused [ViewToolBar](ToolBar). If there is no acitve View, exception is thrown.
+This class is specialization of DefaultToolItem. This class is searching for ToolItem inside currently active and focused [ViewToolBar](ToolBar). If there is no active View, exception is thrown.
 ## Usage
 ### DefaultToolItem
 **Look up ToolItem with tooltip "New" inside Workbench**
