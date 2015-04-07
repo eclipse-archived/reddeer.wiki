@@ -17,7 +17,7 @@ Contributions to RedDeer are welcomed. Submit your changes via a Pull Request (P
 1. (D) pull request is created/updated and linked to the issues (https://github.com/jboss-reddeer/reddeer/pulls).
 1. (A) verification job is triggered automatically (see machydra verification job).
   * if you need to execute it later again, just add "retest this please" as a pull request comment
-1. (A) when verification job is ok then add rev_ prefix
+1. (D) when verification job is ok then add rev_ prefix
 1. (GK) pull request is reviewed ([gatekeeper]_ prefix is added).
 * If needed pull request goes back to developer prefix is removed, back to step 2
 1. (GK) pull request is pushed to master (https://github.com/jboss-reddeer/reddeer/commits/master).
