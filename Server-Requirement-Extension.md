@@ -18,7 +18,7 @@ import org.jboss.reddeer.requirements.server.apache.tomcat.ServerRequirement;
 import org.jboss.reddeer.requirements.server.apache.tomcat.ServerRequirement.ApacheTomcatServer;
 import org.junit.Test;
 import org.junit.runner.RunWith;
-import org.jboss.reddeer.requirements.server.ServerReqState;;
+import org.jboss.reddeer.requirements.server.ServerReqState;
 
 
 @RunWith(RedDeerSuite.class)
