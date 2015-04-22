@@ -4,17 +4,7 @@
 The Jenkins job configuration must enable VNC by selecting this Build Environment variable: "Run Xvnc during build"
 
 ##Maven Options Specific to Red Deer
-If you want to change any of the default Red Deer properties for your test, you must set them in the maven goal definition. The Red Deer properties and their default values are:
-
-* logDebug, true
-* pauseFailedTest, false
-* logMessageFilter, ALL
-* reddeer.close.welcome.screen, true
-* reddeer.close.shells, true
-* reddeer.disable.maven.download.repo.index.on.startup, true
-* captureScreenshot, true
-* recordScreenCast, false
-* relativeScreenshotDirectory, null (change this to move the screenshot directory)
+If you want to change any of the default Red Deer properties for your test, you must set them in the maven goal definition. For Red Deer properties and their default values you can check this [[ page | https://github.com/jboss-reddeer/reddeer/wiki/RedDeer-execution-parameters ]]
 
 For example:  -DrecordScreenCast=false
 
