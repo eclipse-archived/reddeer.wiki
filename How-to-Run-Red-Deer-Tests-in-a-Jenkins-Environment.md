@@ -19,6 +19,8 @@ By default, Red Deer creates a DEBUG level log whenever a test is run. The log i
 
 You can view this log through the console output for Jenkins jobs.
 
+Check more for logging and debugging [[ here | https://github.com/jboss-reddeer/reddeer/wiki/Debugging-RedDeer ]]
+
 ###Automatic Screenshots for Failed Tests
 
 As is the case with debug logging, screenshot saving for failed tests is enabled by default by Red Deer. What happens is that when a Red Deer test fails, at the point of failure a screenshot is taken and stored for you. The screenshot illustrates the state of the UI when the test failure occured. By default, Red Deer saves the screenshot files in the “target/screenshot” directory. You can select the directory into which Red Deer will save the screenshot files by setting this JVM argument: relativeScreenshotDirectory  
