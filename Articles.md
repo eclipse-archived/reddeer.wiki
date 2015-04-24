@@ -5,3 +5,5 @@ This section references RedDeer articles outside RedDeer User Guide and this wik
 * [[ The Red Deer Recorder | http://java.dzone.com/articles/red-deer-recorder ]]
 * [[ Database Support in JBoss RedDeer | https://community.jboss.org/wiki/DatabaseSupportInJBossRedDeer ]]
 * [[ How Red Deer Helps you to Debug Failed Tests | http://swqetesting.blogspot.com/2014/07/if-bad-things-happen-to-good-automated.html ]]
+* [[ Application Server Requirements In RedDeer | https://developer.jboss.org/wiki/ApplicationServerRequirementsInRedDeerTestingFramework ]]
+* [[ Writing RedDeer JUnit Test Extensions | https://developer.jboss.org/wiki/WritingRedDeerJUnitTestExtensions ]]
