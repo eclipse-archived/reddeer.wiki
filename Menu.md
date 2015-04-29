@@ -24,6 +24,7 @@ shellMenu.select();
 ```
 ### ToolItemMenu
 Each MenuItem can have its drop-down menu, which in RedDeer can be accessed through ToolItemMenu.
+
 [[img/ShellMenu.png]]
 
 **Trigger Toolbar Search -> File Search**
@@ -37,7 +38,9 @@ toolItemMenu.select();
 
 ### ViewMenu
 Each View in Eclipse can have its own menu. This is accessible through triangle near minimize/maximize buttons as it is shown in this picture:
+
 [[img/ViewMenu.png]]
+
 To access this menu in RedDeer, one has to use ViewMenu class.
 **Set Working sets as top element in Project Explorer**
 ```java
