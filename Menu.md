@@ -4,7 +4,8 @@
 ## Implementation(s)
 * ContextMenu
 * ShellMenu
-* ToolBarMenu
+* ToolItemMenu
+* ViewMenu
 
 ## Usage
 ### ContextMenu
@@ -21,13 +22,29 @@ contextMenu.select();
 Menu shellMenu = new ShellMenu("Window", "Preferences");
 shellMenu.select();
 ```
-### ToolbarMenu
+### ToolItemMenu
+Each MenuItem can have its drop-down menu, which in RedDeer can be accessed through ToolItemMenu.
 [[img/ShellMenu.png]]
-
-* Note: There is not support for nested toolbar menus yet 
 
 **Trigger Toolbar Search -> File Search**
 ```java
-Menu toolbarMenu = new ToolbarMenu("Search","File Search");
-toolbarMenu.select();
+//Obtain Search ToolItem.
+ToolItem searchToolItem = new DefaultToolItem(new WorkbenchShell(), "Search");
+//Obtain its menu.
+Menu toolItemMenu = new ToolItemMenu("File Search");
+toolItemMenu.select();
+```
+
+### ViewMenu
+Each View in Eclipse can have its own menu. This is accessible through triangle near minimize/maximize buttons as it is shown in this picture:
+[[img/ViewMenu.png]]
+To access this menu in RedDeer, one has to use ViewMenu class.
+**Set Working sets as top element in Project Explorer**
+```java
+//Make sure project explorer is open and active.
+ProjectExplorer pExplorer = new ProjectExplorer();
+pExplorer.open();
+//Obtain desired menu and select it.
+Menu viewMenu = new ViewMenu("Top Level Elements", "Working Sets");
+viewMenu.select();
 ```
