@@ -42,7 +42,9 @@ Each View in Eclipse can have its own menu. This is accessible through triangle 
 [[img/ViewMenu.png]]
 
 To access this menu in RedDeer, one has to use ViewMenu class.
+
 **Set Working sets as top element in Project Explorer**
+
 ```java
 //Make sure project explorer is open and active.
 ProjectExplorer pExplorer = new ProjectExplorer();
