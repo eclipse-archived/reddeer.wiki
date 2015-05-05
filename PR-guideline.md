@@ -27,9 +27,9 @@ Contributions to RedDeer are welcomed. Submit your changes via a Pull Request (P
 
 #### Standard doc contribution flow steps
 1. (D) Doc issue is created and assigned to developer.
-1. (D) Once doc/wiki page is created/modified rev_ prefix is added. Doc/wiki page is waiting for a review.
-1. (DR) Doc/wiki page is reviewed (rev_ prefix is replaced by [docReviewer]_ prefix).
-1. (DR) If there is still some work to do, [docReviewer]_ prefix is replaced by dev_ prefix. Go back to step 2.
+1. (D) Once doc/wiki page is created/modified review_required label is added. Doc/wiki page is waiting for a review.
+1. (DR) Doc/wiki page is reviewed ([docReviewer]_ prefix is added).
+1. (DR) If there is still some work to do, [docReviewer]_ prefix and review_required label are removed. Go back to step 2.
 1. (DR) [docReviewer]_ prefix is removed and issue is closed.
 
 ##### Legend
