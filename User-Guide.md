@@ -20,7 +20,7 @@ This provides runners and configuration support for your functional tests
 * [[JUnit test extensions | JUnit-test-extensions]]
 
 ### Fundamentals
-This section provides basic understanding of basic building stones of lo-level RedDeer
+This section provides basic understanding of basic building stones of low-level RedDeer
 * [[ Matchers | Matchers ]]
 * [[ Conditions | Conditions ]]
 * [[ Exceptions | Exceptions ]]
