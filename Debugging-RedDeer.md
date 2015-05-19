@@ -17,12 +17,6 @@ DEBUG [thread][class] Some additional debug information
 
 INFO [thread][class] Log message-n+1
 ```
-## Disable debug log 
-Debug log is enabled by default. When you don't want to see debug and trace messages in your log you can disable it by setting vm variable _logDebug_ to false either in eclipse or as a part of your mvn command.
-```
-mvn clean verify -DlogDebug=false
-```
-Then after test restart you should not see debug messages anymore.
 
 ## Pause failing test
 Sometimes you know there are failing test but you would like to check IDE state when such test fails. There is an option for it. Just add _pauseFailedTest=true_ into your VMarguments in Eclispe or mvn command line so for example you can run you test like this
