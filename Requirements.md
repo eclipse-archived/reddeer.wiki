@@ -85,7 +85,7 @@ public class UserTest {
 #### Requirement Fulfilling Class
 This is how you access the parameters of the declared annotation.
 ```java
-public class UserRequirement implements Requirement&lt;User&gt; {
+public class UserRequirement implements Requirement<User> {
 
 	@Retention(RetentionPolicy.RUNTIME)
 	@Target(ElementType.TYPE)
@@ -140,19 +140,19 @@ You probably do not want to hard-code some database information into your Java c
 
 #### Configuration file
 ```xml
-&lt;?xml version="1.0" encoding="UTF-8"?>
-    &lt;testrun
+<?xml version="1.0" encoding="UTF-8"?>
+    <testrun
         xmlns="http://www.jboss.org/NS/Req"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xsi:schemaLocation="http://www.jboss.org/NS/Req RedDeerRequirements.xsd">
 
-        &lt;requirements>
-                &lt;requirement class="org.jboss.reddeer.junit.configuration.simple.UserRequirement" name="userRequirement">
-                        &lt;property key="name" value="USERS_ADMINISTRATION" />
-                        &lt;property key="ip" value="127.0.0.1" />
-                &lt;/requirement>
-        &lt;/requirements>
-    &lt;/testrun>
+        <requirements>
+                <requirement class="org.jboss.reddeer.junit.configuration.simple.UserRequirement" name="userRequirement">
+                        <property key="name" value="USERS_ADMINISTRATION" />
+                        <property key="ip" value="127.0.0.1" />
+                </requirement>
+        </requirements>
+    </testrun>
 ```
 
 #### Requirement usage
@@ -171,7 +171,7 @@ public class UserTest {
 #### Requirement Fulfilling Code
 Since it is possible to use requirements without any configuration, you need to let Red Deer know that you'd like to use property based config by implementing the PropertyConfiguration interface.
 ```java
-public class UserRequirement implements Requirement&lt;User&gt;, PropertyConfiguration{
+public class UserRequirement implements Requirement<User>, PropertyConfiguration{
 
 	@Retention(RetentionPolicy.RUNTIME)
 	@Target(ElementType.TYPE)
@@ -223,56 +223,56 @@ Let's say you have many configuration options or you want to use the same user r
 
 #### Configuration File
 ```xml
-&lt;?xml version="1.0" encoding="UTF-8"?>
-&lt;testrun 
+<?xml version="1.0" encoding="UTF-8"?>
+<testrun 
 	xmlns="http://www.jboss.org/NS/Req" 
 	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
 	xmlns:user="http://www.jboss.org/NS/user-schema"
 	xsi:schemaLocation="http://www.jboss.org/NS/Req RedDeerRequirements.xsd http://www.jboss.org/NS/user-schema user-schema.xsd">
 
-	&lt;requirements>
-		&lt;user:user-requirement name="user-requirement">
-			&lt;user:db-name>USERS_ADMINISTRATION</user:db-name>
-			&lt;user:ip>127.0.0.1</user:ip>
-			&lt;user:port>1111</user:port>
-		&lt;/user:user-requirement>
-	&lt;/requirements>
-&lt;/testrun>
+	<requirements>
+		<user:user-requirement name="user-requirement">
+			<user:db-name>USERS_ADMINISTRATION</user:db-name>
+			<user:ip>127.0.0.1</user:ip>
+			<user:port>1111</user:port>
+		</user:user-requirement>
+	</requirements>
+</testrun>
 ```
 
 #### XSD schema (user-schema.xsd)
 ```xml
-&lt;?xml version="1.0" encoding="UTF-8"?>
-&lt;xs:schema
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema
         xmlns:xs="http://www.w3.org/2001/XMLSchema"
         elementFormDefault="qualified"
         targetNamespace="http://www.jboss.org/NS/user-schema"
         xmlns:user="http://www.jboss.org/NS/user-schema"
         xmlns:rd="http://www.jboss.org/NS/Req">
 
-        &lt;!-- Import basic RedDeer requirements -->
-        &lt;xs:import namespace="http://www.jboss.org/NS/Req" schemaLocation="RedDeerSchema.xsd" />
+        <!-- Import basic RedDeer requirements -->
+        <xs:import namespace="http://www.jboss.org/NS/Req" schemaLocation="RedDeerSchema.xsd" />
 
-        &lt;!-- Specify user-requirement -->
-        &lt;xs:element name="user-requirement" type="user:userRequirementType" substitutionGroup="rd:abstractRequirement">
-                &lt;xs:annotation>
-                        &lt;xs:documentation>Specifies all data needed to create a user in the database</xs:documentation>
+        <!-- Specify user-requirement -->
+        <xs:element name="user-requirement" type="user:userRequirementType" substitutionGroup="rd:abstractRequirement">
+                <xs:annotation>
+                        <xs:documentation>Specifies all data needed to create a user in the database</xs:documentation>
                 </xs:annotation>
         </xs:element>
 
-        &lt;!-- type for user-requirement -->
-        &lt;xs:complexType name="userRequirementType">
-                &lt;xs:complexContent>
-                        &lt;xs:extension base="rd:abstractRequirementType">
-                                &lt;xs:sequence>
-                                        &lt;xs:element name="db-name" type="xs:string" minOccurs="1" maxOccurs="1"/>
-                                        &lt;xs:element name="ip" type="xs:string" minOccurs="1" maxOccurs="1"/>
-                                        &lt;xs:element name="port" type="xs:string" minOccurs="1" maxOccurs="1"/>
-                                &lt;/xs:sequence>
-                        &lt;/xs:extension>
-                &lt;/xs:complexContent>
-        &lt;/xs:complexType>
-&lt;/xs:schema>
+        <!-- type for user-requirement -->
+        <xs:complexType name="userRequirementType">
+                <xs:complexContent>
+                       <xs:extension base="rd:abstractRequirementType">
+                               <xs:sequence>
+                                        <xs:element name="db-name" type="xs:string" minOccurs="1" maxOccurs="1"/>
+                                        <xs:element name="ip" type="xs:string" minOccurs="1" maxOccurs="1"/>
+                                        <xs:element name="port" type="xs:string" minOccurs="1" maxOccurs="1"/>
+                                </xs:sequence>
+                        </xs:extension>
+                </xs:complexContent>
+        </xs:complexType>
+</xs:schema>
 ```
 
 #### Requirement Usage
@@ -377,20 +377,20 @@ You need to access user's password (defined in the XML configuration file) in yo
 
 #### Configuration file
 ```xml
-    &lt;?xml version="1.0" encoding="UTF-8"?>
-    &lt;testrun
+    <?xml version="1.0" encoding="UTF-8"?>
+    <testrun
         xmlns="http://www.jboss.org/NS/Req"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xsi:schemaLocation="http://www.jboss.org/NS/Req RedDeerSchema.xsd">
 
-        &lt;requirements>
-                &lt;requirement class="org.jboss.reddeer.wiki.user.db.password.UserRequirement" name="userRequirement">
-			&lt;property key="name" value="USERS_ADMINISTRATION" />
-			&lt;property key="ip" value="127.0.0.1" />
-			&lt;property key="password" value="abc123" />
-		&lt;/requirement>
-        &lt;/requirements>
-    &lt;/testrun>
+        <requirements>
+                <requirement class="org.jboss.reddeer.wiki.user.db.password.UserRequirement" name="userRequirement">
+			<property key="name" value="USERS_ADMINISTRATION" />
+			<property key="ip" value="127.0.0.1" />
+			<property key="password" value="abc123" />
+		</requirement>
+        </requirements>
+    </testrun>
 ```
 
 #### Requirement Usage
