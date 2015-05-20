@@ -139,7 +139,7 @@ This approach makes use of a simple, property based, configuration in a Red Deer
 You probably do not want to hard-code some database information into your Java code. Instead, you can put that information into a Red Deer configuration file:
 
 #### Configuration file
-```java
+```xml
 &lt;?xml version="1.0" encoding="UTF-8"?>
     &lt;testrun
         xmlns="http://www.jboss.org/NS/Req"
@@ -222,7 +222,7 @@ This approach is intended to be used mainly if you provide your requirements for
 Let's say you have many configuration options or you want to use the same user requirements in several configuration files. You can create a simple XSD schema and read it using JAXB annotations all within a Red Deer configuration file:
 
 #### Configuration File
-```java
+```xml
 &lt;?xml version="1.0" encoding="UTF-8"?>
 &lt;testrun 
 	xmlns="http://www.jboss.org/NS/Req" 
@@ -241,7 +241,7 @@ Let's say you have many configuration options or you want to use the same user r
 ```
 
 #### XSD schema (user-schema.xsd)
-```java
+```xml
 &lt;?xml version="1.0" encoding="UTF-8"?>
 &lt;xs:schema
         xmlns:xs="http://www.w3.org/2001/XMLSchema"
@@ -376,7 +376,7 @@ It is also possible to inject the whole Requirement instance into the test class
 You need to access user's password (defined in the XML configuration file) in your test. You can inject the whole UserRequirement instance into the test's property and access all data that the requirement exposes.  
 
 #### Configuration file
-```java
+```xml
     &lt;?xml version="1.0" encoding="UTF-8"?>
     &lt;testrun
         xmlns="http://www.jboss.org/NS/Req"
