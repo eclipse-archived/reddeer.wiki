@@ -60,7 +60,7 @@ public class AdminUserRequirement implements Requirement<AdminUser> {
 }
 ```
 
-[example source](https://github.com/jboss-reddeer/reddeer/tree/master/plugins/org.jboss.reddeer.examples/src/org/jboss/reddeer/junit/annotation/simple)
+[source code](https://github.com/jboss-reddeer/reddeer/tree/master/plugins/org.jboss.reddeer.examples/src/org/jboss/reddeer/junit/annotation/simple)
 
 ***
 
@@ -110,7 +110,7 @@ public class UserRequirement implements Requirement<User> {
 }
 ```
 
-[example source](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.examples/src/org/jboss/reddeer/junit/annotation/advanced)
+[source code](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.examples/src/org/jboss/reddeer/junit/annotation/advanced)
 
 ***
 
@@ -204,7 +204,7 @@ public class UserRequirement implements Requirement<User>, PropertyConfiguration
 }
 ```
 
-[example source](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.examples/src/org/jboss/reddeer/junit/configuration/simple/)
+[source code](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.examples/src/org/jboss/reddeer/junit/configuration/simple/)
 
 ***
 
@@ -367,7 +367,7 @@ public class UserRequirement implements Requirement<User>, CustomConfiguration<U
 }
 ```
 
-[example source](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.examples/src/org/jboss/reddeer/junit/configuration/advanced)
+[source code](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.examples/src/org/jboss/reddeer/junit/configuration/advanced)
 
 ## Accessing XML configuration from within test class
 It is also possible to inject the whole Requirement instance into the test class so that you are able to access the configuration defined in the XML file. 
@@ -462,4 +462,4 @@ public class UserRequirement implements Requirement<User>, PropertyConfiguration
 }
 ```
 
-[example source](https://github.com/jboss-reddeer/reddeer/tree/master/plugins/org.jboss.reddeer.examples/src/org/jboss/reddeer/junit/injection)
+[source code](https://github.com/jboss-reddeer/reddeer/tree/master/plugins/org.jboss.reddeer.examples/src/org/jboss/reddeer/junit/injection)
