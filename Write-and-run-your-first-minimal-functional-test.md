@@ -26,7 +26,7 @@ After the empty project is created by the wizard, you can define a package and c
 ### Step 4 - Add the Test Class Source Code
 Here's the code for a minimal functional test. The test will verify that the eclipse configuration is not empty. 
 
-´´´java
+```java
 package com.example.redhat.qe;
 
 import static org.junit.Assert.assertFalse;
@@ -54,7 +54,7 @@ public class SimpleTest {
 		}
 	}
 }
-´´´
+```
 After you save the test's source file, you can run the test.
 
 ### Step 5 - Run the Test
