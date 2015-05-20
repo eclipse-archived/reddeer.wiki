@@ -25,42 +25,68 @@ Let's say you have a test that requires a database admin user account to be defi
 This is how you declare the requirement that admin user has to be present in the database:
 
 ```java
+package org.jboss.reddeer.snippet.test;
+
+import org.jboss.reddeer.junit.runner.RedDeerSuite;
+import org.jboss.reddeer.snippet.requirement.AdminUserRequirement.AdminUser;
+import org.junit.Test;
+import org.junit.runner.RunWith;
+
 @RunWith(RedDeerSuite.class)
 @AdminUser
 public class AdminUserTest {
-        @Test
-        public void test(){
-        }
+       
+	@Test
+    public void test(){
+		// test admin user
+	}
 }
+
 ```
+[source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/test/AdminUserTest.java)
+
 
 #### Requirement Fulfilling Class
 This is how you create a class for fulfilling the declared requirement (the annotation needs to be an inner member of the class implementing Requirement interface)
 ```java
-public class AdminUserRequirement implements Requirement<AdminUser> {
+package org.jboss.reddeer.snippet.requirement;
 
-        @Retention(RetentionPolicy.RUNTIME)
-        @Target(ElementType.TYPE)
-        public @interface AdminUser {
-        }
+import java.lang.annotation.Annotation;
+import java.lang.annotation.ElementType;
+import java.lang.annotation.Retention;
+import java.lang.annotation.RetentionPolicy;
+import java.lang.annotation.Target;
 
-        public boolean canFulfill() {
-                // return true if you can connect to the database
-                return true;
-        }
+import org.jboss.reddeer.junit.requirement.Requirement;
 
-        public void fulfill() {
-                // create an admin user in the database if it does not exist yet
-        }
+public class AdminUserRequirement implements Requirement {
 
-        @Override
-        public void setDeclaration(AdminUser declaration) {
-                // no need to access the annotation
-        }
+    @Retention(RetentionPolicy.RUNTIME)
+    @Target(ElementType.TYPE)
+    public @interface AdminUser {
+    }
+
+	public void setDeclaration(Annotation declaration) {
+		// no need to access the annotation
+	}
+
+	public boolean canFulfill() {
+		 // return true if it is possible to connect to database, false otherwise
+        return true;
+	}
+
+	public void fulfill() {
+		// create an admin user in the database if admin user does not exists
+		
+	}
+
+	public void cleanUp() {
+		// perform clean up
+	}
 }
 ```
+[source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/requirement/AdminUserRequirement.java)
 
-[source code](https://github.com/jboss-reddeer/reddeer/tree/master/plugins/org.jboss.reddeer.examples/src/org/jboss/reddeer/junit/annotation/simple)
 
 ***
 
@@ -74,19 +100,37 @@ If you do not want a special requirement for each database user you can create a
 #### Requirement usage
 This is how you declare the requirement that a user with name ''admin'' has to be present in the database:
 ```java
+package org.jboss.reddeer.snippet.test;
+
+import org.jboss.reddeer.junit.runner.RedDeerSuite;
+import org.jboss.reddeer.snippet.requirement.UserRequirement.User;
+import org.junit.Test;
+import org.junit.runner.RunWith;
+
 @RunWith(RedDeerSuite.class)
-@User(name="admin")
+@User(name = "admin")
 public class UserTest {
-        @Test
-        public void test(){
-        }
+	
+	@Test
+	public void test() {
+	}
 }
 ```
+[source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/test/UserTest.java)
+
 #### Requirement Fulfilling Class
 This is how you access the parameters of the declared annotation.
 ```java
-public class UserRequirement implements Requirement<User> {
+package org.jboss.reddeer.snippet.requirement;
 
+import java.lang.annotation.ElementType;
+import java.lang.annotation.Retention;
+import java.lang.annotation.RetentionPolicy;
+import java.lang.annotation.Target;
+import org.jboss.reddeer.junit.requirement.Requirement;
+
+public class UserRequirement implements Requirement<UserRequirement.User> {
+	
 	@Retention(RetentionPolicy.RUNTIME)
 	@Target(ElementType.TYPE)
 	public @interface User {
@@ -101,7 +145,13 @@ public class UserRequirement implements Requirement<User> {
 	}
 
 	public void fulfill() {
-		// create an admin user in the database if it does not exist yet
+		System.out.println("Fulfilling reuirement User with name: "
+				+ user.name());
+		// create an user in the database if user does not exist
+	}
+
+	public void cleanUp() {
+		// perform clean up
 	}
 
 	public void setDeclaration(User user) {
@@ -109,8 +159,8 @@ public class UserRequirement implements Requirement<User> {
 	}
 }
 ```
+[source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/requirement/UserRequirement.java)
 
-[source code](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.examples/src/org/jboss/reddeer/junit/annotation/advanced)
 
 ***
 
@@ -141,19 +191,23 @@ You probably do not want to hard-code some database information into your Java c
 #### Configuration file
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-    <testrun
-        xmlns="http://www.jboss.org/NS/Req"
-        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-        xsi:schemaLocation="http://www.jboss.org/NS/Req RedDeerRequirements.xsd">
+<testrun 
+	xmlns="http://www.jboss.org/NS/Req" 
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:server="http://www.jboss.org/NS/ServerReq"
+	xsi:schemaLocation="http://www.jboss.org/NS/Req http://www.jboss.org/schema/reddeer/RedDeerSchema.xsd">
 
-        <requirements>
-                <requirement class="org.jboss.reddeer.junit.configuration.simple.UserRequirement" name="userRequirement">
-                        <property key="name" value="USERS_ADMINISTRATION" />
-                        <property key="ip" value="127.0.0.1" />
-                </requirement>
-        </requirements>
-    </testrun>
+	<requirements>
+		<requirement class="org.jboss.reddeer.snippet.requirement.simple.UserRequirement"
+			name="userRequirement">
+			<property key="name" value="USERS_ADMINISTRATION" />
+			<property key="ip" value="127.0.0.1" />
+		</requirement>
+	</requirements>
+</testrun>
 ```
+[source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/UserRequirement.xml)
+
 
 #### Requirement usage
 This is how you declare the requirement that user with name ''admin'' has to be present in the database:
@@ -203,8 +257,6 @@ public class UserRequirement implements Requirement<User>, PropertyConfiguration
 	}
 }
 ```
-
-[source code](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.examples/src/org/jboss/reddeer/junit/configuration/simple/)
 
 ***
 
@@ -367,8 +419,6 @@ public class UserRequirement implements Requirement<User>, CustomConfiguration<U
 }
 ```
 
-[source code](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.examples/src/org/jboss/reddeer/junit/configuration/advanced)
-
 ## Accessing XML configuration from within test class
 It is also possible to inject the whole Requirement instance into the test class so that you are able to access the configuration defined in the XML file. 
 
@@ -461,5 +511,3 @@ public class UserRequirement implements Requirement<User>, PropertyConfiguration
 	}
 }
 ```
-
-[source code](https://github.com/jboss-reddeer/reddeer/tree/master/plugins/org.jboss.reddeer.examples/src/org/jboss/reddeer/junit/injection)

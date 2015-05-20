@@ -6,7 +6,7 @@ There are few ways to configure tests:
 ### Predefined requirement annotations
 These requirements live in org.jboss.reddeer.requirements plugin and its usage is super-simple. Just annotate test class by desired annotation and RedDeer takes care of the rest.
 ```java
-package test;
+package org.jboss.reddeer.snippet.test;
 
 import org.jboss.reddeer.eclipse.ui.perspectives.JavaBrowsingPerspective;
 import org.jboss.reddeer.junit.runner.RedDeerSuite;
@@ -18,117 +18,122 @@ import org.junit.runner.RunWith;
 @RunWith(RedDeerSuite.class)
 @CleanWorkspace
 @OpenPerspective(JavaBrowsingPerspective.class)
-public class Tests {
+public class TestWithConfiguration {
 
-	@Test
-	public void testCase1(){
-		//testCase logic
-	}
-	
+    @Test
+    public void testCase1(){
+        //testCase logic
+    }
 }
 ```
+[source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/test/TestWithConfiguration.java)
+
 In this example, workspace will be cleaned (all projects from workspace will be deleted) and JavaBrowsingPerspective will be opened.
 ### User defined requirement annotations
 ####Definition of user defined annotations
 Requirement annotation class must implement interface `Requirement<T>`, where `T` is the annotation itself. The interface has 3 methods, which are pretty obvious and we will show them on next example.
 ```java
-package test;
+package org.jboss.reddeer.snippet.requirement.simple;
 
 import java.lang.annotation.ElementType;
 import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolicy;
 import java.lang.annotation.Target;
 import org.jboss.reddeer.junit.requirement.Requirement;
-import test.TestRequirement.TestReq;
+import org.jboss.reddeer.snippet.requirement.simple.TestRequirement.TestReq;
 
 public class TestRequirement implements Requirement<TestReq> {
 
-	@Retention(RetentionPolicy.RUNTIME)
-	@Target(ElementType.TYPE)
-	public @interface TestReq{
-		
-	}
+    @Retention(RetentionPolicy.RUNTIME)
+    @Target(ElementType.TYPE)
+    public @interface TestReq{
+    }
 
-	@Override
-	public boolean canFulfill() {
-		//test whether 
-		return true;
-	}
+    public boolean canFulfill() {
+        return true;
+    }
+    
+    public void fulfill() {
+        System.out.println("Fulfilling requirement.");
+    }
 
-	@Override
-	public void fulfill() {
-		System.out.println("Fulfilling requirement");
-	}
-
-	@Override
-	public void setDeclaration(TestReq declaration) {
-		
-	}
-
+    public void setDeclaration(TestReq declaration) {
+    	// nothing to do
+    }
+    
+    public void cleanUp() {
+    	// nothing to do    	
+    }
 }
 ```
+[source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/requirement/simple/TestRequirement.java)
+
 Notice annotation `TestReq` being declared as inner class of `TestRequirement`. This is because RedDeer needs to know what enclosing class should he use for each particular annotation. This annotation will be passed to its enclosing class via `setDeclaration` method. This is for that cases, where annotation has some fields as shown in next example.
 ```java
-package test;
+package org.jboss.reddeer.snippet.requirement.simple;
 
 import java.lang.annotation.ElementType;
 import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolicy;
 import java.lang.annotation.Target;
 import org.jboss.reddeer.junit.requirement.Requirement;
-import test.TestRequirementWithField.TestReqWithField;
+import org.jboss.reddeer.snippet.requirement.simple.TestRequirementWithField.TestReqWithField;
 
 public class TestRequirementWithField implements Requirement<TestReqWithField> {
 
-	@Retention(RetentionPolicy.RUNTIME)
-	@Target(ElementType.TYPE)
-	public @interface TestReqWithField{
-		String name();
-	}
+    @Retention(RetentionPolicy.RUNTIME)
+    @Target(ElementType.TYPE)
+    public @interface TestReqWithField{
+        String name();
+    }
 
-	private TestReqWithField testReqWithField;
+    private TestReqWithField testReqWithField;
 
-	@Override
-	public boolean canFulfill() {
-		//test whether requirement can be fulfilled
-		return true;
-	}
+    public boolean canFulfill() {
+        return true;
+    }
 
-	@Override
-	public void fulfill() {
-		System.out.println("Fulfilling requirement with parameter: "+testReqWithField.name());
-	}
+    public void fulfill() {
+        System.out.println("Fulfilling requirement with parameter: " + testReqWithField.name());
+    }
 
-	@Override
-	public void setDeclaration(TestReqWithField declaration) {
-		this.testReqWithField = declaration;
-	}
+    public void setDeclaration(TestReqWithField declaration) {
+        this.testReqWithField = declaration;
+    }
+    
+    public void cleanUp() {
+    	// nothing to do
+    }
 }
 ```
+[source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/requirement/simple/TestRequirementWithField.java)
+
 
 ####Usage of user defined annotations
 Usage is pretty straightforward:
 ```java
-package test;
+package org.jboss.reddeer.snippet.test;
+
 
 import org.jboss.reddeer.junit.runner.RedDeerSuite;
+import org.jboss.reddeer.snippet.requirement.simple.TestRequirement.TestReq;
+import org.jboss.reddeer.snippet.requirement.simple.TestRequirementWithField.TestReqWithField;
 import org.junit.Test;
 import org.junit.runner.RunWith;
-
-import test.TestRequirement.TestReq;
-import test.TestRequirementWithField.TestReqWithField;
-
 
 @RunWith(RedDeerSuite.class)
 @TestReq
 @TestReqWithField(name="testParameter")
-public class Tests {
-	@Test
-	public void testCase1(){
-		System.out.println("Executing test");
-	}	
+public class TestsWithRequirements {
+	
+    @Test
+    public void testCase1(){
+        System.out.println("Executing test");
+    }   
 }
 ```
+[source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/test/TestsWithRequirements.java)
+
 This will ensure, that both requirements could be fulfilled (`canFulfill()` returns __true__) and consequently _will_ be fulfilled. When any of requirements couldn't be fulfilled (`canFulfill()` returned __false__), no requirement will be ateempted to fulfill and this test will be skipped.
 
 ### User defined requirement annotations with xml configuration

@@ -6,7 +6,7 @@ It's a powerful tool that provides cleaner code by using annotations.
 To define your own requirement, you have to define class and annotation. Class is fulfilling requirement and annotation is representing our action. Each annotation requirement class must implement [Requirement<Annotation> interface](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.junit/src/org/jboss/reddeer/junit/requirement/Requirement.java). Creating requirement is described on simple example of creating requirement that will ensure that Console View is opened.
 
 ```java
-package requirements;
+package org.jboss.reddeer.snippet.requirement;
 
 import java.lang.annotation.ElementType;
 import java.lang.annotation.Retention;
@@ -16,40 +16,42 @@ import java.lang.annotation.Target;
 import org.jboss.reddeer.eclipse.ui.console.ConsoleView;
 import org.jboss.reddeer.junit.requirement.Requirement;
 
-import requirements.OpenConsoleViewRequirement.OpenConsoleView;
+import org.jboss.reddeer.snippet.requirement.OpenConsoleViewRequirement.OpenConsoleView;
 
 /**
- * This requirement ensures, that Console view is opened.
+ * Requirement opening console view.
  */
 public class OpenConsoleViewRequirement implements Requirement<OpenConsoleView> {
-	
-	private ConsoleView consoleView = new ConsoleView();
-	
-	@Retention(RetentionPolicy.RUNTIME)
-	@Target(ElementType.TYPE)
-	public @interface OpenConsoleView {
-		
-	}
 
-	@Override
-	public boolean canFulfill() {
-		//console view can be always open
-		return true;
-	}
+    private ConsoleView consoleView = new ConsoleView();
 
-	@Override
-	public void fulfill() {
-		System.out.println("fulfiling requirement OpenConsoleView");
-		//do the action
-		consoleView.open();
-	}
+    @Retention(RetentionPolicy.RUNTIME)
+    @Target(ElementType.TYPE)
+    public @interface OpenConsoleView {
 
-	@Override
-	public void setDeclaration(OpenConsoleView declaration) {
-		//this annotation has no elements so we leave this method empty 
-	}
+    }
+
+    public boolean canFulfill() {
+        //console view can be always open
+        return true;
+    }
+
+    public void fulfill() {
+        System.out.println("Opening console view.");
+        consoleView.open();
+    }
+
+    public void setDeclaration(OpenConsoleView declaration) {
+        //this annotation has no elements so we leave this method empty 
+    }
+    
+    public void cleanUp() {
+    	// nothing to do
+    }
 }
 ```
+[source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/requirement/OpenConsoleViewRequirement.java)
+
 
 Purpose of this example is just show how to create your own requirement. Requirements are useful when you are dealing with more complex actions like preparing database (e.g. creating tables and adding required records) or preparing server (e.g. adding and running server specified in user xml).
 

@@ -8,38 +8,41 @@ Apache Tomcat Server requirement can help you configure the server adapter in yo
 
 ## Test class annotation
 ```java
+package org.jboss.reddeer.snippet.test;
+
 import static org.junit.Assert.*;
+
 import org.jboss.reddeer.eclipse.wst.server.ui.view.Server;
 import org.jboss.reddeer.eclipse.wst.server.ui.view.ServersView;
 import org.jboss.reddeer.eclipse.wst.server.ui.view.ServersViewEnums.ServerState;
 import org.jboss.reddeer.junit.requirement.inject.InjectRequirement;
 import org.jboss.reddeer.junit.runner.RedDeerSuite;
+import org.jboss.reddeer.requirements.server.ServerReqState;
 import org.jboss.reddeer.requirements.server.apache.tomcat.ServerRequirement;
 import org.jboss.reddeer.requirements.server.apache.tomcat.ServerRequirement.ApacheTomcatServer;
 import org.junit.Test;
 import org.junit.runner.RunWith;
-import org.jboss.reddeer.requirements.server.ServerReqState;
-
 
 @RunWith(RedDeerSuite.class)
-@ApacheTomcatServer(state=ServerReqState.RUNNING)
+@ApacheTomcatServer(state = ServerReqState.RUNNING)
 public class ServerRunningTest {
 
-    @InjectRequirement
-    protected ServerRequirement requirement;
+	@InjectRequirement
+	protected ServerRequirement requirement;
 
-
-    @Test
-    public void isServerRunningTest(){
-
-        ServersView sw = new ServersView();
-        sw.open();
-        Server s = sw.getServer(requirement.getServerNameLabelText(requirement.getConfig()));
-        assertTrue(s.getLabel().getState().equals(ServerState.STARTED));
-    }
+	@Test
+	public void isServerRunningTest() {
+		ServersView sw = new ServersView();
+		sw.open();
+		Server s = sw.getServer(requirement.getServerNameLabelText(requirement
+				.getConfig()));
+		assertTrue(s.getLabel().getState().equals(ServerState.STARTED));
+	}
 
 }
 ```
+[source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/test/ServerRunningTest.java)
+
 
 ## Example of Server configuration file
 ```xml
@@ -49,18 +52,20 @@ public class ServerRunningTest {
 	xsi:schemaLocation="http://www.jboss.org/NS/Req http://www.jboss.org/schema/reddeer/RedDeerSchema.xsd
                         http://www.jboss.org/NS/ServerReq http://www.jboss.org/schema/reddeer/ApacheServerRequirements.xsd">
 
-     <requirements>
-          <!-- Example server configuration -->
-          <server:server-requirement name="Tomcat7">
-               <server:type>
-                    <server:familyApacheTomcat version="7.0" />
-               </server:type>
-               <server:runtime>${apache-tomcat-7.home}</server:runtime>
-          </server:server-requirement>
-     </requirements>
+	<requirements>
+		<!-- Example server configuration -->
+		<server:server-requirement name="Tomcat7">
+			<server:type>
+				<server:familyApacheTomcat version="7.0" />
+			</server:type>
+			<server:runtime>${apache-tomcat-7.home}</server:runtime>
+		</server:server-requirement>
+	</requirements>
 
 </testrun>
 ```
+[source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/TomcatServerRequirement.xml)
+
 
 ## Set location of RedDeer configuration
 ```
