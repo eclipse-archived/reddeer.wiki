@@ -52,8 +52,6 @@ public class Tests {
 }
 ```
 By default also Reset perspective command will be called for opened perspective. This can be disabled by setting reset parameter of the @OpenPerspective annotation to false. 
-```java
-@OpenPerspective(value=JavaPerspective.class , reset=false)
-```
+<code><pre>@OpenPerspective(value=JavaPerspective.class , reset=false)</pre></code>
 
 See also [Writing minimal requirement](https://github.com/jboss-reddeer/reddeer/wiki/Write-minimal-requirement), [Requirements page](https://github.com/jboss-reddeer/reddeer/wiki/Requirements) and [Test configuration page](https://github.com/jboss-reddeer/reddeer/wiki/Tests-configuration)
