@@ -1,8 +1,8 @@
 ## Custom Project
 RedDeer allows you to get and work with a new Project, which is accessible via Package Explorer, Project Explorer, Resource Navigator or any other view displaying workspace. To get any project from one of those views you can use following code:
-<code>
-<pre>Project generalProject = new ProjectExplorer().getProject(projectName);<pre>
-</code>
+<pre><code>
+Project generalProject = new ProjectExplorer().getProject(projectName);
+</code><pre>
 
 In some occasions it's desired to add additional functionality to a specific project. One of those cases could be having a maven project where user wants to update dependencies of a project. To accomplish this it is required to extend _AbstractProject_ class containing abstract method _getNatureIds()_. General project does not have any nature, but specific projects (Java, Maven etc.) contains specific natures. 
 
