@@ -24,20 +24,20 @@ Let's say you have a test that requires a database admin user account to be defi
 #### Requirement usage
 This is how you declare the requirement that admin user has to be present in the database:
 
-<pre>
-<code>@RunWith(RedDeerSuite.class)
+```java
+@RunWith(RedDeerSuite.class)
 @AdminUser
 public class AdminUserTest {
         @Test
         public void test(){
         }
-}</code>
-</pre>
+}
+```
 
 #### Requirement Fulfilling Class
 This is how you create a class for fulfilling the declared requirement (the annotation needs to be an inner member of the class implementing Requirement interface)
-<pre>
-<code>public class AdminUserRequirement implements Requirement<AdminUser> {
+```java
+public class AdminUserRequirement implements Requirement<AdminUser> {
 
         @Retention(RetentionPolicy.RUNTIME)
         @Target(ElementType.TYPE)
@@ -57,8 +57,8 @@ This is how you create a class for fulfilling the declared requirement (the anno
         public void setDeclaration(AdminUser declaration) {
                 // no need to access the annotation
         }
-}</code>
-</pre>
+}
+```
 
 [example source](https://github.com/jboss-reddeer/reddeer/tree/master/plugins/org.jboss.reddeer.examples/src/org/jboss/reddeer/junit/annotation/simple)
 
@@ -72,21 +72,20 @@ A requirement with parameters consists of an annotation with one or more several
 If you do not want a special requirement for each database user you can create an annotation with a user name parameter. The requirement fulfilling class code will have access to that parameter and will create  appropriate users in the database if needed.
 
 #### Requirement usage
-This is how you declare the requirement that a user with name ''admin'' has to be present in the database:<pre>
-<code>@RunWith(RedDeerSuite.class)
+This is how you declare the requirement that a user with name ''admin'' has to be present in the database:
+```java
+@RunWith(RedDeerSuite.class)
 @User(name="admin")
 public class UserTest {
         @Test
         public void test(){
         }
 }
-</code>
-</pre>
-
+```
 #### Requirement Fulfilling Class
 This is how you access the parameters of the declared annotation.
-<pre>
-<code>public class UserRequirement implements Requirement&lt;User&gt; {
+```java
+public class UserRequirement implements Requirement&lt;User&gt; {
 
 	@Retention(RetentionPolicy.RUNTIME)
 	@Target(ElementType.TYPE)
@@ -108,8 +107,8 @@ This is how you access the parameters of the declared annotation.
 	public void setDeclaration(User user) {
 		this.user = user;
 	}
-}</code>
-</pre>
+}
+```
 
 [example source](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.examples/src/org/jboss/reddeer/junit/annotation/advanced)
 
@@ -140,7 +139,8 @@ This approach makes use of a simple, property based, configuration in a Red Deer
 You probably do not want to hard-code some database information into your Java code. Instead, you can put that information into a Red Deer configuration file:
 
 #### Configuration file
-<pre>&lt;?xml version="1.0" encoding="UTF-8"?>
+```java
+&lt;?xml version="1.0" encoding="UTF-8"?>
     &lt;testrun
         xmlns="http://www.jboss.org/NS/Req"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -153,12 +153,12 @@ You probably do not want to hard-code some database information into your Java c
                 &lt;/requirement>
         &lt;/requirements>
     &lt;/testrun>
-</pre>
+```
 
 #### Requirement usage
 This is how you declare the requirement that user with name ''admin'' has to be present in the database:
-<pre>
-<code>@RunWith(RedDeerSuite.class)
+```java
+@RunWith(RedDeerSuite.class)
 @User(name="admin")
 public class UserTest {
         @Test
@@ -166,13 +166,12 @@ public class UserTest {
 
         }
 }
-</code>
-</pre>
+```
 
 #### Requirement Fulfilling Code
 Since it is possible to use requirements without any configuration, you need to let Red Deer know that you'd like to use property based config by implementing the PropertyConfiguration interface.
-<pre>
-<code>public class UserRequirement implements Requirement&lt;User&gt;, PropertyConfiguration{
+```java
+public class UserRequirement implements Requirement&lt;User&gt;, PropertyConfiguration{
 
 	@Retention(RetentionPolicy.RUNTIME)
 	@Target(ElementType.TYPE)
@@ -203,8 +202,7 @@ Since it is possible to use requirements without any configuration, you need to 
 		this.ip = ip;
 	}
 }
-</code>
-</pre>
+```
 
 [example source](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.examples/src/org/jboss/reddeer/junit/configuration/simple/)
 
@@ -224,8 +222,8 @@ This approach is intended to be used mainly if you provide your requirements for
 Let's say you have many configuration options or you want to use the same user requirements in several configuration files. You can create a simple XSD schema and read it using JAXB annotations all within a Red Deer configuration file:
 
 #### Configuration File
-<pre>
-<code>&lt;?xml version="1.0" encoding="UTF-8"?>
+```java
+&lt;?xml version="1.0" encoding="UTF-8"?>
 &lt;testrun 
 	xmlns="http://www.jboss.org/NS/Req" 
 	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -240,12 +238,11 @@ Let's say you have many configuration options or you want to use the same user r
 		&lt;/user:user-requirement>
 	&lt;/requirements>
 &lt;/testrun>
-</code>
-</pre>
+```
 
 #### XSD schema (user-schema.xsd)
-<pre>
-<code>&lt;?xml version="1.0" encoding="UTF-8"?>
+```java
+&lt;?xml version="1.0" encoding="UTF-8"?>
 &lt;xs:schema
         xmlns:xs="http://www.w3.org/2001/XMLSchema"
         elementFormDefault="qualified"
@@ -276,13 +273,12 @@ Let's say you have many configuration options or you want to use the same user r
                 &lt;/xs:complexContent>
         &lt;/xs:complexType>
 &lt;/xs:schema>
-</code>
-</pre>
+```
 
 #### Requirement Usage
 This is how you declare the requirement that user with name ''admin'' has to be present in the database:
-<pre>
-<code>@RunWith(RedDeerSuite.class)
+```java
+@RunWith(RedDeerSuite.class)
 @User(name="admin")
 public class UserTest {
         @Test
@@ -290,13 +286,12 @@ public class UserTest {
 
         }
 }
-</code>
-</pre>
+```
 
 #### Requirement Configuration
 To read the configuration from the Red Deer configuration file using your own schema you need to create a configuration object with JAXB annotations:
-<pre>
-<code>@XmlRootElement(name="user-requirement", namespace="http://www.jboss.org/NS/user-schema")
+```java
+@XmlRootElement(name="user-requirement", namespace="http://www.jboss.org/NS/user-schema")
 public class UserConfiguration {
 
 	private String dbName;
@@ -332,13 +327,12 @@ public class UserConfiguration {
 		this.dbName = dbName;
 	}
 }
-</code>
-</pre>
+```
 
 #### Requirement
 Since it is possible to use requirements without any configuration or with a property based configuration, you need to let Red Deer know that you'd like to use a custom configuration by implementing CustomConfiguration. You'll also need to indicate the class of JAXB annotated object (called Userconfiguration):
-<pre>
-<code>public class UserRequirement implements Requirement<User>, CustomConfiguration<UserConfiguration> {
+```java
+public class UserRequirement implements Requirement<User>, CustomConfiguration<UserConfiguration> {
 
 	@Retention(RetentionPolicy.RUNTIME)
 	@Target(ElementType.TYPE)
@@ -371,8 +365,7 @@ Since it is possible to use requirements without any configuration or with a pro
 		this.userConfiguration = config;
 	}
 }
-</code>
-</pre>
+```
 
 [example source](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.examples/src/org/jboss/reddeer/junit/configuration/advanced)
 
@@ -383,7 +376,7 @@ It is also possible to inject the whole Requirement instance into the test class
 You need to access user's password (defined in the XML configuration file) in your test. You can inject the whole UserRequirement instance into the test's property and access all data that the requirement exposes.  
 
 #### Configuration file
-<pre>
+```java
     &lt;?xml version="1.0" encoding="UTF-8"?>
     &lt;testrun
         xmlns="http://www.jboss.org/NS/Req"
@@ -398,12 +391,12 @@ You need to access user's password (defined in the XML configuration file) in yo
 		&lt;/requirement>
         &lt;/requirements>
     &lt;/testrun>
-</pre>
+```
 
 #### Requirement Usage
 This is how you inject the UserRequirement instance into the test and access the password:
-<pre>
-<code>@RunWith(RedDeerSuite.class)
+```java
+@RunWith(RedDeerSuite.class)
 @User(name="admin")
 public class UserTest {
 	
@@ -415,13 +408,12 @@ public class UserTest {
 		System.out.println(userRequirement.getPassword());
 	}
 }
-</code>
-</pre>
+```
 
 #### Requirement
 The UserRequirement needs to provide methods for accessing data (in this case getPassword()):
-<pre>
-<code>public class UserRequirement implements Requirement<User>, PropertyConfiguration{
+```java
+public class UserRequirement implements Requirement<User>, PropertyConfiguration{
 
 	@Retention(RetentionPolicy.RUNTIME)
 	@Target(ElementType.TYPE)
@@ -467,7 +459,7 @@ The UserRequirement needs to provide methods for accessing data (in this case ge
 	public String getPassword() {
 		return password;
 	}
-</code>
-</pre>
+}
+```
 
 [example source](https://github.com/jboss-reddeer/reddeer/tree/master/plugins/org.jboss.reddeer.examples/src/org/jboss/reddeer/junit/injection)
