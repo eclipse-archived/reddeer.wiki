@@ -1,4 +1,4 @@
-Logging in RedDeer is similar to any other logging system like log4j with some slight differences. On the one hand it is more simple and doesn't require any xml configuration. On the other hand it provides some additional logging types like dump or step.
+Logging in RedDeer is similar to any other logging system like log4j with some differences. On the one hand it is much more simple and doesn't require any xml configuration. On the other hand it doesn't provide as  fine and complex possibilities as log4j does. It also brings some additional logging types which are not available in log4j and which are handy for UI testing. 
 
 ## Using the logger
 When you want to use logger in your your class you just need define Logger from org.jboss.reddeer.common.logging package.
