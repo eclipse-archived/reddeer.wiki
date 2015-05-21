@@ -27,7 +27,7 @@ log.info("Server " + serverName + " is started");
 | TRACE | low-level trace information that indicates tracking through the code |
 
 ## Log filters
-There are these log filter switches that can be used to filter your log for message type or message level according to your needs.  
+There are these log filter switches that can be used to filter your log for message type or message level according to your needs. You can combine them if needed.
 
 | Parameter | Default value | Type | Description | Source |
 | ------ | ----------- | ----------- | ----------- | ----------- |
