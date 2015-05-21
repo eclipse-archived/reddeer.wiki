@@ -1,12 +1,12 @@
 Logging in RedDeer is similar to any other logging system like log4j with some differences. On the one hand it is much more simple and doesn't require any xml configuration. On the other hand it doesn't provide as  fine and complex possibilities as log4j does. It also brings some additional logging types which are not available in log4j and which are handy for UI testing. 
 
 ## Using the logger
-When you want to use logger in your your class you just need define Logger from org.jboss.reddeer.common.logging package.
+When you want to use the logger in your your class you just must define Logger from org.jboss.reddeer.common.logging package.
 ```java
 private final Logger log = Logger.getLogger(WorkbenchPreferenceDialog.class);
 ```
 
-then you can log as needed in your code:
+then you can log your messages by using the logger
 
 ```java
 log.info("Server " + serverName + " is started");
@@ -14,14 +14,14 @@ log.info("Server " + serverName + " is started");
 
 ## Log types
 
-| Type | Usage | 
+| Log message type | Usage description | 
 | ------ | ----------- |
-| FATAL | fatal message mostly reporting halt state or other serious issue |
-| ERROR | error message for reporting any unexpected state |
-| DUMP | should be used after error message to provide additional information related to the error |
-| STEP | this should be strictly used in Test class log high-level steps that can be used to report the issue |
-| WARN | any warning message which indicate anything outside normal state |
-| INFO | information message that should provide clear information from perspective level |
+| FATAL | fatal message are mostly for reporting halt state or other serious issue |
+| ERROR | error message for reporting any unexpected state and errors |
+| DUMP | should be used after error message to provide additional useful information related to the error |
+| STEP | describes hi-level test steps describing high level test flow, should used only in test class |
+| WARN | any warning message which indicates anything outside normal state |
+| INFO | general type for information type messages |
 | DEBUG | low-level debug information usable for analyzing issues and bugs |
 | TRACE | low-level trace information that indicates tracking through the code |
 
