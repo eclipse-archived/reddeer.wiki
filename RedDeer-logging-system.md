@@ -17,7 +17,7 @@ log.info("Server " + serverName + " is started");
 
 | Log message type | Usage description | 
 | ------ | ----------- |
-| FATAL | fatal message are mostly for reporting halt state or other serious issue |
+| FATAL | fatal message are mostly for reporting halt state or other serious issues |
 | ERROR | error message for reporting any unexpected state and errors |
 | DUMP | should be used after error message to provide additional useful information related to the error |
 | STEP | describes hi-level test steps describing high level test flow, should used only in test class |
