@@ -16,16 +16,18 @@ log.info("Server is started");
 
 | Type | Usage | 
 | ------ | ----------- |
-| FATAL | |
-| ERROR | |
-| DUMP | |
-| STEP | |
-| WARN | |
-| INFO | |
-| DEBUG | |
-| TRACE | |
+| FATAL | fatal message mostly reporting halt state or other serious issue |
+| ERROR | error message for reporting any unexpected state |
+| DUMP | should be used after error message to provide additional information related to the error |
+| STEP | this should be strictly used in Test class log high-level steps that can be used to report the issue |
+| WARN | any warning message which indicate anything outside normal state |
+| INFO | information message that should provide clear information from perspective level |
+| DEBUG | low-level debug information usable for analyzing issues and bugs |
+| TRACE | low-level trace information that indicates tracking through the code |
 
 ## Log filters
+There are these log filter switches that can be used to filter your log for message type or message level according to your needs.  
+
 | Parameter | Default value | Type | Description | Source |
 | ------ | ----------- | ----------- | ----------- | ----------- |
 | logMessageFilter | ALL | pipe separated string | filters log messages according to settings. Possible 
