@@ -9,7 +9,7 @@ private final Logger log = Logger.getLogger(WorkbenchPreferenceDialog.class);
 then you can log as needed in your code:
 
 ```java
-log.info("Server is started");
+log.info("Server " + serverName + " is started");
 ```
 
 ## Log types
