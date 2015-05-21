@@ -6,3 +6,27 @@ When you want to use logger in your your class you just need define Logger from 
 private final Logger log = Logger.getLogger(WorkbenchPreferenceDialog.class);
 ```
 
+then you can log as needed in your code:
+
+```java
+log.info("Server is started");
+```
+
+## Log types
+
+| Type | Usage | 
+| ------ | ----------- |
+| FATAL | |
+| ERROR | |
+| DUMP | |
+| STEP | |
+| WARN | |
+| INFO | |
+| DEBUG | |
+| TRACE | |
+
+## Log filters
+| Parameter | Default value | Type | Description | Source |
+| ------ | ----------- | ----------- | ----------- | ----------- |
+| logMessageFilter | ALL | pipe separated string | filters log messages according to settings. Possible 
+| logLevel | ALL | string | filters log messages according to settings. Possible values are ``` none,trace,debug,error,warn,info,step,error,fatal,all ``` . Values are case insensitive | ExecutionSettings |
