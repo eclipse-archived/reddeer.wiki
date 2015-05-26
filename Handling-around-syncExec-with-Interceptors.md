@@ -54,7 +54,7 @@ You can also unregister all registered interceptors (even those you didn't regis
 sim.unregisterAll();
 ```
 
-You might want to handle your interceptor from commandline for purpose of configuration or disabling/enabling from outer environment. In that case I suggest to implement your own property that can be read by return System.getProperty();
+You might want to handle your interceptor from command line for purpose of configuration or disabling/enabling from outer environment. In that case I suggest to implement your own property that can be read by calling method System.getProperty(...);
 ```
 boolean enabled = System.getProperty("myInterceptorEnabled", true);
 if (enabled) sim.register("myInterceptor", new MyInterceptor());
