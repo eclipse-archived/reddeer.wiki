@@ -27,7 +27,7 @@ class MyInterceptor implements ISyncInterceptor {
   }
 }
 ```
-Code in beforeSyncOp is by default in you curren (working) thread. But you can call also code in UI thread by calling Display.syncExec(). You don't have to be worry about infinite loop there as interceptors are not called from interceptors itself. If you need to analyze your interceptor code by another interceptor you just need to execute it outside interceptor and use proper interceptor to analyze it or multiple of them. 
+Code in beforeSyncOp is by default in you current (running) thread. But you can call also code in UI thread by calling Display.syncExec(). You don't have to be worry about infinite loop there as interceptors are not called from interceptors itself. If you need to analyze your interceptor code by another interceptor you just need to execute it outside interceptor and use proper interceptor to analyze it or multiple of them. 
 
 Once you have implemented your interceptor you just need to register it by SyncInterceptorManager()
 
