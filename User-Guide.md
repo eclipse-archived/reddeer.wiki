@@ -96,3 +96,4 @@ RedDeer provides UI tooling for more comfortable running and generating RedDeer 
 * [[Debugging RedDeer | Debugging-RedDeer ]]
 * [[Howto build RedDeer  | Building-RedDeer]]
 * [[Set plugin preference prior Eclipse start | Set-plugin-preference-prior-Eclipse-start]]
+* [[How to update snippets and examples | How-to-update-snippets-and-examples]]
