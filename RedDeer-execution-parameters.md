@@ -23,4 +23,5 @@
 | ------ | ----------- | ----------- | ----------- | ----------- |
 | debugPort | not set | int | Allows remote debugging on given port | Tycho |
 
-Default RedDeer execution parameters values for new RedDeer run configuration can be specified via [User Profile](User-Profile)
+
+Default RedDeer execution parameters values for new RedDeer Test run configuration could be specified via [User Profile](User-Profile)
