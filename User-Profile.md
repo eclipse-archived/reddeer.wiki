@@ -1,4 +1,4 @@
-User can specify default values for [RedDeer execution parameters]](RedDeer-execution-parameters) and Virtual Machine arguments for new RedDeer Test run configuration created either via dialog invoked choosing Run > Run Configuration... menu or via right click on RedDeer test within Package explorer and choosing Run As > RedDeer Test context menu
+User can specify default values for [RedDeer execution parameters](RedDeer-execution-parameters) and Virtual Machine arguments for new RedDeer Test run configuration created either via dialog invoked choosing Run > Run Configuration... menu or via right click on RedDeer test within Package explorer and choosing Run As > RedDeer Test context menu
 
 These default values are specified for particular user and will be used across all Eclipse workspaces.
 
