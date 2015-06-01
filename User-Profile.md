@@ -14,6 +14,6 @@ File content:
 ```java
 recordScreenCast=true
 logLevel=debug
-vmArgs=-DtestProp=testValue
+vmArgs=-Xms256m -Xmx1024m -XX:PermSize=512m -XX:MaxPermSize=512m
 ```
 Be careful property names are case sensitive.
