@@ -2,6 +2,6 @@ User can specify default values for [RedDeer execution parameters](RedDeer-execu
 
 These default values are specified for particular user and will be used across all Eclipse workspaces.
 
-To define user specific default values for RedDeer Test run configuration just created file simple properties file called .reddeer directly in user home directory. This file should contain all [RedDeer execution parameters|RedDeer-execution-parameters] and their respective default valuse user want to have properly initialized.
+To define user specific default values for RedDeer Test run configuration just created file simple properties file called .reddeer directly in user home directory. This file should contain all [RedDeer execution parameters](RedDeer-execution-parameters) and their respective default values user want to have properly initialized.
 
-User could use one special property vmArgs and this property could specify arguments for Virtual Machine of running test. These arguments will be added to VM arguments on Arguments tab of run configuration 
+User could use one special property > vmArgs and this property could specify arguments for Virtual Machine of running test. These arguments will be added to VM arguments on Arguments tab of run configuration 
