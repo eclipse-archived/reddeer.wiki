@@ -16,4 +16,4 @@ recordScreenCast=true
 logLevel=debug
 vmArgs=-Xms256m -Xmx1024m -XX:PermSize=512m -XX:MaxPermSize=512m
 ```
-Be careful property names are case sensitive.
+Be careful all RedDeer property names are case sensitive.
