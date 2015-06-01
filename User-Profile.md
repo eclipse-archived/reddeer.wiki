@@ -11,9 +11,9 @@ User could use one special property `vmArgs` and this property could specify arg
 RedDeer user profile file location: `/home/user/.reddeer`
 
 File content:
-
+```java
 recordScreenCast=true
 logLevel=debug
 vmArgs=-DtestProp=testValue
-
+```
 Be careful property names are case sensitive.
