@@ -93,6 +93,7 @@ RedDeer provides UI tooling for more comfortable running and generating RedDeer 
 * [[RedDeer Spy View |RedDeer-Spy-view]]
 
 ### Other topics
+* [[RedDeer logging | RedDeer-logging-system]]
 * [[Debugging RedDeer | Debugging-RedDeer ]]
 * [[Howto build RedDeer  | Building-RedDeer]]
 * [[Set plugin preference prior Eclipse start | Set-plugin-preference-prior-Eclipse-start]]
