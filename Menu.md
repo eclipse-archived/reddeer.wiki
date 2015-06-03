@@ -17,6 +17,8 @@ Menu contextMenu = new ContextMenu("Open in New Window");
 contextMenu.select();
 ```
 ### ShellMenu
+This snippet opens Preferences using workbench menu.
+
 **Open shell (or workbench) menu Window -> Preferences**
 ```java
 Menu shellMenu = new ShellMenu("Window", "Preferences");
@@ -47,9 +49,9 @@ To access this menu in RedDeer, one has to use ViewMenu class.
 
 ```java
 //Make sure project explorer is open and active.
-ProjectExplorer pExplorer = new ProjectExplorer();
-pExplorer.open();
+JUnitView jUnitView = new JUnitView();
+jUnitView.open();
 //Obtain desired menu and select it.
-Menu viewMenu = new ViewMenu("Top Level Elements", "Working Sets");
+Menu viewMenu = new ViewMenu("Show Execution Time");
 viewMenu.select();
 ```
