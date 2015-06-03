@@ -47,6 +47,7 @@ public class LoginShell {
 
 
 
+
 Here is how you can use it in your tests let's say com.myeclipseproduct.redder.usermodule.test
 ```java
 package org.jboss.reddeer.snippet.test;
@@ -75,6 +76,7 @@ public class LoginShellTest {
 }
 ```
 [source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/test/LoginShellTest.java)
+
 
 
 You can add some assertion and other code that check the condition but essentially this would test your code and provide re-usability for you test and also for other test components that would need to work with this Login Shell. 
