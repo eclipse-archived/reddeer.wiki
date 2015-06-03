@@ -1,8 +1,8 @@
 ### Debugging parameters
 | Parameter | Default value | Type | Description | Source |
 | ------ | ----------- | ----------- | ----------- | ----------- |
-| logMessageFilter | ALL | pipe separated string | filters log messages according to settings. Possible 
-| logLevel | ALL | string | filters log messages according to settings. Possible values are ``` none,trace,debug,error,warn,info,step,error,fatal,all ``` . Values are case insensitive | ExecutionSettings |
+| logMessageFilter | ALL | pipe separated string | filters log messages according to settings. Possible values are ``` none,trace,debug,error,warn,info,step,error,fatal,all ```. Values are not case sensitive.
+| logLevel | ALL | string | filters log messages according to settings. Possible values are ``` none,trace,debug,error,warn,info,step,error,fatal,all ```. Values are not case sensitive. | ExecutionSettings |
 | pauseFailedTest | false | boolean | When test fails it pauses next execution until return is pressed | ExecutionSettings |
 | recordScreenCast | false | boolean | Record screencast of test execution when true  | RequirementsRunner |
 | relativeScreenshotDirectory | not set | String | Captures screenshot of failed jobs into given directory | CaptureScreenshot | 
