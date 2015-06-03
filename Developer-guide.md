@@ -16,39 +16,37 @@ There are more steps to be completed before starting contributing to RedDeer:
  * In Eclipse, open workbench preference dialog and select preference page Plug-in Development -> Target and add locations of mockito plugin to the existing target platform
 
 ## Submitting a contribution
-Now you are ready to create a contribution. At first fork RedDeer repo. Select an existing issue or create your own if you have found any place for improvement. Create a new branch for this issue. There should be precisely one commit per issue and commit message should reflect to which issue it belongs. Remember to use descriptive message of commit, what does it really solve. Example of commit message:
+Now you are ready to create a contribution. At first fork RedDeer repo. Select an existing issue or create your own if you have found any place for improvement. Create a new branch for this issue. If commit is changing API or there is a new feature, add "update_doc" label to the issue and create and link a new issue labeld with "doc" label to this one. There should be precisely one commit per issue and commit message should reflect to which issue it belongs. Remember to use descriptive message of commit, what does it really solve. Example of commit message:
 
 `"Fixes select method of TreeItem (fixes #12345)".`
 
 Once the commit is pushed to your branch, convert issue to pull request using hub from command line:
 `hub pull-request -i 12345`
 
-#### Most often issues preventing code from being accepted
+### Most often issues preventing code from being accepted:
 1. Code doesn't fix the problem.
 1. Missing tests.
-1. Missing javadoc for all public members (except tests).
-1. Duplicate code.
-1. Missing issue for the pull request.
+1. Missing javadoc for all public members (except test methods).
+1. Duplicated code.
+1. Missing related doc issue if it is needed.
 1. Multiple commits in the PR.
-1. Not linked PR to the issues.
 1. Multi-purpose PR or PR with additional source code re-formatting.
-1. Commit message is missing "(fixes #ID)" or similar accepted construction.
-1. Code doesn't comply with [[ RedDeer Checkstyle settings | https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.common/resources/reddeer_checkstyle.xml ]].
+1. Commit message is missing "(fixes #ID)" or similar acceptable reference to the issue.
 
-#### Standard code contribution flow steps
-1. (D) issue is created and assigned to developer (https://github.com/jboss-reddeer/reddeer/issues/).
-1. (D) pull request is created/updated and linked to the issues (https://github.com/jboss-reddeer/reddeer/pulls).
+### Standard code contribution work flow steps:
+1. (D) issue is created and assigned to developer (https://github.com/jboss-reddeer/reddeer/issues/) or taken by a contributor if there is no assignee.
+1. (D) pull request is created/updated and linked to the issues (https://github.com/jboss-reddeer/reddeer/pulls). 
+1. (D) If PR affects documentation, another issue referenced from the original one should be created and labeled with "doc" label. Original issue should have "update_doc" label.
 1. (A) verification job is triggered automatically (see machydra verification job).
-  * if you need to execute it later again, just add "retest this please" as a pull request comment
-1. (D) when verification job is ok then add rev_ prefix
+  * If you want to run verification job again add comment "test this"
+1. (D) when verification job is OK then add rev_ prefix.
 1. (GK) pull request is reviewed ([gatekeeper]_ prefix is added).
-* If needed pull request goes back to developer prefix is removed, back to step 2
+* If something is wrong with PR, prefix is removed, developer has to take care of it and go back to step 2
 1. (GK) pull request is pushed to master (https://github.com/jboss-reddeer/reddeer/commits/master).
-1. (GK) if issue iissue is closed but not , comment "PTM" or "Pushed to master" is added.
-1. (GK) [gatekeeper]_ prefix is removed.
-1. (D|GK) Whoever closes issue without applying PR must add clarification comment why closing
+1. (GK) issue is closed and [gatekeeper]_ prefix is removed.
+1. (D|GK) Whoever closes issue without applying PR must add reason of doing so.
 
-#### Standard doc contribution flow steps
+#### Standard documentation contribution flow steps.
 1. (D) Doc issue is created and assigned to developer.
 1. (D) Once doc/wiki page is created/modified review_required label is added. Doc/wiki page is waiting for a review.
 1. (DR) Doc/wiki page is reviewed ([docReviewer]_ prefix is added).
@@ -57,7 +55,6 @@ Once the commit is pushed to your branch, convert issue to pull request using hu
 
 ##### Legend
 * D - developer/contributor
-* A - automated (jenkins, etc.), no user action is needed
+* A - automated (jenkins, etc.), no user action is required
 * GK - gatekeeper (PR reviewer)
 * DR - Documentation reviewer
-
