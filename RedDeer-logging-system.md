@@ -31,8 +31,8 @@ There are these log filter switches that can be used to filter your log for mess
 
 | Parameter | Default value | Type | Description | Source |
 | ------ | ----------- | ----------- | ----------- | ----------- |
-| logMessageFilter | ALL | pipe separated string | filters log messages according to settings. Possible values are ``` none,trace,debug,error,warn,info,step,error,fatal,all ``` .
-| logLevel | ALL | string | filters log messages according to settings. Possible values are ``` none,trace,debug,error,warn,info,step,error,fatal,all ``` . Values are case insensitive | ExecutionSettings |
+| logMessageFilter | ALL | pipe separated string | filters log messages according to settings. Possible values are ``` none,trace,debug,error,warn,info,step,error,fatal,all ```. Values are not case sensitive.
+| logLevel | ALL | string | filters log messages according to settings. Possible values are ``` none,trace,debug,error,warn,info,step,error,fatal,all ```. Values are not case sensitive. | ExecutionSettings |
 
-So for example if you want to see just STEP, INFO and ERROR messages then just add these vm parameters into your :
+So for example if you want to see just STEP, INFO and ERROR messages then just add these parameters to your run parameters:
 ``` -DlogMessageLevel="step|info|error" ```
