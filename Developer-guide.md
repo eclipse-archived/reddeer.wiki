@@ -1,4 +1,27 @@
-Contributions to RedDeer are welcomed. Submit your changes via a Pull Request (PR). All submitted PRs are automatically tested for verification and passed PRs are then reviewed by our gate keepers before merging.
+# Contributing to RedDeer
+Contributions to RedDeer are welcomed. There are few tasks which have to take place before submitting a commit to RedDeer. First one is importing RedDeer to your workspace in Eclipse. Second one is processing your commit as a pull request. Please follow and respect this workflow to let your commit be merged to RedDeer successfully.
+
+##  Import RedDeer to Eclipse
+Right before start of developing RedDeer it is necessary to import RedDeer to Eclipse workspace. At first clone RedDeer git repository and import RedDeer to Eclipse as maven project. When import is done, prompt install additional plugins is shown. Install all those following plugins to your Eclipse:
+* maven-clean-plugin
+* tycho-compiler-plugin
+* tycho-packaging-plugin
+
+There are more steps to be completed before starting contributing to RedDeer:
+* Install SWTBot to Eclipse from http://download.eclipse.org/technology/swtbot/releases/latest/ to your eclipse
+* Install Graphiti to Eclipse from http://download.eclipse.org/graphiti/updates/0.11.3
+* Add mockito to your target platform
+ * Go to http://download.eclipse.org/tools/orbit/downloads
+ * Find and download mockito plugin (the one with higher version) to some folder (e.g. ~/tp/plugins/mockito)
+ * In Eclipse, open workbench preference dialog and select preference page Plug-in Development -> Target and add locations of mockito plugin to the existing target platform
+
+## Submitting a contribution
+Now you are ready to create a contribution. At first fork RedDeer repo. Select an existing issue or create your own if you have found any place for improvement. Create a new branch for this issue. There should be precisely one commit per issue and commit message should reflect to which issue it belongs. Remember to use descriptive message of commit, what does it really solve. Example of commit message:
+
+`"Fixes select method of TreeItem (fixes #12345)".`
+
+Once the commit is pushed to your branch, convert issue to pull request using hub from command line:
+`hub pull-request -i 12345`
 
 #### Most often issues preventing code from being accepted
 1. Code doesn't fix the problem.
