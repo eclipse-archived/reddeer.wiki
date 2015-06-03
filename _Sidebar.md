@@ -4,5 +4,5 @@ JBoss Red Deer - Quick Links
 * **[Articles](/jboss-reddeer/reddeer/wiki/Articles)**
 * **[JavaDoc](http://javadoc-reddeer.rhcloud.com/)**
 * **[User guide](/jboss-reddeer/reddeer/wiki/User-Guide)**
-* **[Contributor Guide](/jboss-reddeer/reddeer/wiki/PR-guideline)**
+* **[Developer Guide](/jboss-reddeer/reddeer/wiki/PR-guideline)**
 * **[FAQ](/jboss-reddeer/reddeer/wiki/Frequently-asked-questions)**
