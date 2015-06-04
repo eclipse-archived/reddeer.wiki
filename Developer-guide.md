@@ -9,11 +9,12 @@ Right before start of developing RedDeer it is necessary to import RedDeer sourc
 
 There are more steps to be completed before starting contributing to RedDeer:
 * Install SWTBot to Eclipse from http://download.eclipse.org/technology/swtbot/releases/latest/ to your eclipse
-* Install Graphiti to Eclipse from http://download.eclipse.org/graphiti/updates/0.11.3
-* Add mockito to your target platform
+* Install latest Graphiti to Eclipse from one of the update sites found at https://eclipse.org/graphiti/download.php
+* Install mockito plugin to Eclipse
  * Go to http://download.eclipse.org/tools/orbit/downloads
- * Find and download mockito plugin (the one with higher version) to some folder (e.g. ~/tp/plugins/mockito)
- * In Eclipse, open workbench preference dialog and select preference page Plug-in Development -> Target and add locations of mockito plugin to the existing target platform
+ * Select latest build and use update site of Orbit Build Repository
+ * In Eclipse Install New Software... filter mockito plugin and install it to your Eclipse
+
 
 ## Submitting a contribution
 Now you are ready to create a contribution. Select an existing issue or create your own if you have found any place for improvement. Create a new branch for this issue. If commit is changing API or there is a new feature, add "update_doc" label to the issue and create and link a new issue labeld with "doc" label to this one. There should be precisely one commit per issue and commit message should reflect to which issue it belongs. Remember to use descriptive message of commit, what does it really solve. Example of commit message:
