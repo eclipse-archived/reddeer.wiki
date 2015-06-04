@@ -14,11 +14,6 @@ ResultView represents SQL Results view containing results from the executed SQL 
 ResultView resultView = new ResultView();
 resultView.open();
 ```
-**Open view**
-```java
-ResultView resultView = new ResultView();
-resultView.open();
-```
 
 **Read all results from SQL ResultView**
 ```java
