@@ -13,7 +13,7 @@ There are more steps to be completed before starting contributing to RedDeer:
 * Install mockito plugin to Eclipse
  * Go to http://download.eclipse.org/tools/orbit/downloads
  * Select latest build and use update site of Orbit Build Repository
- * In Eclipse Install New Software... filter mockito plugin and install it to your Eclipse
+ * In Eclipse Install New Software... select testing bundle and install it to your Eclipse
 
 
 ## Submitting a contribution
