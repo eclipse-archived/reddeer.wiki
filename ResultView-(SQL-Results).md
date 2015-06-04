@@ -1,45 +1,30 @@
-## API / Abstract
-* [WorkbenchPart](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.workbench/src/org/jboss/reddeer/workbench/WorkbenchPart.java) / [View](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.workbench/src/org/jboss/reddeer/workbench/view/View.java) / [WorkbenchView](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.workbench/src/org/jboss/reddeer/workbench/view/impl/WorkbenchView.java)
-* implements [ReferencedComposite](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/reference/ReferencedComposite.java)
+## Description
+ResultView represents SQL Results view containing results from the executed SQL queries
 
 ## Implementation
-* [LogView](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.eclipse/src/org/jboss/reddeer/eclipse/ui/views/log/LogView.java)
+[ ResultView | https://github.com/jboss-reddeer/reddeer/blob/ccc931622a76c96373af87c2a4ce553971841f47/plugins/org.jboss.reddeer.eclipse/src/org/jboss/reddeer/eclipse/datatools/sqltools/result/ui/ResultView.java ]]
 
-## Tests Implementation
-* [LogViewTest](https://github.com/jboss-reddeer/reddeer/blob/master/tests/org.jboss.reddeer.eclipse.test/src/org/jboss/reddeer/eclipse/test/ui/views/log/LogViewTest.java)
+## Tests
+* [ResultViewTest | https://github.com/jboss-reddeer/reddeer/blob/fe07ea61756e4fdbb70e4ef7a4084583fa52fe18/tests/org.jboss.reddeer.eclipse.test/src/org/jboss/reddeer/eclipse/test/datatools/ui/ResultViewTest.java
 
 ## Usage
-**Instantiate Error Log View**
 
+**Open view**
 ```java
-LogView logView = new LogView();
+ResultView resultView = new ResultView();
+resultView.open();
+```
+**Open view**
+```java
+ResultView resultView = new ResultView();
+resultView.open();
 ```
 
-**Open Error Log View**
-
+**Read all results from SQL ResultView**
 ```java
-logView.open();
+List<SQLResults> results = resultView.getResults();
 ```
-
-**Get Messages**
-
+**Remove all results**
 ```java
-List<LogMessage> messages = logView.getErrorMessages();
-List<LogMessage> messages = logView.getInfoMessages();
-List<LogMessage> messages = logView.getOKMessages();
-List<LogMessage> messages = logView.getWarningMessages();
-```
-
-**Get message info**
-
-To gather information about particular message within Error Log View [LogMessage](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.eclipse/src/org/jboss/reddeer/eclipse/ui/views/log/LogMessage.java) class can be used
-
-```java
-LogMessage logMessage = logView.getErrorMessages().get(0);
-int severity = logMessage.getSeverity();
-String message = logMessage.getMessage();
-String pluginName = logMessage.getPlugin();
-String date = logMessage.getDate();
-String stackTrace = logMessage.getStackTrace();
-String sessionData = logMessage.getSessionData();
+resultView.removeAllResults();
 ```
