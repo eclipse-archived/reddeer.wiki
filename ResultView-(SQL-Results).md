@@ -1,5 +1,5 @@
 ## Description
-ResultView represents SQL Results view containing results from the executed SQL queries
+ResultView represents SQL Results view containing results from the executed SQL queries.
 
 ## Implementation
 [[ ResultView | https://github.com/jboss-reddeer/reddeer/blob/ccc931622a76c96373af87c2a4ce553971841f47/plugins/org.jboss.reddeer.eclipse/src/org/jboss/reddeer/eclipse/datatools/sqltools/result/ui/ResultView.java ]]
@@ -15,10 +15,11 @@ ResultView resultView = new ResultView();
 resultView.open();
 ```
 
-**Read all results from SQL ResultView**
+**Read all result records from SQL ResultView**
 ```java
 List<SQLResults> results = resultView.getResults();
 ```
+
 **Remove all results**
 ```java
 resultView.removeAllResults();
