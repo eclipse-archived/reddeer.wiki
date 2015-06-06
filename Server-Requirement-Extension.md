@@ -48,6 +48,7 @@ public class ServerRunningTest {
 
 
 
+
 ## Example of Server configuration file
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -69,6 +70,7 @@ public class ServerRunningTest {
 </testrun>
 ```
 [source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/TomcatServerRequirement.xml)
+
 
 
 
