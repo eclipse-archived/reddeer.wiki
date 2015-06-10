@@ -54,6 +54,7 @@ public class LoginShell {
 
 
 
+
 Here is how you can use it in your tests let's say com.myeclipseproduct.redder.usermodule.test
 ```java
 package org.jboss.reddeer.snippet.test;
@@ -82,6 +83,7 @@ public class LoginShellTest {
 }
 ```
 [source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/test/LoginShellTest.java)
+
 
 
 
