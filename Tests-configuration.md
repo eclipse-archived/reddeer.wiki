@@ -37,6 +37,7 @@ public class TestWithConfiguration {
 
 
 
+
 In this example, workspace will be cleaned (all projects from workspace will be deleted) and JavaBrowsingPerspective will be opened.
 ### User defined requirement annotations
 ####Definition of user defined annotations
@@ -76,6 +77,7 @@ public class TestRequirement implements Requirement<TestReq> {
 }
 ```
 [source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/requirement/simple/TestRequirement.java)
+
 
 
 
@@ -136,6 +138,7 @@ public class TestRequirementWithField implements Requirement<TestReqWithField> {
 
 
 
+
 ####Usage of user defined annotations
 Usage is pretty straightforward:
 ```java
@@ -160,6 +163,7 @@ public class TestsWithRequirements {
 }
 ```
 [source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/test/TestsWithRequirements.java)
+
 
 
 
