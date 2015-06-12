@@ -39,6 +39,7 @@ public class TestWithCleanWorkspaceRequirement {
 
 
 
+
 This simple example demonstrates cleaning workspace before test cases are executed.
 
 - OpenPerspectiveRequirement
@@ -65,6 +66,7 @@ public class TestWithOpenPerspectiveRequirement {
 }
 ```
 [source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/test/TestWithOpenPerspectiveRequirement.java)
+
 
 
 
