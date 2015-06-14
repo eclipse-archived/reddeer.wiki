@@ -46,6 +46,7 @@ public class DatabaseTest {
 
 
 
+
 ## Example of Database configuration file
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -68,6 +69,7 @@ public class DatabaseTest {
 </testrun>
 ```
 [source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/DatabaseRequirement.xml)
+
 
 
 
