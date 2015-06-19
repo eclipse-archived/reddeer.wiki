@@ -42,6 +42,7 @@ public class Tests {
 
 
 
+
 ###Basic testsuite with multiple test classes
 With RedDeer you can create test suites with multiple classes the same way it is with JUnit4 (by using `@SuiteClasses` annotation)
 ```java
@@ -63,6 +64,7 @@ public class TestsSuite {
 }
 ```
 [source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/suite/TestsSuite.java)
+
 
 
 
@@ -117,6 +119,7 @@ public class MyTestSuite extends RedDeerSuite {
 }
 ```
 [source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/suite/MyTestSuite.java)
+
 
 
 
