@@ -74,6 +74,7 @@ public class OpenConsoleViewRequirement implements Requirement<OpenConsoleView> 
 
 
 
+
 Purpose of this example is just show how to create your own requirement. Requirements are useful when you are dealing with more complex actions like preparing database (e.g. creating tables and adding required records) or preparing server (e.g. adding and running server specified in user xml).
 
 See also [Requirements page](/jboss-reddeer/reddeer/wiki/Requirements) and [Test configuration page](/jboss-reddeer/reddeer/wiki/Tests-configuration)
