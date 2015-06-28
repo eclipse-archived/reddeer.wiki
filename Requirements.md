@@ -72,6 +72,7 @@ public class AdminUserTest {
 
 
 
+
 #### Requirement Fulfilling Class
 This is how you create a class for fulfilling the declared requirement (the annotation needs to be an inner member of the class implementing Requirement interface)
 ```java
@@ -140,6 +141,7 @@ public class AdminUserRequirement implements Requirement {
 
 
 
+
 ***
 
 ## Requirement with Parameters<a name="parameters">&nbsp;</a>
@@ -169,6 +171,7 @@ public class UserTest {
 }
 ```
 [source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/test/UserTest.java)
+
 
 
 
@@ -266,6 +269,7 @@ public class UserRequirement implements Requirement<UserRequirement.User> {
 
 
 
+
 ***
 
 ### Requirements Configuration
@@ -311,6 +315,7 @@ You probably do not want to hard-code some database information into your Java c
 </testrun>
 ```
 [source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/UserRequirement.xml)
+
 
 
 
