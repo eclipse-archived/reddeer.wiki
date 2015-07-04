@@ -63,6 +63,7 @@ public class EditorTest {
 
 
 
+
 This is the most basic test scenario. This test focuses currently active editor (editor which is currently visible), execute some desired actions and save&close the editor - `close(boolean save)`.
 
 ## QuickFix
@@ -125,6 +126,7 @@ public class QuickFixTest {
 
 
 
+
 ## CodeCompletion
 All editors extending AbstractEditor can use code assistant. Code Assist is always invokend using proper key combination. If none is found, code assist will fail.
 
@@ -150,6 +152,7 @@ public class CodeCompletionTest {
 }
 ```
 [source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/test/CodeCompletionTest.java)
+
 
 
 
@@ -250,6 +253,7 @@ public class OpenOnTest {
 
 
 
+
 ## Validation markers
 It's also possible to check validation markers. Also As-You-Type markers are supported.
 
@@ -285,6 +289,7 @@ public class MarkersValidationTest {
 }
 ```
 [source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/test/MarkersValidationTest.java)
+
 
 
 
