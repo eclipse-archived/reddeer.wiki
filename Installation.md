@@ -8,7 +8,7 @@ http://download.jboss.org/jbosstools/updates/stable/luna/core/reddeer/0.7.0/
 ```
 For last nightly development version built from master (0.8.0-SNAPSHOT) - for Luna
 ```
-http://download.jboss.org/jbosstools/snapshots/builds/RedDeer_master/
+http://download.jboss.org/jbosstools/mars/snapshots/builds/reddeer_master/
 ```
 
 ## Older versions
