@@ -1,7 +1,7 @@
 Since version <VERZE>, RedDeer is capable of running parameterized tests (similar to JUnit parameterized tests).
 
 Usage is more or less same as usage of pure JUnit parameterized tests (as RedDeer builds on top of that) with few differences:
-* There is no need to use `@RunWith(Parameterized.class). For tests class to be recognized as parameterized, the class has to contain method annotated `@Parameters`.
+* There is no need to use `@RunWith(Parameterized.class)`. For tests class to be recognized as parameterized, the class has to contain method annotated `@Parameters`.
 * If user want's to use requirements & other RedDeer specific functionality, he has to annotate that class with `@UseParametersRunnerFactory(ParameterizedRequirementsRunnerFactory.class)`.
 
 Parameters could be passed using constructor, or injected into class using anontation `@Parameter` as it is in pure JUnit parameterized tests.
