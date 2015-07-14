@@ -1,4 +1,4 @@
-Since version <VERZE>, RedDeer is capable of running parameterized tests (similar to JUnit parameterized tests).
+Since version 0.8, RedDeer is capable of running parameterized tests (similar to JUnit parameterized tests).
 
 Usage is more or less same as usage of pure JUnit parameterized tests (as RedDeer builds on top of that) with few differences:
 * There is no need to use `@RunWith(Parameterized.class)`. For tests class to be recognized as parameterized, the class has to contain method annotated `@Parameters`.
@@ -7,7 +7,7 @@ Usage is more or less same as usage of pure JUnit parameterized tests (as RedDee
 Parameters could be passed using constructor, or injected into class using anontation `@Parameter` as it is in pure JUnit parameterized tests.
 ### Simple example
 The simplest example would be
-```
+```java
 package test.pkg;
 
 <imports>
@@ -41,7 +41,7 @@ Exact result of such test will look like:
 ### Advanced example with test suite and ServerRequirements
 In this example we will have one top test suite class, which will contain two test classes (one is parameterized, one isn't).
 We will see how parameterized tests can be named and how parameterized tests work together with requirements.
-```
+```java
 package test.pkg;
 
 <imports>
@@ -52,7 +52,7 @@ public class MyTestSuite {
 }
 ```
 
-```
+```java
 package test.pkg;
 
 <imports>
@@ -71,7 +71,7 @@ public class MySimpleTestClass {
 }
 ```
 
-```
+```java
 package test.pkg;
 
 import java.util.ArrayList;
