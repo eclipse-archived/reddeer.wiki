@@ -94,6 +94,7 @@ RedDeer provides UI tooling for more comfortable running and generating RedDeer 
 * [[RedDeer Spy View |RedDeer-Spy-view]]
 
 ### Other topics
+* [[Capturing screenshots | Custom-screenshot-capturing]]
 * [[RedDeer logging | RedDeer-logging-system]]
 * [[Debugging RedDeer | Debugging-RedDeer ]]
 * [[Howto build RedDeer  | Building-RedDeer]]
