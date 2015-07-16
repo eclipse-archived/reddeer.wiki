@@ -8,9 +8,17 @@ Parameters could be passed using constructor, or injected into class using anont
 ### Simple example
 The simplest example would be
 ```java
-package test.pkg;
+package org.jboss.reddeer.snippet.runner.parameterized;
 
-<imports>
+import java.util.Arrays;
+import java.util.Collection;
+
+import org.jboss.reddeer.junit.internal.runner.ParameterizedRequirementsRunnerFactory;
+import org.jboss.reddeer.junit.runner.RedDeerSuite;
+import org.junit.Test;
+import org.junit.runner.RunWith;
+import org.junit.runners.Parameterized.Parameters;
+import org.junit.runners.Parameterized.UseParametersRunnerFactory;
 
 @RunWith(RedDeerSuite.class)
 @UseParametersRunnerFactory(ParameterizedRequirementsRunnerFactory.class)
@@ -34,6 +42,7 @@ public class SimplestParameterizedTest {
 
 }
 ```
+[source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/runner/parameterized/SimplestParameterizedTest.java)
 This would result into all test methods from class `SimplestParameterizedTest` to be run five times (once for each argument).
 Exact result of such test will look like:
 [[img/ParameterizedTestsResult1.png]]
@@ -42,46 +51,58 @@ Exact result of such test will look like:
 In this example we will have one top test suite class, which will contain two test classes (one is parameterized, one isn't).
 We will see how parameterized tests can be named and how parameterized tests work together with requirements.
 ```java
-package test.pkg;
+package org.jboss.reddeer.snippet.runner.parameterized;
 
-<imports>
+import org.jboss.reddeer.junit.runner.RedDeerSuite;
+import org.junit.runner.RunWith;
+import org.junit.runners.Suite.SuiteClasses;
 
 @RunWith(RedDeerSuite.class)
 @SuiteClasses({MyParameterizedTestClass.class, MySimpleTestClass.class})
 public class MyTestSuite {
+
 }
 ```
+[source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/runner/parameterized/MyTestSuite.java)
 
 ```java
-package test.pkg;
+package org.jboss.reddeer.snippet.runner.parameterized;
 
-<imports>
+import org.junit.Test;
 
 public class MySimpleTestClass {
 
 	@Test
-	public void SimpleTestClassTest1(){
-		System.out.println("SimpleTest1");
+	public void simpleTestClassTest1(){
+		System.out.println("MySimpleTestClassTest1");
 	}
 	
 	@Test
-	public void SimpleTestClassTest2(){
-		System.out.println("SimpleTest2");
+	public void simpleTestClassTest2(){
+		System.out.println("ySimpleTestClassTest1");
 	}
 }
 ```
+[source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/runner/parameterized/MySimpleTestClass.java)
 
 ```java
-package test.pkg;
+package org.jboss.reddeer.snippet.runner.parameterized;
 
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.List;
 
-<imports>
+import org.jboss.reddeer.junit.internal.runner.ParameterizedRequirementsRunnerFactory;
+import org.jboss.reddeer.junit.requirement.inject.InjectRequirement;
+import org.jboss.reddeer.requirements.server.ServerReqState;
+import org.jboss.reddeer.requirements.server.apache.tomcat.ServerRequirement;
+import org.jboss.reddeer.requirements.server.apache.tomcat.ServerRequirement.ApacheTomcatServer;
+import org.junit.Test;
+import org.junit.runners.Parameterized.Parameters;
+import org.junit.runners.Parameterized.UseParametersRunnerFactory;
 
 @UseParametersRunnerFactory(ParameterizedRequirementsRunnerFactory.class)
-@JBossServer(type = ServerReqType.ANY, state = ServerReqState.RUNNING)
+@ApacheTomcatServer(state = ServerReqState.RUNNING)
 public class MyParameterizedTestClass {
 	
 	@InjectRequirement
@@ -102,17 +123,18 @@ public class MyParameterizedTestClass {
 	}
 
 	@Test
-	public void ParameterizedTest1() {
+	public void parameterizedTest1() {
 		System.out.println("ParameterizedTest1 "+argument +" "+ req.getServerNameLabelText(req.getConfig()));
 	}
 
 	@Test
-	public void ParameterizedTest2() {
+	public void parameterizedTest2() {
 		System.out.println("ParameterizedTest2 "+argument+" "+ req.getServerNameLabelText(req.getConfig()));
 	}
 
 }
 ```
+[source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/runner/parameterized/MyParameterizedTestClass.java)
 
 
 And the result is:
