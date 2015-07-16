@@ -1,5 +1,5 @@
 ## About Spy view
-RedDeer Spy view provides tracking of widgets inside an Eclipse application. In opposite to SWTBot Spy view, RedDeer spy view provides more meaningful and clean way to track widgets and their information.
+RedDeer Spy view provides tracking of widgets inside an Eclipse application. RedDeer spy view provides meaningful and clean way to track widgets and their information.
 [[img/reddeer_spy_view.png]]
 
 ## How to use
