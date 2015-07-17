@@ -91,7 +91,8 @@ This is key API for building functional tests by using RedDeer
 RedDeer provides UI tooling for more comfortable running and generating RedDeer tests and projects
 * [[RedDeer Project Wizard | RedDeer-Project-Wizard]]
 * [[RedDeer Runner | RedDeer-Runner]]
-* [[RedDeer Spy View |RedDeer-Spy-view]]
+* [[RedDeer Spy View | RedDeer-Spy-view]]
+* [[RedDeer Log Parser | RedDeer-Log-Parser]]
 
 ### Other topics
 * [[Capturing screenshots | Custom-screenshot-capturing]]
