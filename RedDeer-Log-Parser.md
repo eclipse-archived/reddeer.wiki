@@ -27,11 +27,13 @@ Each parse rule has these attributes:
 
 To specify log file location and assign parse rules to log open Log Parser view included in RedDeer Tools view category and choose Add Log tool item from Log Parser view tool bar
 
-[[img/log_parser_view]]
+[[img/log_parser_view.png]]
 
 ### Display parsed log in customized Eclipse editor
 
-To open parsed log in Eclipse editor just double click on log in Log Parser view or choose Parse Log tool item from Log Parser view tool bar. It will open log in Log Parser editor which contains two tabs on the first tab is displayed parsed and formatted log and on second tab is displayed original log. Log is open in read-only mode. Via context menu in parsed log user can display currently line selected in parsed log in original log to see more context for particular line in parsed log
+To open parsed log in Eclipse editor just double click on log in Log Parser view or choose Parse Log tool item from Log Parser view tool bar. It will open log in Log Parser editor which contains two tabs on the first tab is displayed parsed and formatted log and on second tab is displayed original log.
+Log is open in read-only mode.
+Via context menu in parsed log user can display currently line selected in parsed log in original log to see more context for particular line in parsed log
 
 [[img/log_parser_parsed_log.png]]
 
