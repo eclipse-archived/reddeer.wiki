@@ -35,7 +35,7 @@ To open parsed log in Eclipse editor just double click on log in Log Parser view
 
 Log is open in read-only mode.
 
-Via context menu in parsed log user can display currently line selected in parsed log in original log to see more context for particular line in parsed log
+Via context menu in parsed log user can display currently line selected in parsed log in original log to see more context for particular line in parsed log.
 
 [[img/log_parser_parsed_log.png]]
 
