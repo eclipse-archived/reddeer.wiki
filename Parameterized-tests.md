@@ -43,6 +43,7 @@ public class SimplestParameterizedTest {
 }
 ```
 [source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/runner/parameterized/SimplestParameterizedTest.java)
+
 This would result into all test methods from class `SimplestParameterizedTest` to be run five times (once for each argument).
 Exact result of such test will look like:
 [[img/ParameterizedTestsResult1.png]]
