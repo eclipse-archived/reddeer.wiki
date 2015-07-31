@@ -20,8 +20,8 @@ Each parse rule has these attributes:
 * exclude regex - regular expression which log line has to match to be excluded from parsed log even line would be included by include regex
 * indent - indent for line displayed in parsed log
 * prefix - prefix added to line included in parsed log
-* display lines before - specify how many lines from original log preceding line will be included in parsed log will be also included in parsed log
-* display lines after - specify how many lines from original log following line will be included in parsed log will be also included in parsed log
+* display lines before - number of lines preceding a matching line of the original log displayed in the parsed log
+* display lines after - number of lines following a matching line of the original log displayed in the parsed log
 
 ### Specify log file location and assign defined parse rules to log
 
