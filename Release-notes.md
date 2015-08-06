@@ -1,5 +1,22 @@
 # Release notes
 
+### 0.8.0 (2015-08-06)
+RedDeer 0.8 supports Eclipse Mars (EE). This version was mainly about architecture improvement, related refactoring and lot of bug fixes. Still you can fine also multiple new features and enhancements. In terms of architecture lots of underlying functionality went into o.j.r.common and mainly o.j.r.core plugin. This helped us to avoid multiple cross dependency issues we have faced. 
+
+You can also find some new features/API like:
+
+Utility Project Wizard
+Property Dialog 
+Log Parser - https://github.com/jboss-reddeer/reddeer/wiki/RedDeer-Log-Parser
+RedDeer Spy View - https://github.com/jboss-reddeer/reddeer/wiki/RedDeer-Spy-view
+User Profile support - https://github.com/jboss-reddeer/reddeer/wiki/User-Profile
+
+Now when you're creating test plugin you can simply add
+o.j.r.go dependency and start coding 
+
+Also many (~70) bug fixes and other issues (~180 in total) resolved [[ here | https://github.com/jboss-reddeer/reddeer/issues?q=milestone%3A0.8.0 ]]
+
+[1] https://github.com/jboss-reddeer/reddeer/issues?q=milestone%3A0.8.0+is%3Aclosed
 ### 0.7.0 (2015-03-17) - version for Luna
 * Add isActive method for View  
 * Create WorkbenchHandler (View + Editor handler) 
