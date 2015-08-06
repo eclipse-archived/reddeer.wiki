@@ -1,7 +1,7 @@
 # Release notes
 
 ### 0.8.0 (2015-08-06)
-RedDeer 0.8 supports Eclipse Mars (EE). This version was mainly about architecture improvement, related refactoring and lot of bug fixes. Still you can fine also multiple new features and enhancements. In terms of architecture lots of underlying functionality went into o.j.r.common and mainly o.j.r.core plugin. This helped us to avoid multiple cross dependency issues we have faced. 
+RedDeer 0.8 supports Eclipse Mars (EE). This version is mainly about architecture improvements, related re-factoring and lot of bug fixes. In terms of these changes lots of underlying functionality went into o.j.r.common and mainly to o.j.r.core plugin. This helped us to keep architecture cleaner and  to avoid cross dependency issues we have faced. Still you can also find multiple API and tooling features and enhancements in this release, for example:
 
 You can also find some new features/API like:
 
