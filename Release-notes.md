@@ -16,7 +16,6 @@ o.j.r.go dependency and start coding
 
 Also many (~70) bug fixes and other issues (~180 in total) resolved [[ here | https://github.com/jboss-reddeer/reddeer/issues?q=milestone%3A0.8.0 ]]
 
-[1] https://github.com/jboss-reddeer/reddeer/issues?q=milestone%3A0.8.0+is%3Aclosed
 ### 0.7.0 (2015-03-17) - version for Luna
 * Add isActive method for View  
 * Create WorkbenchHandler (View + Editor handler) 
