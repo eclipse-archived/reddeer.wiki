@@ -79,6 +79,7 @@ This is key API for building functional tests by using RedDeer
   * [Runtime Preferences](Runtime-Preferences)
 * [[Database Connection Profiles]]
 * [[SecureStorage]]
+* [[Project and Project items | Projects-and-Project-items]]
 * [[Custom Project|Custom-Project]]
 * [[Editors]]
 
