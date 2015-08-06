@@ -7,9 +7,9 @@ You can also find some new features/API like:
 
 Utility Project Wizard
 Property Dialog 
-[[ Log Parser | https://github.com/jboss-reddeer/reddeer/wiki/RedDeer-Log-Parser ]]
-[[ RedDeer Spy View | https://github.com/jboss-reddeer/reddeer/wiki/RedDeer-Spy-view ]]
-[[ User Profile support | https://github.com/jboss-reddeer/reddeer/wiki/User-Profile ]]
+*  [[ Log Parser | https://github.com/jboss-reddeer/reddeer/wiki/RedDeer-Log-Parser ]]
+*  [[ RedDeer Spy View | https://github.com/jboss-reddeer/reddeer/wiki/RedDeer-Spy-view ]]
+*  [[ User Profile support | https://github.com/jboss-reddeer/reddeer/wiki/User-Profile ]]
 
 Now when you're creating test plugin you can simply add
 o.j.r.go dependency and start coding 
