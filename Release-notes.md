@@ -5,8 +5,8 @@ RedDeer 0.8 supports Eclipse Mars (EE). This version was mainly about architectu
 
 You can also find some new features/API like:
 
-Utility Project Wizard
-Property Dialog 
+*  Utility Project Wizard
+*  Property Dialog 
 *  [[ Log Parser | https://github.com/jboss-reddeer/reddeer/wiki/RedDeer-Log-Parser ]]
 *  [[ RedDeer Spy View | https://github.com/jboss-reddeer/reddeer/wiki/RedDeer-Spy-view ]]
 *  [[ User Profile support | https://github.com/jboss-reddeer/reddeer/wiki/User-Profile ]]
