@@ -75,7 +75,7 @@ This is key API for building functional tests by using RedDeer
   * [Error Log View](Error-Log-View)
   * [Servers View](Servers-View)
   * [Result View / SQL Results View ] (Result View-(SQL-Results))
-* [[Preferences]] 
+* [[Preferences and Properties]] 
   * [Runtime Preferences](Runtime-Preferences)
 * [[Database Connection Profiles]]
 * [[SecureStorage]]
