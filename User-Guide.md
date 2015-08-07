@@ -95,6 +95,7 @@ RedDeer provides UI tooling for more comfortable running and generating RedDeer 
 * [[RedDeer Project Wizard | RedDeer-Project-Wizard]]
 * [[RedDeer Runner | RedDeer-Runner]]
 * [[RedDeer Spy View | RedDeer-Spy-view]]
+* [[RedDeer GEF Spy View | RedDeer-GEF-Spy-view ]]
 * [[RedDeer Log Parser | RedDeer-Log-Parser]]
 
 ### Other topics
