@@ -178,10 +178,10 @@ public class AdminUserRequirement implements Requirement {
 
 ## Requirement with Parameters<a name="parameters">&nbsp;</a>
 ### Requirement with Parameters
-A requirement with parameters consists of an annotation with one or more several parameters and a  fulfilling class that can access those parameters.
+A requirement with parameters consists of an annotation with one or more parameters and a fulfilling class that can access those parameters.
 
 #### Example
-If you do not want a special requirement for each database user you can create an annotation with a user name parameter. The requirement fulfilling class code will have access to that parameter and will create  appropriate users in the database if needed.
+If you want to specify the user name you can create an annotation with a user name parameter. The requirement fulfilling class code will have access to that parameter and will create  appropriate user in the database if needed.
 
 #### Requirement usage
 This is how you declare the requirement that a user with name ''admin'' has to be present in the database:
