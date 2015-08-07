@@ -13,4 +13,87 @@ Once you have opened the dialog you need to instantiate the PreferencePage / Pro
 
 Here is a small example of how to work with preferences. 
 
+```java 
+package org.jboss.reddeer.snippet.preference;
+
+import static org.junit.Assert.assertTrue;
+
+import org.jboss.reddeer.eclipse.m2e.core.ui.preferences.MavenPreferencePage;
+import org.jboss.reddeer.jface.preference.PreferenceDialog;
+import org.jboss.reddeer.junit.runner.RedDeerSuite;
+import org.jboss.reddeer.workbench.ui.dialogs.WorkbenchPreferenceDialog;
+import org.junit.Test;
+import org.junit.runner.RunWith;
+
+@RunWith(RedDeerSuite.class)
+public class MavenPreferencePageTest {
+
+	@Test
+	public void test() {
+		// create instances of dialog and page
+		PreferenceDialog dialog = new WorkbenchPreferenceDialog();
+		MavenPreferencePage page = new MavenPreferencePage();
+		
+		// open the dialog using Eclipse top menu
+		dialog.open();
+		// select page in the left menu
+		dialog.select(page);
+		
+		// work with the page
+		page.setDebugOutput(true);
+		assertTrue(page.isDebugOutputChecked());
+		
+		// press OK button to store the values and close the dialog
+		dialog.ok();
+	}
+}
+```
+[source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/preference/MavenPreferencePageTest.java)
+
 And how to work with properties.
+
+```java 
+package org.jboss.reddeer.snippet.preference;
+
+import static org.junit.Assert.assertTrue;
+
+import org.jboss.reddeer.eclipse.core.resources.Project;
+import org.jboss.reddeer.eclipse.jdt.ui.packageexplorer.PackageExplorer;
+import org.jboss.reddeer.eclipse.ui.dialogs.ExplorerItemPropertyDialog;
+import org.jboss.reddeer.eclipse.ui.dialogs.PropertyDialog;
+import org.jboss.reddeer.eclipse.wst.common.project.facet.ui.RuntimesPropertyPage;
+import org.junit.Test;
+
+public class RuntimesPropertyPageTest {
+
+	private static final String PROJECT = "test-project";
+	
+	private static final String SERVER = "test-server";
+
+	@Test
+	public void selectRuntime() {
+		// Create instances of dialog and page
+		PropertyDialog dialog = new ExplorerItemPropertyDialog(getProject());
+		RuntimesPropertyPage propertyPage = new RuntimesPropertyPage();
+
+		// open the dialog using context menu of the project
+		dialog.open();
+		// select page in the left menu
+		dialog.select(propertyPage);
+		
+		// work with the page
+		propertyPage.selectRuntime(SERVER);
+		assertTrue(propertyPage.getSelectedRuntimes().contains(SERVER));
+		
+		// press OK button to store the values and close the dialog
+		dialog.ok();
+	}
+
+	private Project getProject() {
+		PackageExplorer packageExplorer = new PackageExplorer();
+		packageExplorer.open();
+		return packageExplorer.getProject(PROJECT);
+	}
+}
+```
+[source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/preference/RuntimesPropertyPageTest.java)
