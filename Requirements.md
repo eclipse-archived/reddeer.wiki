@@ -161,7 +161,7 @@ public class UserRequirement implements Requirement<UserRequirement.User> {
 
 ***
 # Requirements with XML configuration file
-The Red Deer JUnit component provides support for easy test run configuration by providing its own XML schema. 
+The Red Deer JUnit component provides support for easy test run configuration by providing its own XML schema (http://www.jboss.org/schema/reddeer/RedDeerSchema.xsd). 
 
 To create a test run configuration you only need to create the XML file and point Red Deer either to that file or to the folder containing several XML configuration files by specifying the following property on the command line when you run your test:
 <pre>
@@ -177,7 +177,7 @@ The following sections describe each of these two approaches.
 
 ***
 ## Requirements with Property Based Configuration<a name="property">&nbsp;</a>
-This approach makes use of a simple, property based, configuration in a Red Deer configuration file. This approach requires a mandatory XSD schema. In the future, this schema will be available on public site. Until then you need to have it locally available in the configuration validation phase (you can download it here: https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.junit/resources/RedDeerRequirements.xsd).
+This approach makes use of a simple, property based, configuration in a Red Deer configuration file. 
 
 #### Example
 You probably do not want to hard-code some database information into your Java code. Instead, you can put that information into a Red Deer configuration file:
