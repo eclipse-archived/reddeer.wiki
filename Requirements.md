@@ -4,18 +4,21 @@ A requirement represents one prerequisite required by a test (e.g. created user 
 
 The biggest difference between a Red Deer requirement and the the @BeforeClass annotation from the JUnit framework is that if a requirement cannot be fulfilled the test is not executed. This is implemented via RedDeerSuite class therefore all tests requiring requirement functionality has to be run with RedDeerSuite suite i. e. has to be annotated with annotation @RunWith(RedDeerSuite.class)
 
-There are (4) ways to define requirements:
+There are 4 ways how to define requirements:
+
+Requirements without XML configuration file
 * **[Simple Requirement](/jboss-reddeer/reddeer/wiki/Requirements#wiki-simple)**
 * **[Requirement with Parameters](/jboss-reddeer/reddeer/wiki/Requirements#wiki-parameters)**
+
+Requirements with XML configuration file
 * **[Requirement with Property Based Configuration](/jboss-reddeer/reddeer/wiki/Requirements#wiki-property)**
-* **[Requirement with a Custom Schema](/jboss-reddeer/reddeer/wiki/Requirements#wiki-custom)**
+* **[Requirement with a Custom Schema Configuration](/jboss-reddeer/reddeer/wiki/Requirements#wiki-custom)**
 
 Complete source code of used code snippets could be found here [RedDeer Examples](https://github.com/jboss-reddeer/reddeer/tree/master/plugins/org.jboss.reddeer.examples). To use it just clone [RedDeer repo](https://github.com/jboss-reddeer/reddeer) and import org.jboss.reddeer.examples plugin to Eclipse workspace.
 
 ***
-
+# Requirements without XML configuration file
 ## Simple Requirement<a name="simple">&nbsp;</a>
-### Simple Requirement
 A simple requirement consists of just an annotation without any parameters and the fulfilling class.
 
 #### Example
@@ -44,50 +47,6 @@ public class AdminUserTest {
 
 ```
 [source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/test/AdminUserTest.java)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 #### Requirement Fulfilling Class
 This is how you create a class for fulfilling the declared requirement (the annotation needs to be an inner member of the class implementing Requirement interface)
@@ -130,60 +89,13 @@ public class AdminUserRequirement implements Requirement {
 ```
 [source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/requirement/AdminUserRequirement.java)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ***
-
 ## Requirement with Parameters<a name="parameters">&nbsp;</a>
-### Requirement with Parameters
 A requirement with parameters consists of an annotation with one or more parameters and a fulfilling class that can access those parameters.
 
 #### Example
 If you want to specify the user name you can create an annotation with a user name parameter. The requirement fulfilling class code will have access to that parameter and will create  appropriate user in the database if needed.
 
-#### Requirement usage
 This is how you declare the requirement that a user with name ''admin'' has to be present in the database:
 ```java
 package org.jboss.reddeer.snippet.test;
@@ -203,49 +115,6 @@ public class UserTest {
 }
 ```
 [source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/test/UserTest.java)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 #### Requirement Fulfilling Class
 This is how you access the parameters of the declared annotation.
@@ -290,53 +159,8 @@ public class UserRequirement implements Requirement<UserRequirement.User> {
 ```
 [source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/requirement/UserRequirement.java)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ***
-
-### Requirements Configuration
+# Requirements with XML configuration file
 The Red Deer JUnit component provides support for easy test run configuration by providing its own XML schema. 
 
 To create a test run configuration you only need to create the XML file and point Red Deer either to that file or to the folder containing several XML configuration files by specifying the following property on the command line when you run your test:
@@ -352,9 +176,7 @@ You can make use of this configuration file to configure your own requirements i
 The following sections describe each of these two approaches.
 
 ***
-
 ## Requirements with Property Based Configuration<a name="property">&nbsp;</a>
-### Approach 1 - Requirements with Property Based Configuration
 This approach makes use of a simple, property based, configuration in a Red Deer configuration file. This approach requires a mandatory XSD schema. In the future, this schema will be available on public site. Until then you need to have it locally available in the configuration validation phase (you can download it here: https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.junit/resources/RedDeerRequirements.xsd).
 
 #### Example
@@ -379,50 +201,6 @@ You probably do not want to hard-code some database information into your Java c
 </testrun>
 ```
 [source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/UserRequirement.xml)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 #### Requirement usage
 This is how you declare the requirement that user with name ''admin'' has to be present in the database:
@@ -474,9 +252,7 @@ public class UserRequirement implements Requirement<User>, PropertyConfiguration
 ```
 
 ***
-
 ## Requirements with a Custom Schema<a name="custom">&nbsp;</a>
-### Approach 2 - Requirements with a Custom Schema
 This approach makes use of a Red Deer configuration file but also provides its own XML schema. This is more complex than a property based configuration but has the advantages of:
 
 * Protects you from making typo errors
