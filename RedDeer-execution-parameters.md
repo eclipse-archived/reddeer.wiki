@@ -1,12 +1,13 @@
+Note: since 0.8 all RD properties must start with reddeer.* prefix. 
 ### Debugging parameters
 | Parameter | Default value | Type | Description | Source |
 | ------ | ----------- | ----------- | ----------- | ----------- |
-| logMessageFilter | ALL | pipe separated string | filters log messages according to settings. Possible values are ``` none,trace,debug,error,warn,info,step,error,fatal,all ```. Values are not case sensitive.
-| logLevel | ALL | string | filters log messages according to settings. Possible values are ``` none,trace,debug,error,warn,info,step,error,fatal,all ```. Values are not case sensitive. | ExecutionSettings |
-| pauseFailedTest | false | boolean | When test fails it pauses next execution until return is pressed | ExecutionSettings |
-| recordScreenCast | false | boolean | Record screencast of test execution when true  | RequirementsRunner |
-| relativeScreenshotDirectory | not set | String | Captures screenshot of failed jobs into given directory | CaptureScreenshot | 
-|captureScreenshot| not set | String | If set to "true" or null then screenshots are being captured. Otherwise screenshots are not taken.|CaptureScreenshot|
+| reddeer.logMessageFilter | ALL | pipe separated string | filters log messages according to settings. Possible values are ``` none,trace,debug,error,warn,info,step,error,fatal,all ```. Values are not case sensitive.
+| reddeer.logLevel | ALL | string | filters log messages according to settings. Possible values are ``` none,trace,debug,error,warn,info,step,error,fatal,all ```. Values are not case sensitive. | ExecutionSettings |
+| reddeer.pauseFailedTest | false | boolean | When test fails it pauses next execution until return is pressed | ExecutionSettings |
+| reddeer.recordScreenCast | false | boolean | Record screencast of test execution when true  | RequirementsRunner |
+| reddeer.relativeScreenshotDirectory | not set | String | Captures screenshot of failed jobs into given directory | CaptureScreenshot | 
+|reddeer.captureScreenshot| not set | String | If set to "true" or null then screenshots are being captured. Otherwise screenshots are not taken.|CaptureScreenshot|
 
 
 ### JUnit extensions
