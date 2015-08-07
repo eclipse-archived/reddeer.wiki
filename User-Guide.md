@@ -100,6 +100,7 @@ RedDeer provides UI tooling for more comfortable running and generating RedDeer 
 
 ### Other topics
 * [[Capturing screenshots | Custom-screenshot-capturing]]
+* [[ User Profile | User-Profile ]]
 * [[RedDeer logging | RedDeer-logging-system]]
 * [[Debugging RedDeer | Debugging-RedDeer ]]
 * [[Howto build RedDeer  | Building-RedDeer]]
