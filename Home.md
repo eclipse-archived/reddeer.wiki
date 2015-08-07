@@ -9,12 +9,14 @@ Simplified RedDeer structure
 
 Note that RedDeer is still in incubation phase until version 1.0 so API can change between each version. 
 
-2015-03-17 RedDeer 0.7.0 (luna version) released!
+2015-08-06 RedDeer 0.8.0 (Mars version) release!
 
-2014-09-10 RedDeer 0.6.0 (luna version) released!
+2015-03-17 RedDeer 0.7.0 (Luna version) released!
 
-2014-04-07 RedDeer 0.5.0 (luna version) released!
+2014-09-10 RedDeer 0.6.0 (Luna version) released!
 
-2013-12-19 RedDeer 0.4.1 (kepler service version) released!
+2014-04-07 RedDeer 0.5.0 (Luna version) released!
 
-2013-10-03 RedDeer 0.4.0 (kepler version) released!
+2013-12-19 RedDeer 0.4.1 (Kepler SR version) released!
+
+2013-10-03 RedDeer 0.4.0 (Kepler version) released!
