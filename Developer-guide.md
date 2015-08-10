@@ -27,7 +27,7 @@ Once the commit is pushed to your branch, convert issue to pull request using hu
 ### Most often issues preventing code from being accepted:
 1. Code doesn't fix the problem.
 1. Missing tests.
-1. Missing javadoc for all public members (except test methods).
+1. Missing javadoc for all public members for API (for tests and tooling it is optional)
 1. Duplicated code.
 1. Missing related doc issue if it is needed.
 1. Multiple commits in the PR.
