@@ -54,6 +54,9 @@ Once the commit is pushed to your branch, convert issue to pull request using hu
 1. (DR) If there is still some work to do, [docReviewer]_ prefix and review_required label are removed. Go back to step 2.
 1. (DR) [docReviewer]_ prefix is removed and issue is closed.
 
+#### See also
+1. [[ How to update snippets and examples | How-to-update-snippets-and-examples ]]
+
 ##### Legend
 * D - developer/contributor
 * A - automated (jenkins, etc.), no user action is required
