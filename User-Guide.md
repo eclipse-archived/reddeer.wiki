@@ -19,6 +19,7 @@ This provides runners and configuration support for your functional tests
 * [[Running tests | Running-RedDeer-tests]]
 * [[JUnit test extensions | JUnit-test-extensions]]
 * [[Parameterized tests | Parameterized-tests ]]
+* [[Conditional running of tests | Conditional-Running-of-Tests]]
 
 ### Fundamentals
 This section provides basic understanding of basic building stones of low-level RedDeer
