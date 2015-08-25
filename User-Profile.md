@@ -4,7 +4,9 @@ These default values are specified for particular user and will be used across a
 
 To define user specific default values for RedDeer Test run configuration just create standard properties file called `.reddeer` directly in user home directory. This file should contain all [RedDeer execution parameters](RedDeer-execution-parameters) and their respective default values user want to have properly initialized.
 
-User could use one special property `vmArgs` and this property can be used to specify arguments for Virtual Machine of running test. These arguments will be added to VM arguments on Arguments tab of run configuration.
+User could use special property `vmArgs` and this property can be used to specify arguments for Virtual Machine of running test. These arguments will be added to VM arguments on Arguments tab of run configuration.
+
+The second special property is `programArgs` and this property can be used to specify program arguments for Eclipse instance of running test. These arguments will be added to Program arguments on Arguments tab of run configuration.
 
 ## RedDeer user profile usage example for Linux
 
