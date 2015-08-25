@@ -1,6 +1,7 @@
-A requirement represents one prerequisite required by a test (e.g. created user or running server). Each requirement consists of two parts:
+A requirement represents one prerequisite required by a test (e.g. created user or running server). Each requirement consists of three parts:
  * requirement declaration (in a form of annotation)
  * code for fulfilling the requirement (java class)
+ * code for cleaning up after requirement (java class)
 
 The biggest difference between a Red Deer requirement and the the @BeforeClass annotation from the JUnit framework is that if a requirement cannot be fulfilled the test is not executed. This is implemented via RedDeerSuite class therefore all tests requiring requirement functionality has to be run with RedDeerSuite suite i. e. has to be annotated with annotation @RunWith(RedDeerSuite.class)
 
