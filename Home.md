@@ -11,7 +11,7 @@ Simplified RedDeer structure
 
 Note that RedDeer is still in incubation phase until version 1.0 so API can change between each version. 
 
-2015-08-06 RedDeer 0.8.0 (Mars version) release!
+2015-08-06 RedDeer 0.8.0 (Mars version) released!
 
 2015-03-17 RedDeer 0.7.0 (Luna version) released!
 
