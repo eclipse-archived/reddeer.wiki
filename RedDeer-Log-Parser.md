@@ -1,6 +1,6 @@
 RedDeer Log Parser is a tool providing mechanism to parse content of log file dependent on defined rules and display parsed log file nicely formatted in customized Eclipse editor. Main purpose of this tool is to make it easier for users to find and display important information from long log file created during RedDeer test.
 
-For a quick start watch this [RedDeer Log Parser screencast](https://www.youtube.com/watch?v=tKl9qjhIM-I)
+For a quick start watch [RedDeer Log Parser screencast](https://www.youtube.com/watch?v=tKl9qjhIM-I).
 
 ### How it works
 
