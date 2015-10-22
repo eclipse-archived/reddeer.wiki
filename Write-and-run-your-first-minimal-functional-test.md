@@ -1,30 +1,13 @@
-This section describes how to create and run your first Red Deer test from scratch. 
-
-### Step 1 - Install Eclipse
-For this illustration, we'll use Kepler and assume that you already have it installed.
-
-###Step 2 - Install Red Deer into Eclipse
-In Eclipse, navigate to: Help->Install New Software:
-
-Then, enter the Red Deer update site URL. For this illustration, we'll use the latest stable version (0.4.0):
-```
-http://download.jboss.org/jbosstools/updates/stable/kepler/core/reddeer/0.4.0/
-```
-[[img/install_reddeer.png]]
-
-See also [Installation page](https://github.com/jboss-reddeer/reddeer/wiki/Installation) for more details on installing Red Deer
-
-After Red Deer is installed, you can create your first Red Deer project.
-
-###Step 3 - Create a new Project of Type "Red Deer Test"
-To create the new Red Deer test project, select New->Project->Other->Red Deer Test:
+###Step 1 - Create a new project of type "Red Deer Test"
+To create a new Red Deer test project, select New -> Project -> Other -> Red Deer Test:
 
 [[img/new_reddeer_project.png]]
 
-After the empty project is created by the wizard, you can define a package and create a test class. 
+Once an empty project is created by the wizard, you can define a package and create a test class. 
 
-### Step 4 - Add the Test Class Source Code
-Here's the code for a minimal functional test. The test will verify that the eclipse configuration is not empty. 
+
+### Step 2 - Write your first test
+Here's the code for a minimal functional test. This test verifies whether Eclipse configuration is empty or not.
 
 ```java
 package org.jboss.reddeer.snippet.test;
@@ -62,57 +45,15 @@ public class SimpleTest {
 ```
 [source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/test/SimpleTest.java)
 
+After you save your source file, you can run this test.
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-After you save the test's source file, you can run the test.
-
-### Step 5 - Run the Test
-To run the test, select the Run As->Red Deer Test option:
+### Step 3 - Test execution
+To run a test, open context menu Run As -> Red Deer Test on a project:
 
 [[img/run_reddeer_test.png]]
 
-And - there's the green bar!
+And that's all - there is green bar!
 
 [[img/reddeer_test_output.png]]
 
