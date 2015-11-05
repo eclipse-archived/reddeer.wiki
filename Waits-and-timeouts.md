@@ -7,7 +7,7 @@ RedDeer implements two basic waits to perform conditional waiting:
 
 - [WaitWhile](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.common/src/org/jboss/reddeer/common/wait/WaitWhile.java) - wait while a specific condition is met, then testing ends
 
-Wait duration can be set by setting specific timeout using [TimePeriod](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/wait/TimePeriod.java). If timeout is not specified **TimePeriod.NORMAL** is used as a default. Once the wait condition timeout, a new [WaitTimeoutExpiredException](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/exception/WaitTimeoutExpiredException.java) is thrown.
+Wait duration can be set by setting specific timeout using [TimePeriod](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.common/src/org/jboss/reddeer/common/wait/TimePeriod.java). If timeout is not specified **TimePeriod.NORMAL** is used as a default. Once the wait condition timeout, a new [WaitTimeoutExpiredException](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.common/src/org/jboss/reddeer/common/exception/WaitTimeoutExpiredException.java) is thrown.
 
 User can also set his own time period between performing two tests of a wait condition in a constructor of a conditional waiting. This is suitable for such cases when condition could be met significantly faster or slower and it would either spare time to find out that condition was met or it would do less useless testing of a test condition.
 
