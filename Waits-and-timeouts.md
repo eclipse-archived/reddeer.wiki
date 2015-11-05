@@ -23,14 +23,15 @@ Waits while there are running jobs with TimePeriod.LONG timeout:
 new WaitWhile(new JobIsRunning(), TimePeriod.LONG);
 ```
 
-Wait until shell with text "Cheatsheet available" is Available, with TimePeriod.LONG timeout, and testing of a test condition every 5 seconds. If shell is not found, no exception is thrown.
+Wait until shell with text "Cheatsheet available" is Available, with TimePeriod.LONG timeout, and testing of a test condition every 5 seconds. If shell is not found, no exception is thrown:
 ```java
-new WaitUntil(new ShellWithTextIsAvailable("Cheatsheet available"), TimePeriod.LONG, false, TimePeriod.getCustom(5));
+new WaitUntil(new ShellWithTextIsAvailable("Cheatsheet available"),
+              TimePeriod.LONG, false, TimePeriod.getCustom(5));
 ```
 
 
 ## Waiting for exact time period (not recommended)
-To pause test for exact time period use static method sleep(millis) of class [AbstractWait](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.common/src/org/jboss/reddeer/common/wait/AbstractWait.java). It will sleep current thread for a specified time period.
+To pause test for exact time period use static method sleep(timePeriod) of class [AbstractWait](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.common/src/org/jboss/reddeer/common/wait/AbstractWait.java). It will sleep current thread for a specified time period.
 
 ### Usage
 Pauses test for 5 seconds:
