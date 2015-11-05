@@ -4,4 +4,4 @@ Red Deer project is extensible framework supporting building automated Eclipse t
 
 To get started, [[ install RedDeer to your Eclipse | Installation ]]. Once you have RedDeer installed you can proceed by [[writing your first minimal test | Write-and-run-your-first-minimal-functional-test]] and [[writing your own API | Write-you-own-RedDeer-API-for-your-tests]]. For more information see [[User Guide | User-Guide ]].
 
-Currently RedDeer is out in version 0.8.0, released 2015-08-06. Note that RedDeer is still in incubation phase until version 1.0.0. There could be some API changes between versions.
+RedDeer 0.8.0 is available, released 2015-08-06. Note that RedDeer is still in incubation phase until version 1.0.0. There could be some API changes between versions.
