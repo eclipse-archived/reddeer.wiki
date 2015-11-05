@@ -1,47 +1,48 @@
-Waits are used in case when tests have to wait for some time, event or condition to be passed. Best practice is to use conditional waiting so test continues only in case when specific condition passed so developer can be sure that test is in proper state. Unfortunately there are situation when such a condition doesn't exist. In that case it's fine to create your own Condition. You should not pause test for some fixed time period but this is *not recommended* because it is not reliable solution.
+Waits are used in cases when tests have to wait for some time, state or condition. Best practice is to use conditional waiting. Test continues only when specific wait condition pass and therefore developer can be sure that the test is in proper state. Unfortunately there are situations when such a condition doesn't exist. In that case it's fine to create your own condition. It's not advised to use fixed waiting time from AbstractWait class. Try to use relevant wait condition or create your own which handle waiting in better way by periodically testing a wait condition.
 
 ## Conditional waiting
-RedDeer imlements these two main wait classes to perform conditional waiting. Optionally timeout for waiting can be specified using [TimePeriod](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/wait/TimePeriod.java) enum.
+RedDeer implements two basic waits to perform conditional waiting:
 
-If timeout is not specified **TimePeriod.NORMAL** is used as default timeout value.
+- [WaitUntil](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.common/src/org/jboss/reddeer/common/wait/WaitUntil.java) - waiting until a specific condition is met, then testing ends
 
-Both methods throws [WaitTimeoutExpiredException](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/exception/WaitTimeoutExpiredException.java) when waiting expires for timeout
+- [WaitWhile](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.common/src/org/jboss/reddeer/common/wait/WaitWhile.java) - wait while a specific condition is met, then testing ends
 
-[WaitUntil](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/wait/WaitUntil.java)([WaitCondition](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/condition/WaitCondition.java) condition); - waits until specified condition is fulfilled
+Wait duration can be set by setting specific timeout using [TimePeriod](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/wait/TimePeriod.java). If timeout is not specified **TimePeriod.NORMAL** is used as a default. Once the wait condition timeout, a new [WaitTimeoutExpiredException](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/exception/WaitTimeoutExpiredException.java) is thrown.
 
-[WaitWhile](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/wait/WaitWhile.java) ([WaitCondition](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/condition/WaitCondition.java) condition); - waits while specified condition is fulfilled
+User can also set his own time period between performing two tests of a wait condition in a constructor of a conditional waiting. This is suitable for such cases when condition could be met significantly faster or slower and it would either spare time to find out that condition was met or it would do less useless testing of a test condition.
 
 ### Usage
 
-Waits until Shell with Text "Delete Server" is active with default timeout
+Waits until shell with text "Delete Server" is available with default timeout:
 ```java
-new WaitUntil(new ShellWithTextIsActive("Delete Server"));
+new WaitUntil(new ShellWithTextIsAvailable("Delete Server"));
 ```
 
-Waits while there are running jobs with TimePeriod.LONG timeout
+Waits while there are running jobs with TimePeriod.LONG timeout:
 ```java
 new WaitWhile(new JobIsRunning(), TimePeriod.LONG);
 ```
 
-In case default behavior of waiting routines is not sufficient then these constructors with more parameters can be used
+Wait until shell with text "Cheatsheet available" is Available, with TimePeriod.LONG timeout, and testing of a test condition every 5 seconds. If shell is not found, no exception is thrown.
+```java
+new WaitUntil(new ShellWithTextIsAvailable("Cheatsheet available"), TimePeriod.LONG, false, TimePeriod.getCustom(5));
+```
 
-[WaitWhile](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/wait/WaitWhile.java) ([WaitCondition](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/condition/WaitCondition.java) condition,[TimePeriod](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/wait/TimePeriod.java) timeout, boolean throwWaitTimeoutExpiredException); - waits while specified condition is fulfilled with specified timeout. If **throwWaitTimeoutExpiredException** is true and **timeout** expires [WaitTimeoutExpiredException](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/exception/WaitTimeoutExpiredException.java) will be thrown
-
-[WaitUntil](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/wait/WaitUntil.java) ([WaitCondition](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/condition/WaitCondition.java) condition,[TimePeriod](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/wait/TimePeriod.java) timeout, boolean throwWaitTimeoutExpiredException); - waits until specified condition is fulfilled with specified timeout. If **throwWaitTimeoutExpiredException** is true and **timeout** expires [WaitTimeoutExpiredException](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/exception/WaitTimeoutExpiredException.java) will be thrown
 
 ## Waiting for exact time period (not recommended)
-To pause test for exact time period use static method sleep(millis) of class [AbstractWait](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/wait/AbstractWait.java). It will put current thread to sleep state for specified time
+To pause test for exact time period use static method sleep(millis) of class [AbstractWait](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.common/src/org/jboss/reddeer/common/wait/AbstractWait.java). It will sleep current thread for a specified time period.
 
 ### Usage
-Pauses test for 5 seconds
+Pauses test for 5 seconds:
 ```java
-AbstractWait.sleep(5000);
+AbstractWait.sleep(TimePeriod.getCustom(5));
 ```
+
 ## TimePeriod
-[TimePeriod](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.swt/src/org/jboss/reddeer/swt/wait/TimePeriod.java) enum is used to specify common time periods. There are defined couple of enum values in seconds which should be sufficient enough for each purpose. In case that some special time period value is needed static method TimePeriod.getCustom(timeInSeconds) can be used to create TimePeriod.Custom enum with proper time period
+[TimePeriod](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.common/src/org/jboss/reddeer/common/wait/TimePeriod.java) class contains several predefined time periods. If there is not desired time period, you can use static method getCustom(timeInSeconds) to create your own time period.
 
 ### Usage
-Creates custom TimePeriod for 10 seconds long time period
+Creates custom TimePeriod with duration of 20 seconds:
 ```java
-TimePeriod.getCustom(10);
+TimePeriod.getCustom(20);
 ```
