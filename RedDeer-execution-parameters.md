@@ -1,4 +1,9 @@
 Note: since 0.8 all RD properties must start with reddeer.* prefix. 
+### Test run parameters
+| Parameter | Default value | Type | Description | Source |
+| ------ | ----------- | ----------- | ----------- | ----------- |
+| reddeer.time.period.factor | 1.0 | float number | increases or decreases wait time in wait conditions | TimePeriod |
+
 ### Debugging parameters
 | Parameter | Default value | Type | Description | Source |
 | ------ | ----------- | ----------- | ----------- | ----------- |
