@@ -29,7 +29,6 @@ new WaitUntil(new ShellWithTextIsAvailable("Cheatsheet available"),
               TimePeriod.LONG, false, TimePeriod.getCustom(5));
 ```
 
-
 ## Waiting for exact time period (not recommended)
 To pause test for exact time period use static method sleep(timePeriod) of class [AbstractWait](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.common/src/org/jboss/reddeer/common/wait/AbstractWait.java). It will sleep current thread for a specified time period.
 
@@ -42,8 +41,18 @@ AbstractWait.sleep(TimePeriod.getCustom(5));
 ## TimePeriod
 [TimePeriod](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.common/src/org/jboss/reddeer/common/wait/TimePeriod.java) class contains several predefined time periods. If there is not desired time period, you can use static method getCustom(timeInSeconds) to create your own time period.
 
+Sometimes you may experience that the build-in wait time periods are not suitable for slow machines (e.g. in CI environment). For those cases you may define timeout factor - factor by which are the timeout periods multiplied. 
+
+Example: By setting property ```-Drd.time.period.factor=5``` the tests will wait 5 times longer for conditions to fulfil.  
+
 ### Usage
 Creates custom TimePeriod with duration of 20 seconds:
 ```java
 TimePeriod.getCustom(20);
 ```
+
+Set the timeout factor for all tests via command line:
+
+```
+-Drd.time.period.factor=5
+```  
