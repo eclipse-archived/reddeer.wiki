@@ -22,7 +22,7 @@ Note: since 0.8 all RD properties must start with reddeer.* prefix.
 | rd.closeShells | true | boolean | Closes all shells, if not successful test fails | CloseAllShellsExt |
 | rd.closeWelcomeScreen | true | boolean | Closes welcome screen if true | CloseWelcomeScreenExt |
 | rd.disableMavenIndex | true | boolean | Disables downloading maven repository when set to true | DoNotDownloadMavenIndexesExt |
-| reddeer.openAssociatedPerspective | never | string | Controls behavior of opening of associated perspective when project is created | SetOpenAssociatedPerspectiveExt |
+| rd.openAssociatedPerspective | never | string | Controls behavior of opening of associated perspective when project is created | SetOpenAssociatedPerspectiveExt |
 
 ### Tycho
 | Parameter | Default value | Type | Description | Source |
