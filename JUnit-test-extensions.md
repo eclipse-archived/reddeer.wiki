@@ -11,7 +11,7 @@
 * [CloseAllShellsExt](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.junit.extension/src/org/jboss/reddeer/junit/extension/after/test/impl/CloseAllShellsExt.java) - After Test Extension
 
 # Usage
-JUnit test extensions are actions automatically invoked before or after each and every test is run. They should replace using JUnit annotations @After and @Before for actions invoked for every test so there is no need to copy these action to every test source code.
+JUnit test extensions are actions automatically invoked before or after each and every test is run. They should replace using JUnit annotations @AfterClass, @After and @BeforeClass, @Before for actions invoked for every test so there is no need to copy these action to every test source code.
 
 JUnit extensions are implemented via [IBeforeTest](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.junit/src/org/jboss/reddeer/junit/extensionpoint/IBeforeTest.java) and [IAfterTest](https://github.com/jboss-reddeer/reddeer/blob/master/plugins/org.jboss.reddeer.junit/src/org/jboss/reddeer/junit/extensionpoint/IAfterTest.java) extension points defined within [org.jboss.reddeer.junit](https://github.com/jboss-reddeer/reddeer/tree/master/plugins/org.jboss.reddeer.junit) plugin.
 
