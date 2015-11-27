@@ -95,6 +95,7 @@ This is key API for building functional tests by using RedDeer
 ### RedDeer UI Tooling
 RedDeer provides UI tooling for more comfortable running and generating RedDeer tests and projects
 * [[RedDeer Project Wizard | RedDeer-Project-Wizard]]
+* [[RedDeer Test Case Wizard | RedDeer-Test-Class-Wizard]]
 * [[RedDeer Runner | RedDeer-Runner]]
 * [[RedDeer Spy View | RedDeer-Spy-view]]
 * [[RedDeer GEF Spy View | RedDeer-GEF-Spy-view ]]
