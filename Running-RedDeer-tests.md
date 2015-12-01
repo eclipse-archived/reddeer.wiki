@@ -12,4 +12,4 @@ If you want to run just one test suite, select that test suite in _Test class_ f
 
 Path to test configuration files are configured by `reddeer.config` property. This property can be set up on _Arguments_ page of _Run Configurations_ window in _VM Arguments_ section (along with other VM arguments) like so:
 
-`-Dreddeer.config=/path/to/configuration/files`
+`-Drd.config=/path/to/configuration/files`
