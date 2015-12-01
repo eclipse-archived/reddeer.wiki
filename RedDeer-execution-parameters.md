@@ -1,4 +1,4 @@
-Note: since 0.8 all RD properties must start with reddeer.* prefix. 
+Note: since 0.8 all RD properties must start with rd.* prefix. 
 ### Test run parameters
 | Parameter | Default value | Type | Description | Source |
 | ------ | ----------- | ----------- | ----------- | ----------- |
