@@ -10,7 +10,7 @@ In this page we will describe each step of using XML schema ([creating XML schem
 
 Don't forget to specify the following property on the command line, when you run the tests, in order to point to configuration file:
 ```
--Dreddeer.config=/home/path/to/xml-file/or/directory-with-xml-files
+-Drd.config=/home/path/to/xml-file/or/directory-with-xml-files
 ```
 
 #### Example
