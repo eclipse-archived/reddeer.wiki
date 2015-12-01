@@ -166,7 +166,7 @@ The Red Deer JUnit component provides support for easy test run configuration by
 
 To create a test run configuration you only need to create the XML file and point Red Deer either to that file or to the folder containing several XML configuration files by specifying the following property on the command line when you run your test:
 <pre>
-<code>-Dreddeer.config=/home/path/to/file/or/directory</code>
+<code>-Drd.config=/home/path/to/file/or/directory</code>
 </pre>
 
 You can make use of this configuration file to configure your own requirements in two ways:
@@ -523,8 +523,8 @@ import org.junit.runner.RunWith;
 /**
  * Test injecting user requirement
  * 
- * Set VM parameter -Dreddeer.config to point to directory with requirements.xml file 
- * -Dreddeer.config=${project_loc}/src/org/jboss/reddeer/junit/injection
+ * Set VM parameter -Drd.config to point to directory with requirements.xml file 
+ * -Drd.config=${project_loc}/src/org/jboss/reddeer/junit/injection
  * 
  * @author lucia jelinkova
  *
