@@ -24,19 +24,19 @@ Each JUnit Extension can be disabled via setting respective system property
 ## CloseWelcomeScreenExt
 Closes Welcome Screen if it is opened. It's enabled by default. Can be disabled by setting following system property to false.
 
-`reddeer.close.welcome.screen=false`
+`rd.closeWelcomeScreen=false`
 
 ## DoNotDownloadMavenIndexesExt
 Disables downloading maven repository indexes at Eclipse start-up prior test is run. It's enabled by default. Can be disabled by setting following system property to false.
 
-`reddeer.disable.maven.download.repo.index.on.startup=false`
+`rd.disableMavenIndex=false`
 
 ## SetOpenAssociatedPerspectiveExt
 Sets Open Associated Perspective behavior. By default it disables opening of associated perspective when a new project is created. Desired behavior can be set by setting following system property to appropriate value.
 
-`reddeer.set.open.associated.perspective=[prompt|always|never]`
+`rd.openAssociatedPerspective=[prompt|always|never]`
 
 ## CloseAllShellsExt
 Closes all opened shells except the workbench shell when test is finished. If there is any shell closed by this extension, finished test will fail. This ensures there is no opened shell before run of a next test. Can be disabled by setting following system property to false.
 
-`reddeer.close.shells=false`
+`rd.closeShells=false`
