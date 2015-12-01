@@ -30,47 +30,6 @@ public class TestWithConfiguration {
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 In this example, workspace will be cleaned (all projects from workspace will be deleted) and JavaBrowsingPerspective will be opened.
 ### User defined requirement annotations
 ####Definition of user defined annotations
@@ -110,49 +69,6 @@ public class TestRequirement implements Requirement<TestReq> {
 }
 ```
 [source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/requirement/simple/TestRequirement.java)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 Notice annotation `TestReq` being declared as inner class of `TestRequirement`. This is because RedDeer needs to know what enclosing class should he use for each particular annotation. This annotation will be passed to its enclosing class via `setDeclaration` method. This is for that cases, where annotation has some fields as shown in next example.
 ```java
@@ -194,50 +110,6 @@ public class TestRequirementWithField implements Requirement<TestReqWithField> {
 ```
 [source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/requirement/simple/TestRequirementWithField.java)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ####Usage of user defined annotations
 Usage is pretty straightforward:
 ```java
@@ -262,48 +134,6 @@ public class TestsWithRequirements {
 }
 ```
 [source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/test/TestsWithRequirements.java)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 This will ensure, that both requirements could be fulfilled (`canFulfill()` returns __true__) and consequently _will_ be fulfilled. When any of requirements couldn't be fulfilled (`canFulfill()` returned __false__), no requirement will be ateempted to fulfill and this test will be skipped.
@@ -372,9 +202,9 @@ Configuration XML can now look like this:
         </requirements>
     </testrun>
 ```
-We must tell reddeer where are these configuration xmls stored. This can be done by `reddeer.config` property.
-`reddeer.config` must point either directly to xml file or to directory with more xml files.
-When reddeer.config points to directory with more xml files, test classes annotated with annotation corresponding to configured requirement (in our last example it's annotation `@User`) will be executed against every corresponding config file.
+We must tell reddeer where are these configuration xmls stored. This can be done by `rd.config` property.
+`rd.config` must point either directly to xml file or to directory with more xml files.
+When rd.config points to directory with more xml files, test classes annotated with annotation corresponding to configured requirement (in our last example it's annotation `@User`) will be executed against every corresponding config file.
 ### Injecting Requirements into tests
 Requirements can be injected into test. This can be beneficial for example when we need to retrieve configuration from config file (when we have for example different configurations with login credentials)
 
