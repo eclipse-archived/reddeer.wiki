@@ -22,21 +22,21 @@ These extension points are implemented within [org.jboss.reddeer.junit.extension
 Each JUnit Extension can be disabled via setting respective system property
 
 ## CloseWelcomeScreenExt
-Closes Welcome Screen if opened prior test is run. Can be disabled via setting this system property to false
+Closes Welcome Screen if it is opened. It's enabled by default. Can be disabled by setting following system property to false.
 
 `reddeer.close.welcome.screen=false`
 
 ## DoNotDownloadMavenIndexesExt
-Disables downloading maven repository indexes at Eclipse startup prior test is run. Can be disabled via setting this system property to false
+Disables downloading maven repository indexes at Eclipse start-up prior test is run. It's enabled by default. Can be disabled by setting following system property to false.
 
 `reddeer.disable.maven.download.repo.index.on.startup=false`
 
 ## SetOpenAssociatedPerspectiveExt
-Sets Open Associated Perspective behavior. By default it disables opening of associated perspective when project is created. Requested behavior can be accomplished by setting this system property to appropriate value
+Sets Open Associated Perspective behavior. By default it disables opening of associated perspective when a new project is created. Desired behavior can be set by setting following system property to appropriate value.
 
 `reddeer.set.open.associated.perspective=[prompt|always|never]`
 
 ## CloseAllShellsExt
-Closes all opened shells except workbench shell when test is finished. If such a shell is closed finished test will fail but next test will run with only workbench shell opened. It's supposed that when test is finished no additional shells should be opened. Can be disabled via setting this system property to false
+Closes all opened shells except the workbench shell when test is finished. If there is any shell closed by this extension, finished test will fail. This ensures there is no opened shell before run of a next test. Can be disabled by setting following system property to false.
 
 `reddeer.close.shells=false`
