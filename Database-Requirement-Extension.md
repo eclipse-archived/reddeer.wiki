@@ -36,9 +36,9 @@ public class DatabaseTest {
 ## Example of Database configuration file
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-<testrun xmlns="http://www.jboss.org/NS/Req" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+<reddeer xmlns="http://www.jboss.org/NS/Req" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
 	xmlns:db="http://www.jboss.org/NS/db-schema"
-	xsi:schemaLocation="http://www.jboss.org/NS/Req http://www.jboss.org/schema/reddeer/RedDeerSchema.xsd                             http://www.jboss.org/NS/db-schema http://www.jboss.org/schema/reddeer/DatabaseRequirement.xsd">
+	xsi:schemaLocation="http://www.jboss.org/NS/Req http://www.jboss.org/schema/reddeer/v1/RedDeerSchema.xsd                             http://www.jboss.org/NS/db-schema http://www.jboss.org/schema/reddeer/v1/DatabaseRequirement.xsd">
 	<requirements>
 		<db:database-requirement name="h2-sakila">
 			<db:driverName>My H2 Driver</db:driverName>
@@ -52,7 +52,7 @@ public class DatabaseTest {
 			<db:password></db:password>
 		</db:database-requirement>
 	</requirements>
-</testrun>
+</reddeer>
 ```
 [source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/DatabaseRequirement.xml)
 
