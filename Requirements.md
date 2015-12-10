@@ -186,11 +186,11 @@ You probably do not want to hard-code some database information into your Java c
 #### Configuration file
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-<testrun 
+<reddeer 
 	xmlns="http://www.jboss.org/NS/Req" 
 	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
 	xmlns:server="http://www.jboss.org/NS/ServerReq"
-	xsi:schemaLocation="http://www.jboss.org/NS/Req http://www.jboss.org/schema/reddeer/RedDeerSchema.xsd">
+	xsi:schemaLocation="http://www.jboss.org/NS/Req http://www.jboss.org/schema/reddeer/v1/RedDeerSchema.xsd">
 
 	<requirements>
 		<requirement class="org.jboss.reddeer.snippet.requirement.simple.UserRequirement"
@@ -199,7 +199,7 @@ You probably do not want to hard-code some database information into your Java c
 			<property key="ip" value="127.0.0.1" />
 		</requirement>
 	</requirements>
-</testrun>
+</reddeer>
 ```
 [source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/requirements/property/UserRequirement.xml)
 
@@ -298,11 +298,11 @@ Let's say you have many configuration options or you want to use the same user r
 #### Configuration File
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-<testrun 
+<reddeer 
 	xmlns="http://www.jboss.org/NS/Req" 
 	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
 	xmlns:user="http://www.jboss.org/NS/user-schema"
-	xsi:schemaLocation="http://www.jboss.org/NS/Req RedDeerRequirements.xsd http://www.jboss.org/NS/user-schema user-schema.xsd">
+	xsi:schemaLocation="http://www.jboss.org/NS/Req http://www.jboss.org/schema/reddeer/v1/RedDeerSchema.xsd http://www.jboss.org/NS/user-schema user-schema.xsd">
 
 	<requirements>
 		<user:user-requirement name="user-requirement">
@@ -311,7 +311,7 @@ Let's say you have many configuration options or you want to use the same user r
 			<user:port>1111</user:port>
 		</user:user-requirement>
 	</requirements>
-</testrun>
+</reddeer>
 ```
 [source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/requirements/custom/requirements.xml)
 
@@ -494,10 +494,10 @@ You need to access user's password (defined in the XML configuration file) in yo
 #### Configuration file
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-  <testrun
+  <reddeer
         xmlns="http://www.jboss.org/NS/Req"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-        xsi:schemaLocation="http://www.jboss.org/NS/Req RedDeerRequirements.xsd">
+        xsi:schemaLocation="http://www.jboss.org/NS/Req http://www.jboss.org/schema/reddeer/v1/RedDeerSchema.xsd">
 
 	<requirements>
 		<requirement class="org.jboss.reddeer.junit.injection.UserRequirement" name="userRequirement">
@@ -506,7 +506,7 @@ You need to access user's password (defined in the XML configuration file) in yo
 			<property key="password" value="abc123" />
 		</requirement>
 	</requirements>
-</testrun>
+</reddeer>
 ```
 [source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/requirements/inject/requirements.xml)
 
