@@ -19,7 +19,7 @@ Let's say you have many configuration options or you want to use the same user r
 #### Configuration File
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-<testrun 
+<reddeer
 	xmlns="http://www.jboss.org/NS/Req" 
 	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
 	xmlns:user="http://www.jboss.org/NS/user-schema"
@@ -32,7 +32,7 @@ Let's say you have many configuration options or you want to use the same user r
 			&lt;user:port>1111</user:port>
 		</user:user-requirement>
 	</requirements>
-</testrun>
+</reddeer>
 ```
 
 #### XSD schema (user-schema.xsd)
@@ -46,7 +46,7 @@ Let's say you have many configuration options or you want to use the same user r
         xmlns:rd="http://www.jboss.org/NS/Req">
 
         <!-- Import basic RedDeer requirements -->
-        <xs:import namespace="http://www.jboss.org/NS/Req" schemaLocation="http://cloud.github.com/downloads/jboss-reddeer/reddeer/RedDeerSchema.xsd" />
+        <xs:import namespace="http://www.jboss.org/NS/Req" schemaLocation="http://www.jboss.org/schema/reddeer/v1/RedDeerSchema.xsd" />
 
         <!-- Specify user-requirement -->
         <xs:element name="user-requirement" type="user:userRequirementType" substitutionGroup="rd:abstractRequirement">
@@ -173,10 +173,10 @@ You need to access user's password (defined in the XML configuration file) in yo
 #### Configuration file
 ```xml
     <?xml version="1.0" encoding="UTF-8"?>
-    <testrun
+    <reddeer
         xmlns="http://www.jboss.org/NS/Req"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-        xsi:schemaLocation="http://www.jboss.org/NS/Req RedDeerSchema.xsd">
+        xsi:schemaLocation="http://www.jboss.org/NS/Req http://www.jboss.org/schema/reddeer/v1/RedDeerSchema.xsd">
 
         <requirements>
                 <requirement class="org.jboss.reddeer.wiki.user.db.password.UserRequirement" name="userRequirement">
@@ -185,7 +185,7 @@ You need to access user's password (defined in the XML configuration file) in yo
 			<property key="password" value="abc123" />
 		</requirement>
         </requirements>
-    </testrun>
+    </reddeer>
 ```
 
 #### Requirement Usage
