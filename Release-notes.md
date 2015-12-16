@@ -1,5 +1,14 @@
 # Release notes
 
+### 1.0.0 (2015-12-16)
+```
+http://download.jboss.org/jbosstools/updates/stable/mars/core/reddeer/1.0.0/
+```
+
+RedDeer 1.0 supports Eclipse Mars (EE). This version brings mainly lots of bug fixes and multiple other enhancements
+
+About (~60) bugs were fixeed and other issues (~160 in total) resolved [[ here | https://github.com/jboss-reddeer/reddeer/issues?q=milestone%3A1.0.0 ]]
+
 ### 0.8.0 (2015-08-06)
 ```
 http://download.jboss.org/jbosstools/updates/stable/mars/core/reddeer/0.8.0/
