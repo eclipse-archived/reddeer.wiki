@@ -140,3 +140,7 @@ public class MyParameterizedTestClass {
 
 And the result is:
 [[img/ParameterizedTestsResult2.png]]
+
+### More examples from RedDeer JUnit Test suite
+* [parameterized test with parameter injected to constructor](https://github.com/jboss-reddeer/reddeer/blob/master/tests/org.jboss.reddeer.junit.test/src/org/jboss/reddeer/junit/test/execution/ParameterizedConstructorTest.java)
+* [parameterized test with parameter injected to field](https://github.com/jboss-reddeer/reddeer/blob/master/tests/org.jboss.reddeer.junit.test/src/org/jboss/reddeer/junit/test/execution/ParameterizedFieldTest.java)
