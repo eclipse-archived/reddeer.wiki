@@ -12,6 +12,11 @@ http://download.jboss.org/jbosstools/mars/snapshots/builds/reddeer_master/
 ```
 
 ## Older versions
+For for stable version 0.8.0 - for Luna
+```
+http://download.jboss.org/jbosstools/updates/stable/luna/core/reddeer/0.8.0/
+```
+
 For for stable version 0.7.0 - for Luna
 ```
 http://download.jboss.org/jbosstools/updates/stable/luna/core/reddeer/0.7.0/
