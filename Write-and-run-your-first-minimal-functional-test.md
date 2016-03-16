@@ -1,5 +1,5 @@
 ###Step 1 - Create a new project of type "Red Deer Test"
-To create a new Red Deer test project, select New -> Project -> Other -> Red Deer Test:
+To create a new Red Deer test project, navigate through shell menu File -> New -> Other and select RedDeer - RedDeer Test Plug-in
 
 [[img/new_reddeer_project.png]]
 
