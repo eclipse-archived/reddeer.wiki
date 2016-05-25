@@ -8,7 +8,7 @@ http://download.jboss.org/jbosstools/updates/stable/mars/core/reddeer/1.0.1/
 ```
 For latest nightly development version built from master (1.1.0-SNAPSHOT) - for Mars
 ```
-http://download.jboss.org/jbosstools/mars/snapshots/builds/reddeer_master/
+http://download.jboss.org/jbosstools/neon/snapshots/builds/reddeer_master/
 ```
 
 ## Older versions
