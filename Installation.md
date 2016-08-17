@@ -2,22 +2,27 @@
 
 In you Eclipse based IDE you can install RedDeer from one of these p2 update sites (Help->Install New Software):
 
-For latest stable version (1.0.2) - for Mars - [[ zip archive | https://github.com/jboss-reddeer/reddeer/releases ]]
+For latest stable version (1.1.0) - for Eclipse Neon - [[ zip archive | https://github.com/jboss-reddeer/reddeer/releases ]]
 ```
-http://download.jboss.org/jbosstools/updates/stable/mars/core/reddeer/1.0.2/
+http://download.jboss.org/jbosstools/neon/stable/updates/reddeer/1.1.0/
 ```
-For latest nightly development version built from master (1.1.0-SNAPSHOT) - for Mars
+For latest nightly development version built from master (1.2.0-SNAPSHOT) - for Eclipse Neon
 ```
 http://download.jboss.org/jbosstools/neon/snapshots/builds/reddeer_master/
 ```
 
 ## Older versions
-For for stable version 0.8.0 - for Luna
+Stable version 1.0.2 - for Mars
+```
+http://download.jboss.org/jbosstools/updates/stable/mars/core/reddeer/1.0.2/
+```
+
+Stable version 0.8.0 - for Luna
 ```
 http://download.jboss.org/jbosstools/updates/stable/luna/core/reddeer/0.8.0/
 ```
 
-For for stable version 0.7.0 - for Luna
+Stable version 0.7.0 - for Luna
 ```
 http://download.jboss.org/jbosstools/updates/stable/luna/core/reddeer/0.7.0/
 ```
