@@ -9,6 +9,16 @@ Mostly you will extend _org.jboss.reddeer.eclipse.jface.wizard.NewWizardDialog_ 
 Wizard page represents the content of the wizard (text fields, combo boxes, etc.). Every wizard dialog can provide access to the wizard pages. This means that you do not have to find the concrete wizard page to use, it is created by the wizard dialog. To create a wizard page just extend _org.jboss.reddeer.eclipse.jface.wizard.WizardPage_ as follows
 
 ```java
+/******************************************************************************* 
+ * Copyright (c) 2016 Red Hat, Inc. 
+ * Distributed under license by Red Hat, Inc. All rights reserved. 
+ * This program is made available under the terms of the 
+ * Eclipse Public License v1.0 which accompanies this distribution, 
+ * and is available at http://www.eclipse.org/legal/epl-v10.html 
+ * 
+ * Contributors: 
+ * Red Hat, Inc. - initial API and implementation 
+ ******************************************************************************/ 
 package org.jboss.reddeer.eclipse.jdt.ui;
 
 import org.jboss.reddeer.jface.wizard.WizardPage;
@@ -20,6 +30,9 @@ import org.jboss.reddeer.swt.impl.text.LabeledText;
  */
 public class NewJavaClassWizardPage extends WizardPage {
 
+	/**
+	 * Instantiates a new new java class wizard page.
+	 */
 	public NewJavaClassWizardPage() {
 		super();
 	}
@@ -139,6 +152,16 @@ As you can see the wizard page can exist as a standalone unit. So, you can insta
 For accessing pages from wizard dialog you have to add these pages to the wizard by the method _addWizardPage(WizardPage page, int pageIndex)_. This approach allows you to add wizard pages at runtime. Then, you can get the page by calling _getWizardPage()_ (or by _getFirstPage()_ for the first page).
 
 ```java
+/******************************************************************************* 
+ * Copyright (c) 2016 Red Hat, Inc. 
+ * Distributed under license by Red Hat, Inc. All rights reserved. 
+ * This program is made available under the terms of the 
+ * Eclipse Public License v1.0 which accompanies this distribution, 
+ * and is available at http://www.eclipse.org/legal/epl-v10.html 
+ * 
+ * Contributors: 
+ * Red Hat, Inc. - initial API and implementation 
+ ******************************************************************************/ 
 package org.jboss.reddeer.eclipse.jdt.ui;
 
 import org.jboss.reddeer.jface.wizard.NewWizardDialog;

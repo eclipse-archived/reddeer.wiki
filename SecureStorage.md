@@ -23,7 +23,7 @@ public class SecureStorageExample {
 
 		preferenceDialog.select(storagePage);
 		for (TableItem item : storagePage.getMasterPasswordProviders()) {
-			item.setChecked(false);
+			item.setChecked(true);
 		}
 
 		storagePage.apply();

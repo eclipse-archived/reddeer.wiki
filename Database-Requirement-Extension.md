@@ -38,7 +38,7 @@ public class DatabaseTest {
 <?xml version="1.0" encoding="UTF-8"?>
 <reddeer xmlns="http://www.jboss.org/NS/Req" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
 	xmlns:db="http://www.jboss.org/NS/db-schema"
-	xsi:schemaLocation="http://www.jboss.org/NS/Req http://www.jboss.org/schema/reddeer/v1/RedDeerSchema.xsd                             http://www.jboss.org/NS/db-schema http://www.jboss.org/schema/reddeer/v1/DatabaseRequirement.xsd">
+	xsi:schemaLocation="http://www.jboss.org/NS/Req http://www.jboss.org/schema/reddeer/v1/RedDeerSchema.xsd                             http://www.jboss.org/NS/db-schema http://www.jboss.org/schema/reddeer/DatabaseRequirement.xsd">
 	<requirements>
 		<db:database-requirement name="h2-sakila">
 			<db:driverName>My H2 Driver</db:driverName>
