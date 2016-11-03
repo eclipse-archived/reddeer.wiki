@@ -4,7 +4,7 @@ You have several ways that could help you to diagnose the issue:
 * examining log debug and error messages
 * debugging code with Eclipse (with or without maven)
 * enable pausing of failed tests and examine running test @since 0.4
-* check screenshot or screencast @since 0.5
+* check screenshot @since 0.5
 
 ## Find error in common log
 There is a standard RedDeer log produced on in your primary output (either terminal or Eclipse console view).
@@ -38,12 +38,3 @@ Debugging via maven is simple, you just need to run maven with *-DdebugPort=\<de
 mvn clean verify -DdebugPort=8000
 ```
 Then set your breakpoints and attach to the running process from IDE 
-
-
-## Saving screencast of failed tests 
-
-To enable automatic saving of screencasts of failed tests vm variable _recordScreenCast_ has to be set to true either in Eclipse Run configurations or from command line for maven
-```
--DrecordScreenCast=true
-```
-Screencasts are stored in screencast subdirectory of particular test plugin
