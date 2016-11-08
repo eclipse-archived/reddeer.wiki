@@ -4,5 +4,5 @@ Red Deer project is extensible framework supporting building automated Eclipse t
 
 To get started, [[ install RedDeer to your Eclipse | Installation ]]. Once you have RedDeer installed you can proceed by [[writing your first minimal test | Write-and-run-your-first-minimal-functional-test]] and [[writing your own API | Write-you-own-RedDeer-API-for-your-tests]]. For more information see [[User Guide | User-Guide ]]. Latest stable RedDeer is available at 
 ```
-http://download.jboss.org/jbosstools/neon/stable/updates/reddeer/1.1.0/
+http://download.jboss.org/jbosstools/neon/stable/updates/reddeer/1.2.0/
 ```
