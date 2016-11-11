@@ -2,11 +2,11 @@
 
 In you Eclipse based IDE you can install RedDeer from one of these p2 update sites (Help->Install New Software):
 
-For latest stable version (1.1.0) - for Eclipse Neon - [[ zip archive | https://github.com/jboss-reddeer/reddeer/releases ]]
+For latest stable version (1.2.1) - for Eclipse Neon - [[ zip archive | https://github.com/jboss-reddeer/reddeer/releases ]]
 ```
-http://download.jboss.org/jbosstools/neon/stable/updates/reddeer/1.1.0/
+http://download.jboss.org/jbosstools/neon/stable/updates/reddeer/
 ```
-For latest nightly development version built from master (1.2.0-SNAPSHOT) - for Eclipse Neon
+For latest nightly development version built from master (1.3.0-SNAPSHOT) - for Eclipse Neon
 ```
 http://download.jboss.org/jbosstools/neon/snapshots/builds/reddeer_master/
 ```
