@@ -12,6 +12,16 @@ http://download.jboss.org/jbosstools/neon/snapshots/builds/reddeer_master/
 ```
 
 ## Older versions
+Stable version 1.2.0 - for Neon
+```
+http://download.jboss.org/jbosstools/neon/stable/updates/reddeer/1.2.0/
+```
+
+Stable version 1.1.0 - for Neon
+```
+http://download.jboss.org/jbosstools/neon/stable/updates/reddeer/1.1.0/
+```
+
 Stable version 1.0.2 - for Mars
 ```
 http://download.jboss.org/jbosstools/updates/stable/mars/core/reddeer/1.0.2/
