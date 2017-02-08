@@ -1,7 +1,6 @@
 RedDeer User Guide is under construction now!
 
 ## Getting started
-* [[RedDeer Installation | Installation]]
 * [[RedDeer architecture | RedDeer-architecture]]
 * [[Test execution of imported examples | Test-execution-of-imported-examples]]
 * [[Write and run your first minimal functional test | Write-and-run-your-first-minimal-functional-test]]
