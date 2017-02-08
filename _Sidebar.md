@@ -1,4 +1,5 @@
 ### RedDeer:
+* **[Installation] (http://jboss-reddeer.github.io/reddeer/#installation)**
 * **[User guide](/jboss-reddeer/reddeer/wiki/User-Guide)**
 * **[Change log] (http://jboss-reddeer.github.io/reddeer/#change_log)**
 * **[JavaDoc](http://javadoc-reddeer.rhcloud.com/)**
