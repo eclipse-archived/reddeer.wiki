@@ -1,20 +1,6 @@
 # Contributing to RedDeer
 Contributions to RedDeer are welcomed. There are few tasks which have to take place before submitting a commit to RedDeer. First one is importing RedDeer to your workspace in Eclipse. Second one is processing your commit as a pull request. Please follow and respect this workflow to let your commit be merged to RedDeer successfully.
 
-##  Import RedDeer to Eclipse
-Right before start of developing RedDeer it is necessary to import RedDeer source code to Eclipse workspace.  At first fork RedDeer repo, clone your RedDeer git repository and add remote upstream git@github.com:jboss-reddeer/reddeer.git. Once its done import RedDeer source code to Eclipse as maven project. When import is done, prompt install additional plugins is shown. Install all those following plugins to your Eclipse:
-* maven-clean-plugin
-* tycho-compiler-plugin
-* tycho-packaging-plugin
-
-There are more steps to be completed before starting contributing to RedDeer:
-* Install SWTBot to Eclipse from http://download.eclipse.org/technology/swtbot/releases/latest/ to your eclipse
-* Install latest Graphiti to Eclipse from one of the update sites found at https://eclipse.org/graphiti/download.php
-* Install mockito plugin to Eclipse
- * Go to http://download.eclipse.org/tools/orbit/downloads
- * Select latest build and use update site of Orbit Build Repository
- * In Eclipse Install New Software... **select testing bundle** and install it to your Eclipse
-
 ## Building RedDeer from command line
 To build RedDeer from command line you will need maven, java and git. Once you have installed maven on your system, update settings.xml to contain JBoss Nexus repo:
 
@@ -46,13 +32,26 @@ To build RedDeer from command line you will need maven, java and git. Once you h
     </settings>
 
 Once you have properly configured you environment you can build RedDeer with following commands:
+
     git clone https://github.com/jboss-reddeer/reddeer.git
     cd reddeer
     mvn clean install -DskipTests
+
 This will run maven build of RedDeer and skip running tests. If you want to run tests to be sure that everything is working, remove argument -DskipTests from the maven command above.
 
+##  Import RedDeer to Eclipse
+Right before start of developing RedDeer it is necessary to import RedDeer source code to Eclipse workspace.  At first fork RedDeer repo, clone your RedDeer git repository and add remote upstream git@github.com:jboss-reddeer/reddeer.git. Once its done import RedDeer source code to Eclipse as maven project. When import is done, prompt install additional plugins is shown. Install all those following plugins to your Eclipse:
+* maven-clean-plugin
+* tycho-compiler-plugin
+* tycho-packaging-plugin
 
-
+There are more steps to be completed before starting contributing to RedDeer:
+* Install SWTBot to Eclipse from http://download.eclipse.org/technology/swtbot/releases/latest/ to your eclipse
+* Install latest Graphiti to Eclipse from one of the update sites found at https://eclipse.org/graphiti/download.php
+* Install mockito plugin to Eclipse
+ * Go to http://download.eclipse.org/tools/orbit/downloads
+ * Select latest build and use update site of Orbit Build Repository
+ * In Eclipse Install New Software... **select testing bundle** and install it to your Eclipse
 
 ## Submitting a contribution
 Now you are ready to create a contribution. Select an existing issue or create your own if you have found any place for improvement. Create a new branch for this issue. If commit is changing API or there is a new feature, add "update_doc" label to the issue and create and link a new issue labeld with "doc" label to this one. There should be precisely one commit per issue and commit message should reflect to which issue it belongs. Remember to use descriptive message of commit, what does it really solve. Example of commit message:
