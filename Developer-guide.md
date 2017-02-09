@@ -1,12 +1,13 @@
 # Contributing to RedDeer
 Contributions to RedDeer are welcomed. There are few tasks which have to take place before submitting a commit to RedDeer. First one is importing RedDeer to your workspace in Eclipse. Second one is processing your commit as a pull request. Please follow and respect this workflow to let your commit be merged to RedDeer successfully.
 
-Content:
-[Build RedDeer from command line](Developer-guide#building-reddeer-from-command-line)
-[Import RedDeer to Eclipse](Developer-guide#import-reddeer-to-eclipse)
-[Submit a contribution] (Developer-guide#submitting-a-contribution)
-[Top reasons why PR is not accepted](Developer-guide#most-often-issues-preventing-code-from-being-accepted]
-[Contribution workflow/process](Developer-guide#standard-code-contribution-work-flow-steps)
+### Content:
+* [Build RedDeer from command line](Developer-guide#building-reddeer-from-command-line)
+* [Import RedDeer to Eclipse](Developer-guide#import-reddeer-to-eclipse)
+* [Submit a contribution] (Developer-guide#submitting-a-contribution)
+* [Top reasons why PR is not accepted](Developer-guide#most-often-issues-preventing-code-from-being-accepted)
+* [Contribution workflow/process](Developer-guide#standard-code-contribution-work-flow-steps)
+
 
 ## Building RedDeer from command line
 To build RedDeer from command line you will need maven, java and git. Once you have installed maven on your system, update settings.xml to contain JBoss Nexus repo:
