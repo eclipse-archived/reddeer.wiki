@@ -1,6 +1,13 @@
 # Contributing to RedDeer
 Contributions to RedDeer are welcomed. There are few tasks which have to take place before submitting a commit to RedDeer. First one is importing RedDeer to your workspace in Eclipse. Second one is processing your commit as a pull request. Please follow and respect this workflow to let your commit be merged to RedDeer successfully.
 
+Content:
+[Build RedDeer from command line](Developer-guide#building-reddeer-from-command-line)
+[Import RedDeer to Eclipse](Developer-guide#import-reddeer-to-eclipse)
+[Submit a contribution] (Developer-guide#submitting-a-contribution)
+[Top reasons why PR is not accepted](Developer-guide#most-often-issues-preventing-code-from-being-accepted]
+[Contribution workflow/process](Developer-guide#standard-code-contribution-work-flow-steps)
+
 ## Building RedDeer from command line
 To build RedDeer from command line you will need maven, java and git. Once you have installed maven on your system, update settings.xml to contain JBoss Nexus repo:
 
@@ -61,7 +68,7 @@ Now you are ready to create a contribution. Select an existing issue or create y
 Once the commit is pushed to your branch, convert issue to pull request using hub from command line:
 `hub pull-request -i 12345`
 
-### Most often issues preventing code from being accepted:
+### Most often issues preventing code from being accepted
 1. Code doesn't fix the problem.
 1. Missing tests.
 1. Missing javadoc for all public members for API (for tests and tooling it is optional)
@@ -71,7 +78,7 @@ Once the commit is pushed to your branch, convert issue to pull request using hu
 1. Multi-purpose PR or PR with additional source code re-formatting.
 1. Commit message is missing "(fixes #ID)" or similar acceptable reference to the issue.
 
-### Standard code contribution work flow steps:
+### Standard code contribution work flow steps
 1. (D) issue is created and assigned to developer (https://github.com/jboss-reddeer/reddeer/issues/) or taken by a contributor if there is no assignee.
 1. (D) pull request is created/updated and linked to the issues (https://github.com/jboss-reddeer/reddeer/pulls). 
 1. (D) If PR affects documentation, another issue referenced from the original one should be created and labeled with "doc" label. Original issue should have "update_doc" label.
@@ -84,7 +91,7 @@ Once the commit is pushed to your branch, convert issue to pull request using hu
 1. (GK) issue is closed and [gatekeeper]_ prefix is removed.
 1. (D|GK) Whoever closes issue without applying PR must add reason of doing so.
 
-#### Standard documentation contribution flow steps.
+#### Standard documentation contribution flow steps
 1. (D) Doc issue is created and assigned to developer.
 1. (D) Once doc/wiki page is created/modified review_required label is added. Doc/wiki page is waiting for a review.
 1. (DR) Doc/wiki page is reviewed ([docReviewer]_ prefix is added).
