@@ -2,5 +2,7 @@ RedDeer has been created as an alternative to SWTBot, offering stability, missin
 
 
 ## Architecture
+TBD
 
 ### Architecture under the hood
+TBD
