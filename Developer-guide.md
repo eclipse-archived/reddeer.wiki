@@ -76,10 +76,10 @@ Once the commit is pushed to your branch, convert issue to pull request using hu
 1. (D) pull request is created/updated and linked to the issues (https://github.com/jboss-reddeer/reddeer/pulls). 
 1. (D) If PR affects documentation, another issue referenced from the original one should be created and labeled with "doc" label. Original issue should have "update_doc" label.
 1. (A) verification job is triggered automatically (see machydra verification job).
-  * If you want to run verification job again add comment "test this"
+  * If you want to run verification job again, add comment "testPR"
 1. (D) when verification job is OK then add rev_ prefix.
 1. (GK) pull request is reviewed ([gatekeeper]_ prefix is added).
-* (D) If something is wrong with PR, prefix is removed, developer has to take care of it. Changes should be amended in previous commit. Go back to step 4.
+  * (D) If something is wrong with PR, prefix is removed, developer has to take care of it. Changes should be amended in previous commit. Go back to step 4.
 1. (GK) pull request is pushed to master (https://github.com/jboss-reddeer/reddeer/commits/master).
 1. (GK) issue is closed and [gatekeeper]_ prefix is removed.
 1. (D|GK) Whoever closes issue without applying PR must add reason of doing so.
