@@ -79,7 +79,7 @@ Once the commit is pushed to your branch, convert issue to pull request using hu
   * If you want to run verification job again add comment "test this"
 1. (D) when verification job is OK then add rev_ prefix.
 1. (GK) pull request is reviewed ([gatekeeper]_ prefix is added).
-* If something is wrong with PR, prefix is removed, developer has to take care of it. Changes should be amended in a commit and pushed to developer's branch. Go back to point 4.
+* (D) If something is wrong with PR, prefix is removed, developer has to take care of it. Changes should be amended in previous commit. Go back to step 4.
 1. (GK) pull request is pushed to master (https://github.com/jboss-reddeer/reddeer/commits/master).
 1. (GK) issue is closed and [gatekeeper]_ prefix is removed.
 1. (D|GK) Whoever closes issue without applying PR must add reason of doing so.
