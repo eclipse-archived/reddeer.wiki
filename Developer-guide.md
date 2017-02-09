@@ -15,6 +15,44 @@ There are more steps to be completed before starting contributing to RedDeer:
  * Select latest build and use update site of Orbit Build Repository
  * In Eclipse Install New Software... **select testing bundle** and install it to your Eclipse
 
+## Building RedDeer from command line
+To build RedDeer from command line you will need maven, java and git. Once you have installed maven on your system, update settings.xml to contain JBoss Nexus repo:
+
+    <settings>
+        <profiles>
+            <profile>
+                <id>jboss-maven-repos</id>
+                <repositories>
+                <repository>
+                    <id>jboss-releases</id>
+                    <url>https://repository.jboss.org/nexus/content/repositories/releases</url>
+                    <releases>
+                        <enabled>true</enabled>
+                    </releases> 
+                </repository>
+                <repository>
+                    <id>jboss-snapshots-repository</id>
+                    <url>https://repository.jboss.org/nexus/content/repositories/snapshots/</url>
+                    <snapshots>
+                        <enabled>true</enabled>
+                    </snapshots> 
+                </repository>
+            </repositories>
+            </profile>
+        </profiles>
+        <activeProfiles>
+            <activeProfile>jboss-maven-repos</activeProfile>
+        </activeProfiles>
+    </settings>
+
+Once you have properly configured you environment you can build RedDeer with following commands:
+    git clone https://github.com/jboss-reddeer/reddeer.git
+    cd reddeer
+    mvn clean install -DskipTests
+This will run maven build of RedDeer and skip running tests. If you want to run tests to be sure that everything is working, remove argument -DskipTests from the maven command above.
+
+
+
 
 ## Submitting a contribution
 Now you are ready to create a contribution. Select an existing issue or create your own if you have found any place for improvement. Create a new branch for this issue. If commit is changing API or there is a new feature, add "update_doc" label to the issue and create and link a new issue labeld with "doc" label to this one. There should be precisely one commit per issue and commit message should reflect to which issue it belongs. Remember to use descriptive message of commit, what does it really solve. Example of commit message:
