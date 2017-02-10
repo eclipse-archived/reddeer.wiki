@@ -82,7 +82,6 @@ This is key API for building functional tests by using RedDeer
 * [[Project and Project items | Projects-and-Project-items]]
 * [[Custom Project|Custom-Project]]
 * [[Editors]]
-* [[Interceptors | Handling-around-syncExec-with-Interceptors]]
 
 ### Test Requirement extensions
 * [Basic-test-requirement-extensions](Basic-test-requirement-extensions) (Clean workspace, Open perspective)
