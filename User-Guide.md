@@ -3,7 +3,6 @@ RedDeer User Guide is under construction now!
 ## Getting started
 * [[RedDeer architecture | RedDeer-architecture]]
 * [[Write and run your first minimal functional test | Write-and-run-your-first-minimal-functional-test]]
-* [[Write your own RedDeer API for your tests | Write-you-own-RedDeer-API-for-your-tests]]
 * [[Everything you want to know about requirements | Requirements]]
 * [[Write minimal requirement extension | Write-minimal-requirement ]]
 * [[Write complex requirement with own schema| Write-complex-requirement-with-own-schema]]
