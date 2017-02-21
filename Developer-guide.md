@@ -45,7 +45,7 @@ Once you have properly configured you environment you can build RedDeer with fol
     cd reddeer
     mvn clean install -DskipTests
 
-This will run maven build of RedDeer and skip running tests. If you want to run tests to be sure that everything is working, remove argument -DskipTests from the maven command above.
+This will run maven build of RedDeer and skip running tests. To ensure that even javadoc is correct, run `mvn javadoc:aggregate` command. If you want to run tests to be sure that everything is working, remove argument -DskipTests from the maven command above.
 
 ##  Import RedDeer to Eclipse
 Right before start of developing RedDeer it is necessary to import RedDeer source code to Eclipse workspace.  At first fork RedDeer repo, clone your RedDeer git repository and add remote upstream git@github.com:jboss-reddeer/reddeer.git. Once its done import RedDeer source code to Eclipse as maven project. When import is done, prompt install additional plugins is shown. Install all those following plugins to your Eclipse:
