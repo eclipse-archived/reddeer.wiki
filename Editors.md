@@ -330,8 +330,15 @@ public class MarkersValidationTest {
 ```
 [source code](https://github.com/jboss-reddeer/reddeer/blob/master/snippets/src/org/jboss/reddeer/snippet/test/MarkersValidationTest.java)
 
+## Editor file
+You can get a file which is associated with the editor. Moreover, if it is an XML file then you can evaluate XPath expressions.
 
-
+## Usage
+```java
+XMLMultiPageEditor xmlEditor = new XMLMultiPageEditor("people.xml");
+XMLEditorFile xmlEditorFile = xmlEditor.getAssociatedFile();
+xmlEditorFile.xpath("/people/person[1]/@name"));
+```
 
 
 
