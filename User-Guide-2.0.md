@@ -1,2 +1,2 @@
 ## Getting started
-* [[Write RedDeer test | Write RedDeer test]]
+* [[Write your first RedDeer test | Write your first RedDeer test]]
