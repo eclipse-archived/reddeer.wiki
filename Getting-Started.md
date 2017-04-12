@@ -1,4 +1,14 @@
-### Step 1 - Create a new RedDeer test project
+### Step 1 - Install RedDeer to Eclipse IDE
+
+Copy-Paste this URL to Eclipse Help -> Install New Software...
+```
+http://download.jboss.org/jbosstools/neon/stable/updates/reddeer/
+```
+
+Install at least RedDeer Runtime/API and RedDeer UI features.
+
+
+### Step 2 - Create a new RedDeer test project
 To create a new RedDeer test project, navigate through workbench shell menu File -> New -> Other and select RedDeer - RedDeer Test Plug-in
 
 [[img/2/new_reddeer_project.png]]
@@ -7,7 +17,7 @@ When you fill out the required fields do not forget to create Example test and c
 
 [[img/2/new_reddeer_example.png]]
 
-### Step 2 - Write and run your first test
+### Step 3 - Write and run your first test
 This is the example test created by RedDeer wizard:
 
 ```java
@@ -62,7 +72,7 @@ public class RedDeerTest {
 
 ```
 
-### Step 3 - Test execution
+### Step 4 - Test execution
 To run a test, open context menu Run As -> RedDeer Test on a project:
 
 [[img/2/run_reddeer.png]]
