@@ -7,7 +7,7 @@ http://download.jboss.org/jbosstools/neon/stable/updates/reddeer/
 
 Install at least RedDeer Runtime/API and RedDeer UI features.
 
-Or you can also start with [RedDeer Maven archetype](#maven-archetype)
+Or you can also start with [RedDeer Maven Archetype](https://mvnrepository.com/artifact/org.jboss.reddeer/jboss-reddeer-archetype)
 
 
 ### Step 2 - Create a new RedDeer test project
@@ -78,8 +78,4 @@ public class RedDeerTest {
 To run a test, open context menu Run As -> RedDeer Test on a project:
 
 [[img/2/run_reddeer.png]]
-
-
-### Maven archetype
-RedDeer Maven archetype is also [available.](https://mvnrepository.com/artifact/org.jboss.reddeer/jboss-reddeer-archetype)
 
