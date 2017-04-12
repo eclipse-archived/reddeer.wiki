@@ -68,3 +68,6 @@ To run a test, open context menu Run As -> RedDeer Test on a project:
 [[img/2/run_reddeer.png]]
 
 
+### Maven archetype
+RedDeer Maven archetype is also [available.](https://mvnrepository.com/artifact/org.jboss.reddeer/jboss-reddeer-archetype)
+
