@@ -79,3 +79,6 @@ To run a test, open context menu Run As -> RedDeer Test on a project:
 
 [[img/2/run_reddeer.png]]
 
+
+### Step 5 - Read the [[User documentation | User-Guide-2.0]] to learn more
+
