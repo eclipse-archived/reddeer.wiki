@@ -7,6 +7,8 @@ http://download.jboss.org/jbosstools/neon/stable/updates/reddeer/
 
 Install at least RedDeer Runtime/API and RedDeer UI features.
 
+Or you can also start with [RedDeer Maven archetype](#Maven-archetype)
+
 
 ### Step 2 - Create a new RedDeer test project
 To create a new RedDeer test project, navigate through workbench shell menu File -> New -> Other and select RedDeer - RedDeer Test Plug-in
