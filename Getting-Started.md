@@ -15,7 +15,7 @@ To create a new RedDeer test project, navigate through workbench shell menu File
 
 [[img/2/new_reddeer_project.png]]
 
-When you fill out the required fields do not forget to create Example test and click Finish.
+When you fill out the required fields do not forget to check the Example test checkbox and click Finish.
 
 [[img/2/new_reddeer_example.png]]
 
