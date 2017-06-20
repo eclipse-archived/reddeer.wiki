@@ -19,6 +19,15 @@ There are 2 basic types of requirements:
 - **basic requirement** - implements interface `org.eclipse.reddeer.junit.requirement.Requirement<T extends Annotation>`. There are several default requirements of such type, e.g. AutoBuildRequirement (to turn on/off auto building), CleanWorkspaceRequirement (remove all projects from workspace), CloseAllEditorsRequirement and many more
 - **configurable requirement** - implements interface `org.eclipse.reddeer.junit.requirement.ConfigurableRequirement<T extends RequirementConfiguration, K extends Annotation>`. Such requirements use additional configuration obtained from a configuration file. There are several default configurable requirements such as ServerRequirement, DatabaseRequirement, PropertyRequirement and many others. For more information see [configurable requirements](#configurable-requirements)
 
+## How to use requirements
+Following example of test class demonstrates how to use basic and configurable requirements on a test class
+```java
+@CleanWorkspace
+@Database(name="mysql")
+@ApacheTomcatServer
+public class MyUltimateTest { ... }
+```
+
 ## Requirements and test suites
 Requirements does not only modify you test environment but they change test suites for execution as well. For every set of **configurable** requirements there is a special suite constructed. For a class with 2 configurable requirements, each of them having 2 available configurations, there are 4 suites in total. It is possible to [restrict a suitable configuration for a test class](#restricting-configurations-for-test-execution) Let's have a look at example. We have a configuration file with 2 servers and 2 databases configuration in it, and we have following test classes
 ```java
