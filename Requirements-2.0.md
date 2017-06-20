@@ -1,5 +1,6 @@
 - [What are requirements?](#what-are-requirements)
   - [Requirements types](#requirements-types)
+  - [How to use requirements](#how-to-use-requirements)
   - [Requirements and test suites](#requirements-and-test-suites)
 - [Implementing a new requirement](#implementing-a-new-requirement)
 - [Configurable requirements](#configurable-requirements)
