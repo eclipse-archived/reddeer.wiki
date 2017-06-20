@@ -1,3 +1,14 @@
+- [What are requirements?](#what-are-requirements?)
+  - [Requirements types](#requriements-types)
+  - [Requirements and test suites](#requirements-and-test-suites)
+- [Implementing a new requirement](#implementing-a-new-requirement)
+- [Configurable requirements](#configurable-requirements)
+  - [Restricting configurations for test execution](#restricting-configurations-for-test-execution)
+    - [Requirement matchers](#requirement-matchers)
+- [Requirements under the hood](#requirements-under-the-hood)
+  - [Requirement configuration pool and instantiations of configurations](#requirement-configuration-pool-and-instantiations-of-configurations)
+  - [Implementing a new configuration reader](#implementing-a-new-configuration-reader)
+
 # What are requirements?
 Requirements are one of the most important part of RedDeer. Usually, when you want to execute tests, you need an environment in proper state, you need something to be set etc. Basically, you require a specific state, specific actions to be taken before your tests execute. And for that there are requirements.
 
@@ -6,7 +17,7 @@ Requirements are annotation driven setup of test environment. It is executed bef
 ## Requirements types
 There are 2 basic types of requirements:
 - **basic requirement** - implements interface `org.eclipse.reddeer.junit.requirement.Requirement<T extends Annotation>`. There are several default requirements of such type, e.g. AutoBuildRequirement (to turn on/off auto building), CleanWorkspaceRequirement (remove all projects from workspace), CloseAllEditorsRequirement and many more
-- **configurable requirement** - implements interface `org.eclipse.reddeer.junit.requirement.ConfigurableRequirement<T extends RequirementConfiguration, K extends Annotation>`. Such requirements use additional configuration obtained from a configuration file. There are several default configurable requirements such as ServerRequirement, DatabaseRequirement and many others. For more information see [configurable requirements](#configurable-requirements)
+- **configurable requirement** - implements interface `org.eclipse.reddeer.junit.requirement.ConfigurableRequirement<T extends RequirementConfiguration, K extends Annotation>`. Such requirements use additional configuration obtained from a configuration file. There are several default configurable requirements such as ServerRequirement, DatabaseRequirement, PropertyRequirement and many others. For more information see [configurable requirements](#configurable-requirements)
 
 ## Requirements and test suites
 Requirements does not only modify you test environment but they change test suites for execution as well. For every set of **configurable** requirements there is a special suite constructed. For a class with 2 configurable requirements, each of them having 2 available configurations, there are 4 suites in total. It is possible to [restrict a suitable configuration for a test class](#restricting-configurations-for-test-execution) Let's have a look at example. We have a configuration file with 2 servers and 2 databases configuration in it, and we have following test classes
