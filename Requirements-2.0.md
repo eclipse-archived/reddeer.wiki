@@ -25,7 +25,14 @@ Following example of test class demonstrates how to use basic and configurable r
 @CleanWorkspace
 @Database(name="mysql")
 @ApacheTomcatServer
-public class MyUltimateTest { ... }
+public class MyUltimateTest { 
+... 
+@RequirementRestriction
+public static Matcher getRestrictionMatcher() {
+  return new RequirementVersionMatcher(DatabaseConfiguration.class, "version", ">2.0"));
+}
+...
+}
 ```
 
 ## Requirements and test suites
