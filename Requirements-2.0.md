@@ -24,13 +24,13 @@ There are 2 basic types of requirements:
 Following example of test class demonstrates how to use basic and configurable requirements on a test class
 ```java
 @CleanWorkspace
-@Database(name="mysql")
+@JRE
 @ApacheTomcatServer
 public class MyUltimateTest { 
 ... 
 @RequirementRestriction
-public static Matcher getRestrictionMatcher() {
-  return new RequirementVersionMatcher(DatabaseConfiguration.class, "version", ">2.0"));
+public static RequirementMatcher getRestrictionMatcher() {
+  return new RequirementMatcher(JRE.class, "version", new VersionMatcher(">1.6"));
 }
 ...
 }
@@ -79,9 +79,9 @@ There are additional steps for configurable requirements:
 - **configuration file** - there should be a configuration file for tests execution. For now json configuration files are supported.
 
 # Configurable requirements
-Configurable requirements uses configuration file for their configuration. Configuration file is passed to tests via property `-Drd.config=/path/to/my/config`. Values from a file are mapped (deserialized) to an object of requirement's configuration. Requirement configuration has to have fields with their setters and getters for successful deserialization. E.g. for a class org.my.package.MyRequirementConfiguration with fields `value` and `name` the following json if valid configuration file
+Configurable requirements uses configuration file for their configuration. Configuration file is passed to tests via property `-Drd.config=/path/to/my/config`. Values from a file are mapped (deserialized) to an object of requirement's configuration. Requirement configuration has to have fields with their setters and getters for successful deserialization. E.g. for a class org.my.package.MyRequirement having a requirement configuration with fields `value` and `name` the following json is valid configuration file
 ```json
-{ "org.my.package.MyRequirementConfiguration" : [
+{ "org.my.package.MyRequirement.MyRequirementAnnotation" : [
   { 
     "name" : "myname1",
     "value" : "value1"
@@ -92,22 +92,22 @@ Configurable requirements uses configuration file for their configuration. Confi
   }
 ]}
 ```
-Notice, that the first key/name has to be fully qualified class name. Then there is an array of objects consisting of key values pairs of the class fields.
+Notice, that the first key/name has to be fully qualified class name. Then there is an array of objects consisting of key values pairs of the configuration fields.
 
 ## Restricting configurations for test execution
-Usually there is a configuration file with plenty of configurations. Some time we don't want to run a specific test class with all of those configuration. In such cases we can restrict which configurations should be used for test execution by implementing a **public static method returning a matcher and annotated with `@RequirementRestriction`**. Then, in the moment of building test suites, only configurations matching a returned matcher will be used for a test class.
-### Requirement matchers
-There are 2 basic requirements matcher useful for restricting configurations.
-- **RequirementRegexMatcher** - takes a regex to match a field/attribute of a requirement configuration
-- **RequirementVersionMatcher** - takes a string representation of version to match a version attribute of a requirement configuration. See javadoc of RequirementVersionMatcher to find out how to use version matcher.
-You can also implement your own requirement matcher by extending abstract matcher `org.eclipse.reddeer.junit.requirement.matcher.RequirementMatcher`
+Usually there is a configuration file with plenty of configurations. Some time we don't want to run a specific test class with all of those configuration. In such cases we can restrict which configurations should be used for test execution by implementing a **public static method returning a requirement matcher or collection of requirement matchers and annotated with `@RequirementRestriction`**. Then, in the moment of building test suites, only configurations matching a returned matcher will be used for a test class.
+### Requirement matcher
+Requirement matcher takes requirement annotation class, attribute name and a matcher or a string to match attribute.
+Attribute could be nested. For nested attributes there is used a dot notation - e.g. nesteConfig.anotherNestedConfig.version
+
+One of the two most useful matchers to be used are RegexMatcher and VersionMatcher located in common plugin. But this does not restrict you to use only those 2 matchers. RequirementMatcher takes any matcher matching a string value.
 
 
 # Requirements under the hood
 This section contains several more advanced topics.
 
-## Requirement configuration pool and instantiations of configurations
-Configurations from a configuration file are built for a test run. This happens when a suite is built and it is one time action. Keep this in mind when working on tests/extending functionality of builders, runners, configuration pool and configuration readers in RedDeer JUnit plugin. There is a static method `RequirementConfigurationPool#destroyPool` which could come handy at some point.
+## Requirement configuration pool and constructing of configurations
+Configurations from a configuration file are built for a test run. This happens when a suite is built and it is one time action. Keep this in mind when working on tests/extending functionality of builders, runners, configuration pool and configuration readers in RedDeer JUnit plugin. There is a static method `RequirementConfigurationPool#destroyPool` which could come handy.
 
 ## Implementing a new configuration reader
-For now, there is only JSON configuration reader. But that's not final. You can implement your own reader by contributing to RedDeer and implementing interface `org.eclipse.reddeer.junit.internal.configuration.reader.ConfigurationReader` in RedDeer JUnit plugin and adding few lines of code to RequirementConfigurationPool#initRequirementConfigurationPool. If you decide to go for a dynamically constructed requirements configurations from a configuration file, check `JSONConfigurationReader#loadClass(String className)` method. It will spare you of much pain.
+For now, there is only JSON configuration reader. But that's not final. You can implement your own reader by contributing to RedDeer and implementing interface `org.eclipse.reddeer.junit.internal.configuration.reader.ConfigurationReader` in RedDeer JUnit plugin and adding few lines of code to RequirementConfigurationPool#initRequirementConfigurationPool. If you decide to go for a dynamically constructed requirements configurations from a configuration file, check `JSONConfigurationReader#loadClass(String className)` method. It will spare you much of pain.
