@@ -5,7 +5,6 @@
 - [Implementing a new requirement](#implementing-a-new-requirement)
 - [Configurable requirements](#configurable-requirements)
   - [Restricting configurations for test execution](#restricting-configurations-for-test-execution)
-    - [Requirement matchers](#requirement-matchers)
 - [Requirements under the hood](#requirements-under-the-hood)
   - [Requirement configuration pool and instantiations of configurations](#requirement-configuration-pool-and-instantiations-of-configurations)
   - [Implementing a new configuration reader](#implementing-a-new-configuration-reader)
