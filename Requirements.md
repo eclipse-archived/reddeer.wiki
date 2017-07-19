@@ -147,7 +147,7 @@ public class MyUltimateTest {
 public static Collection<RequirementMatcher> getRestrictionMatcher() {
   return Arrays.asList(
 	new RequirementMatcher(JRE.class, "version", new VersionMatcher(">1.7")),
-	new RequirementMatcher(JRE.class, "name", new RegexMatcher("jre*")));
+	new RequirementMatcher(JRE.class, "name", new RegexMatcher("jre.*")));
 }
 
 @Test
