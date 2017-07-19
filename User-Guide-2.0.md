@@ -1,5 +1,5 @@
 ## Getting started
-* [[Write your first RedDeer test | Write your first RedDeer test]]
+* [[Getting started | https://github.com/eclipse/reddeer/blob/master/README.md]]
 
 ## Requirements
 * [[Requirements | https://github.com/eclipse/reddeer/wiki/Requirements]]
