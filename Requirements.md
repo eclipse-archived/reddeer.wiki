@@ -11,7 +11,7 @@
 # What are requirements?
 Requirements are one of the most important part of RedDeer. Usually, when you want to execute tests, you need an environment in proper state, you need something to be set etc. Basically, you require a specific state, specific actions to be taken before your tests execute. And for that there are requirements.
 
-Requirements are annotation driven setup of test environment. It is executed before run of `@BeforeClass` and `@Before` methods. 
+Requirements are annotation driven setup of test environment. It is executed once for each class before `@BeforeClass` method. 
 
 ## Requirements types
 There are 2 basic types of requirements:
