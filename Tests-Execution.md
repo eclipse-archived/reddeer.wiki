@@ -1,5 +1,5 @@
 # Run test
-## Via Eclipse IDE
+### Via Eclipse IDE
 Install RedDeer UI feature from reddeer update site - link required.
 
 RedDeer project can be run from Run As/Debug As menu -> and choose 'RedDeer Test' run configuration
@@ -8,8 +8,8 @@ RedDeer Test run configuration is a basic JUnit run configuration with one more 
 
 ![](img/run_conf_tab.png)
 
-## Via Maven
-In your project pom.xml you need to define and configure tycho maven plugins. See reddeer archetype https://mvnrepository.com/artifact/org.jboss.reddeer/jboss-reddeer-archetype or RedDeer tests pom https://github.com/eclipse/reddeer/blob/master/tests/pom.xml
+### Via Maven
+In your project pom.xml you need to define and configure tycho maven plugins. See [RedDeer maven archetype](https://mvnrepository.com/artifact/org.jboss.reddeer/jboss-reddeer-archetype) or [RedDeer tests pom](https://github.com/eclipse/reddeer/blob/master/tests/pom.xml)
 
 # RedDeer execution parameters
 All reddeer execution parameters starts with prefix 'rd.'.
