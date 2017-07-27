@@ -1,5 +1,5 @@
 # Matchers
-Matchers are widely used in RedDeer to perform selection based on given criteria like comparing if given widget fits required class or if test corresponds with given regex expression. RedDeer is currently using [[hamcrest matchers | http://hamcrest.org/JavaHamcrest/ ]] which can be changed in the future.
+Matchers are widely used in RedDeer to perform selection based on given criteria like comparing if given widget fits required class or if test corresponds with given regex expression. RedDeer is currently using [[hamcrest matchers | http://hamcrest.org/JavaHamcrest/ ]].
 
 Matchers are internally used but you can use them also externally and mix them and also create your own customized matchers and that can be used in many lookup constructors.
 
