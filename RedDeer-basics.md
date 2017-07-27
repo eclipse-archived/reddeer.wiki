@@ -1,9 +1,7 @@
 # Matchers
 Matchers are widely used in RedDeer to perform selection based on given criteria like comparing if given widget fits required class or if test corresponds with given regex expression. RedDeer is currently using [[hamcrest matchers | http://hamcrest.org/JavaHamcrest/ ]].
 
-Matchers are internally used but you can use them also externally and mix them and also create your own customized matchers and that can be used in many lookup constructors.
-
-For example you can use this constructor with available machers or your own implementation
+For example you can use this constructor with available matchers or your own implementation
 ```java
 public DefaultText(Matcher... matchers){
 ```
@@ -24,6 +22,14 @@ You can use multiple matcher classes provided by RedDeer like
 * WithTooltipTextMatcher
 * WithLabelMatcher
 * and others
+
+### Implementing your matcher
+You can implement your custom matcher by extending BaseMatcher. If you use your custom matcher in widget constructor like
+```java
+Text t = new DefaultText(new MyCustomMatcher());
+```
+**remember** that all operations done on SWT widgets inside matcher (matches method) have to be done inside UI thread
+
 
 
 # Wait conditions
