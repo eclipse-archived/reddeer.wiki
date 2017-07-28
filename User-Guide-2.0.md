@@ -4,5 +4,6 @@
 * [[RedDeer basics| https://github.com/eclipse/reddeer/wiki/RedDeer-basics]]
 
 ## Managing test flow
-* [[RedDeer Junit Suite | https://github.com/eclipse/reddeer/wiki/RedDeer-JUnit-Suite]]
+* [[RedDeer JUnit Suite | https://github.com/eclipse/reddeer/wiki/RedDeer-JUnit-Suite]]
 * [[Requirements | https://github.com/eclipse/reddeer/wiki/Requirements]]
+* [[JUnit Extensions | https://github.com/eclipse/reddeer/wiki/JUnit-Extensions]]
