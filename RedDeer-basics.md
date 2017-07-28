@@ -58,6 +58,15 @@ In case we have a long running jobs, we can specify TimePeriod.LONG timeout (60s
 ```java
 new WaitWhile(new JobIsRunning(), TimePeriod.LONG)
 ```
+## Group waits
+Group wait consists of various waits in a sequence execution with a common timeout. Group wait can be used for various processes/actions as a complex wait consisting of several waitings with 1 shared(decreasing) timeout. If timeout time outs and not all waitings passed WaitTimeoutExpiredException is thrown.
+
+
+Lets say we want to wait for running jobs to finish and until a table has at least one row and we also want all this to be done within 60seconds.
+```java
+new GroupWait(TimePeriod.LONG, WaitProvider.waitWhile(new JobIsRunning()), WaitProvider.waitUntil(new TableHasRows(new DefaultTable())))
+```
+
 
 ## Waiting for exact time period (not recommended)
 To pause test for exact time period use static method sleep(timePeriod) of class [AbstractWait](https://github.com/eclipse/reddeer/blob/master/plugins/org.eclipse.reddeer.common/src/org/eclipse/reddeer/common/wait/AbstractWait.java). It will sleep current thread for a specified time period.
