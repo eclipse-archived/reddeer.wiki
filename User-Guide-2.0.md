@@ -9,3 +9,5 @@
 * [[JUnit Extensions | https://github.com/eclipse/reddeer/wiki/JUnit-Extensions]]
 * [[Conditional Running of Tests | https://github.com/eclipse/reddeer/wiki/Conditional-Running-of-Tests]]
 * [[Parameterized Tests | https://github.com/eclipse/reddeer/wiki/Parameterized-tests]]
+
+## Tracking tests progress and results
