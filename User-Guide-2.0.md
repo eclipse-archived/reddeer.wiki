@@ -11,3 +11,5 @@
 * [[Parameterized Tests | https://github.com/eclipse/reddeer/wiki/Parameterized-tests]]
 
 ## Tracking tests progress and results
+* [[RedDeer Logging| https://github.com/eclipse/reddeer/wiki/Logging]]
+* [[Log Collector | https://github.com/eclipse/reddeer/wiki/Log-Collector]]
