@@ -75,10 +75,8 @@ We can also define more JREs in configuration file
 			"name": "jre-name1",
 			"version": "1.7",
 			"path": "/path/to/jre17/home"
-		}
-	],
-        "org.eclipse.reddeer.requirements.jre.JRERequirement.JRE": [
-		{
+		},
+                {
 			"name": "jre-name2",
 			"version": "1.8",
 			"path": "/path/to/jre18/home"
@@ -104,10 +102,8 @@ Our configuration file
 			"name": "jre-name1",
 			"version": "1.7",
 			"path": "/path/to/jre17/home"
-		}
-	],
-        "org.eclipse.reddeer.requirements.jre.JRERequirement.JRE": [
-		{
+		},
+                {
 			"name": "jre-name2",
 			"version": "1.8",
 			"path": "/path/to/jre18/home"
