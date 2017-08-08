@@ -4,7 +4,7 @@ Install RedDeer UI feature from reddeer update site - see [Getting Started - Ins
 
 RedDeer project can be run from Run As/Debug As menu -> and choose 'RedDeer Test' run configuration
 
-RedDeer Test run configuration is a basic JUnit run configuration with one more tab - RedDeer - containing all RedDeer configuration properties that will be helpful for setting/changing these values
+RedDeer Test run configuration is a basic JUnit run configuration with one more tab - RedDeer - containing all RedDeer configuration properties.
 
 ![](img/run_conf_tab.png)
 
