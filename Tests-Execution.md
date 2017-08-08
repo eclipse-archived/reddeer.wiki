@@ -1,6 +1,6 @@
 # Run test
 ### Via Eclipse IDE
-Install RedDeer UI feature from reddeer update site - link required.
+Install RedDeer UI feature from reddeer update site - see [Getting Started - Installation](https://github.com/eclipse/reddeer#step-1---install-reddeer-to-eclipse-ide).
 
 RedDeer project can be run from Run As/Debug As menu -> and choose 'RedDeer Test' run configuration
 
