@@ -8,6 +8,9 @@
 * **[Javadoc](http://javadoc-reddeer.rhcloud.com)**
 * **[How to contribute](/jboss-reddeer/reddeer/wiki/Developer-guide)**
 
+### RedDeer Tools:
+* **[RedDeer CodeGen](/eclipse/reddeer/wiki/RedDeer-CodeGen)**
+
 ### Channels
 * **[Twitter](https://twitter.com/jbossreddeer)**
 * **[Articles](/jboss-reddeer/reddeer/wiki/Articles)**
