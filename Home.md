@@ -1,8 +1,5 @@
 # RedDeer Eclipse testing framework
 
-Red Deer project is extensible framework supporting building automated Eclipse tests. Red Deer provides high level API for comfortable testing of standard Eclipse components and also allows creating and extending own product API to be used in your specific tests. 
+Eclipse RedDeer project is an extensible framework used for development of automated SWT/Eclipse tests which interacts with application’s user interface. RedDeer provides the PageObjects API for comfortable testing of standard SWT (Buttons, Trees..), JFace (UIForms), Workbench (Views, Editors, ..) and Eclipse (Wizards, Preferences,...) components and also allows creating and extending your own components. RedDeer also provides capabilities to work with graphical editors based on GEF or Graphiti.
 
-To get started, [[ install RedDeer to your Eclipse | http://jboss-reddeer.github.io/reddeer/#installation ]]. Once you have RedDeer installed you can proceed by [[writing your first minimal test | Write-and-run-your-first-minimal-functional-test]]. For more information see [[User Guide | User-Guide ]]. Latest stable RedDeer is available at 
-```
-http://download.jboss.org/jbosstools/neon/stable/updates/reddeer/
-```
+Eclipse RedDeer is extensively tested on 3 major platforms - Windows, MacOSX and Linux to ensure that all nuances in the SWT implementations are handled correctly. Examination of test results in CI environment is easier thanks to capturing screenshots on test failures and collecting Eclipse Platform log.
