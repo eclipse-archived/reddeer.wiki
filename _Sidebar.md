@@ -1,5 +1,5 @@
 ### RedDeer:
-* **[User guide2](/jboss-reddeer/reddeer/wiki/User-Guide-2.0)**
+* **[User guide2](/eclipse/reddeer/wiki/User-Guide-2.0)**
 
 ### RedDeer Tools:
 * **[RedDeer CodeGen](/eclipse/reddeer/wiki/RedDeer-CodeGen)**
