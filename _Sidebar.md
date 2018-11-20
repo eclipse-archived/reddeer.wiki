@@ -5,7 +5,7 @@
 * **[RedDeer CodeGen](/eclipse/reddeer/wiki/RedDeer-CodeGen)**
 
 ### RedDeer Code Coverage:
-* **[RedDeer CodeCov]()
+* **[RedDeer CodeCov](/eclipse/reddeer/wiki/Code-Coverage.md)
 
 ### RedDeer[Deprecated]:
 * **[[Deprecated]About RedDeer](/jboss-reddeer/reddeer/wiki/About-RedDeer)**
