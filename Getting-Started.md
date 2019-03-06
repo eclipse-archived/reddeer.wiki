@@ -1,38 +1,46 @@
-### Step 1 - Install RedDeer to Eclipse IDE
+
+# Getting Started
+
+## Install RedDeer into Eclipse IDE
 
 Copy-Paste this URL to Eclipse Help -> Install New Software...
 ```
-http://download.jboss.org/jbosstools/neon/stable/updates/reddeer/
+http://download.eclipse.org/reddeer/releases/latest
 ```
+Or latest nightly build
+```
+http://download.eclipse.org/reddeer/snapshots
+```
+
 
 Install at least RedDeer Runtime/API and RedDeer UI features.
 
 Or you can also start with [RedDeer Maven Archetype](https://mvnrepository.com/artifact/org.jboss.reddeer/jboss-reddeer-archetype)
 
 
-### Step 2 - Create a new RedDeer test project
+## Create a new RedDeer test project
 To create a new RedDeer test project, navigate through workbench shell menu File -> New -> Other and select RedDeer - RedDeer Test Plug-in
 
-[[img/2/new_reddeer_project.png]]
+<img src=https://github.com/eclipse/reddeer/wiki/img/2/new_reddeer_project.png />
 
 When you fill out the required fields do not forget to check the Example test checkbox and click Finish.
 
-[[img/2/new_reddeer_example.png]]
+<img src=https://github.com/eclipse/reddeer/wiki/img/2/new_reddeer_example.png />
 
-### Step 3 - Write and run your first test
+## Write and run your first test
 This is the example test created by RedDeer wizard:
 
 ```java
 import static org.junit.Assert.*;
 
-import org.jboss.reddeer.eclipse.jdt.ui.wizards.JavaProjectWizard;
-import org.jboss.reddeer.eclipse.jdt.ui.wizards.NewClassCreationWizard;
-import org.jboss.reddeer.eclipse.jdt.ui.wizards.NewClassWizardPage;
-import org.jboss.reddeer.eclipse.jdt.ui.wizards.NewJavaProjectWizardPageOne;
-import org.jboss.reddeer.eclipse.ui.views.markers.ProblemsView;
-import org.jboss.reddeer.eclipse.ui.views.markers.ProblemsView.ProblemType;
-import org.jboss.reddeer.junit.runner.RedDeerSuite;
-import org.jboss.reddeer.workbench.impl.editor.TextEditor;
+import org.eclipse.reddeer.eclipse.jdt.ui.wizards.JavaProjectWizard;
+import org.eclipse.reddeer.eclipse.jdt.ui.wizards.NewClassCreationWizard;
+import org.eclipse.reddeer.eclipse.jdt.ui.wizards.NewClassWizardPage;
+import org.eclipse.reddeer.eclipse.jdt.ui.wizards.NewJavaProjectWizardPageOne;
+import org.eclipse.reddeer.eclipse.ui.views.markers.ProblemsView;
+import org.eclipse.reddeer.eclipse.ui.views.markers.ProblemsView.ProblemType;
+import org.eclipse.reddeer.junit.runner.RedDeerSuite;
+import org.eclipse.reddeer.workbench.impl.editor.TextEditor;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 
@@ -48,14 +56,14 @@ public class RedDeerTest {
 		// Create Java Project
 		JavaProjectWizard projectDlg = new JavaProjectWizard();
 		projectDlg.open();
-		NewJavaProjectWizardPageOne projectPage = new NewJavaProjectWizardPageOne();
+		NewJavaProjectWizardPageOne projectPage = new NewJavaProjectWizardPageOne(projectDlg);
 		projectPage.setProjectName("testProject");
 		projectDlg.finish();
 		
 		// Create Java class
 		NewClassCreationWizard classDlg = new NewClassCreationWizard();
 		classDlg.open();
-		NewClassWizardPage classPage = new NewClassWizardPage();
+		NewClassWizardPage classPage = new NewClassWizardPage(classDlg);
 		classPage.setName("RedDeerDemo");
 		classPage.setPackage("org.reddeer.demo");
 		classDlg.finish();
@@ -74,11 +82,10 @@ public class RedDeerTest {
 
 ```
 
-### Step 4 - Test execution
+## Test execution
 To run a test, open context menu Run As -> RedDeer Test on a project:
 
-[[img/2/run_reddeer.png]]
+<img src=https://github.com/eclipse/reddeer/wiki/img/2/run_reddeer.png />
 
-
-### Step 5 - Read the [[User documentation | User-Guide-2.0]] to learn more
-
+## Further reading
+Check out our [documentation](https://github.com/eclipse/reddeer/wiki).
