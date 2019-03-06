@@ -1,5 +1,5 @@
 ## Getting started
-* [[Getting started | https://github.com/eclipse/reddeer/blob/master/README.md]]
+* [[Getting started | https://github.com/eclipse/reddeer/wiki/Getting-Started]]
 * [[Test Execution | https://github.com/eclipse/reddeer/wiki/Tests-Execution]]
 * [[RedDeer basics| https://github.com/eclipse/reddeer/wiki/RedDeer-basics]]
 
