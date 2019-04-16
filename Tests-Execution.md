@@ -26,8 +26,8 @@ All reddeer execution parameters starts with prefix '**rd.**'.
 | rd.logMessageFilter | ALL | pipe separated string | filters log messages according to settings. Possible values are ``` none,trace,debug,error,warn,info,step,error,fatal,all ```. Values are not case sensitive.
 | rd.logLevel | ALL | string | filters log messages according to settings. Possible values are ``` none,trace,debug,error,warn,info,step,error,fatal,all ```. Values are not case sensitive. | ExecutionSettings |
 | rd.pauseFailedTest | false | boolean | When test fails it pauses next execution until return is pressed. | ExecutionSettings |
-| rd.relativeScreenshotDirectory | not set | String | Captures screenshot of failed jobs into given directory. | CaptureScreenshot | 
-|rd.captureScreenshot| not set | String | If set to "true" or null then screenshots are being captured. Otherwise screenshots are not taken.|CaptureScreenshot|
+| rd.relativeScreenshotDirectory | not set | string | Captures screenshot of failed jobs into given directory. | CaptureScreenshot | 
+|rd.captureScreenshot| not set | string | If set to "true" or null then screenshots are being captured. Otherwise screenshots are not taken.|CaptureScreenshot|
 
 
 ### JUnit extensions
