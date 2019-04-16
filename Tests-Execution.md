@@ -2,48 +2,49 @@
 ### Via Eclipse IDE
 Install RedDeer UI feature from reddeer update site - see [Getting Started - Installation](https://github.com/eclipse/reddeer#step-1---install-reddeer-to-eclipse-ide).
 
-RedDeer project can be run from Run As/Debug As menu -> and choose 'RedDeer Test' run configuration
+RedDeer project can be run from **Run As**/**Debug As** menu -> and choose **'RedDeer Test'** run configuration
 
 RedDeer Test run configuration is a basic JUnit run configuration with one more tab - RedDeer - containing all RedDeer configuration properties.
 
 ![](img/run_conf_tab.png)
 
 ### Via Maven
-In your project pom.xml you need to define and configure tycho maven plugins. See [RedDeer maven archetype](https://mvnrepository.com/artifact/org.jboss.reddeer/jboss-reddeer-archetype) or [RedDeer tests pom](https://github.com/eclipse/reddeer/blob/master/tests/pom.xml).
+In your project's **pom.xml** you need to define and configure tycho maven plugins. 
+See [RedDeer maven archetype](https://mvnrepository.com/artifact/org.jboss.reddeer/jboss-reddeer-archetype) or [RedDeer tests pom](https://github.com/eclipse/reddeer/blob/master/tests/pom.xml).
 
 # RedDeer execution parameters
-All reddeer execution parameters starts with prefix 'rd.'.
+All reddeer execution parameters starts with prefix '**rd.**'.
 
 ### Test run parameters
 | Parameter | Default value | Type | Description | Source |
 | ------ | ----------- | ----------- | ----------- | ----------- |
-| rd.timePeriodFactor | 1.0 | float number | increases or decreases wait time in wait conditions | TimePeriod |
+| rd.timePeriodFactor | 1.0 | float number | Increases or decreases wait time in wait conditions. | TimePeriod |
 
 ### Debugging parameters
 | Parameter | Default value | Type | Description | Source |
 | ------ | ----------- | ----------- | ----------- | ----------- |
 | rd.logMessageFilter | ALL | pipe separated string | filters log messages according to settings. Possible values are ``` none,trace,debug,error,warn,info,step,error,fatal,all ```. Values are not case sensitive.
 | rd.logLevel | ALL | string | filters log messages according to settings. Possible values are ``` none,trace,debug,error,warn,info,step,error,fatal,all ```. Values are not case sensitive. | ExecutionSettings |
-| rd.pauseFailedTest | false | boolean | When test fails it pauses next execution until return is pressed | ExecutionSettings |
-| rd.relativeScreenshotDirectory | not set | String | Captures screenshot of failed jobs into given directory | CaptureScreenshot | 
+| rd.pauseFailedTest | false | boolean | When test fails it pauses next execution until return is pressed. | ExecutionSettings |
+| rd.relativeScreenshotDirectory | not set | String | Captures screenshot of failed jobs into given directory. | CaptureScreenshot | 
 |rd.captureScreenshot| not set | String | If set to "true" or null then screenshots are being captured. Otherwise screenshots are not taken.|CaptureScreenshot|
 
 
 ### JUnit extensions
 | Parameter | Default value | Type | Description | Source |
 | ------ | ----------- | ----------- | ----------- | ----------- |
-| rd.config | undefined | string | Sets directory containing RedDeer requirement configuration(s) |
-| rd.closeShells | true | boolean | Closes all shells, if not successful test fails | CloseAllShellsExt |
-| rd.closeWelcomeScreen | true | boolean | Closes welcome screen if true | CloseWelcomeScreenExt |
-| rd.disableMavenIndex | true | boolean | Disables downloading maven repository when set to true | DoNotDownloadMavenIndexesExt |
-| rd.openAssociatedPerspective | never | string | Controls behavior of opening of associated perspective when project is created | SetOpenAssociatedPerspectiveExt |
-| rd.maximizeWorkbench | true | boolean | Maximize workbench shell when test execution starts | MaximizeAndFocusWorkbench |
+| rd.config | undefined | string | Sets directory containing RedDeer requirement configuration(s). |
+| rd.closeShells | true | boolean | Closes all shells, if not successful test fails. | CloseAllShellsExt |
+| rd.closeWelcomeScreen | true | boolean | Closes welcome screen if true. | CloseWelcomeScreenExt |
+| rd.disableMavenIndex | true | boolean | Disables downloading maven repository when set to true. | DoNotDownloadMavenIndexesExt |
+| rd.openAssociatedPerspective | never | string | Controls behavior of opening of associated perspective when project is created. | SetOpenAssociatedPerspectiveExt |
+| rd.maximizeWorkbench | true | boolean | Maximize workbench shell when test execution starts. | MaximizeAndFocusWorkbench |
 | rd.logCollectorEnabled | true | boolean | Collect Eclipse workbench log and process it for a specific test class and test methods. | MaximizeAndFocusWorkbench |
 
 ### Tycho
 | Parameter | Default value | Type | Description | Source |
 | ------ | ----------- | ----------- | ----------- | ----------- |
-| debugPort | not set | int | Allows remote debugging on given port | Tycho |
+| debugPort | not set | int | Allows remote debugging on given port. | Tycho |
 
 
 # Plugin customization
